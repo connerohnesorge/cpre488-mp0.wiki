@@ -1,0 +1,206 @@
+{
+  "main": {
+    "id": "fcbe2ac96d3c476c",
+    "type": "split",
+    "children": [
+      {
+        "id": "4ef38ae307a5d124",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b88131d4c87d42b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ZedBoard/ZedBoard_HW_UG_v2_2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ZedBoard_HW_UG_v2_2"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a0935e21a6baff25",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f0b7026eb55ad9b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc56087c087a0fca",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cb73254fa887885c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "467642e61edee412",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4a66ff5a83f69fbc",
+    "type": "split",
+    "children": [
+      {
+        "id": "7d9306dc3257b92c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4ca7ca14b8ede113",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ZedBoard/ZedBoard_HW_UG_v2_2.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for ZedBoard_HW_UG_v2_2"
+            }
+          },
+          {
+            "id": "241476a64cb68f54",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "ZedBoard/ZedBoard_HW_UG_v2_2.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from ZedBoard_HW_UG_v2_2"
+            }
+          },
+          {
+            "id": "dfb5efd0a623a8c4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f04e6150802e136c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "ZedBoard/ZedBoard_HW_UG_v2_2.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of ZedBoard_HW_UG_v2_2"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "vim-toggle:Toggle Vim Mode": false
+    }
+  },
+  "active": "b88131d4c87d42b3",
+  "lastOpenFiles": [
+    "ZedBoard/zedboard_CTT_v14.4_130322.md",
+    "ZedBoard/ug873-zynq-ctt.md",
+    "ZedBoard/ug873-zynq-ctt/_page_88_Picture_0.jpeg",
+    "IP/pg016_v_tc.md",
+    "IP/Basys2_VGA.md",
+    "IP/pg016_v_tc/_page_0_Picture_3.jpeg",
+    "IP/Basys2_VGA/_page_2_Figure_8.jpeg",
+    "HDL/VHDL_Overview_S2024.md",
+    "HDL/ISU_488_common_mistakes.md",
+    "HDL/IEEE_Computer_07.md",
+    "HDL/VHDL_Overview_S2024/_page_169_Figure_4.jpeg",
+    "HDL/IEEE_Computer_07/_page_6_Figure_0.jpeg",
+    "HDL/IEEE_Computer_07/_page_5_Figure_1.jpeg",
+    "Home.md",
+    "README.md",
+    "ZedBoard/zedboard_CTT_v14.4_130322/zedboard_CTT_v14.4_130322_meta.json",
+    "ZedBoard/zedboard_CTT_v14.4_130322/_page_9_Picture_0.jpeg",
+    "ZedBoard/zedboard_CTT_v14.4_130322/_page_8_Picture_0.jpeg",
+    "ZedBoard/zedboard_CTT_v14.4_130322/_page_84_Picture_0.jpeg",
+    "ZedBoard/zedboard_CTT_v14.4_130322/_page_83_Picture_0.jpeg",
+    "ZedBoard/zedboard_CTT_v14.4_130322",
+    "ZedBoard/ZedBoard_HW_UG_v2_2/ZedBoard_HW_UG_v2_2_meta.json",
+    "ZedBoard/ZedBoard_HW_UG_v2_2.md",
+    "ZedBoard/ZedBoard_HW_UG_v2_2",
+    "Tools And Documentation/ug940-vivado-tutorial-embedded-design-2020-1/ug940-vivado-tutorial-embedded-design-2020-1_meta.json",
+    "Tools And Documentation/ug940-vivado-tutorial-embedded-design-2020-1.md",
+    "Tools And Documentation/ug940-vivado-tutorial-embedded-design-2020-1",
+    "Tools And Documentation/ug1165-zynq-embedded-design-tutorial-2020-1/ug1165-zynq-embedded-design-tutorial-2020-1_meta.json",
+    "Tools And Documentation/ug1165-zynq-embedded-design-tutorial-2020-1.md",
+    "Tools And Documentation/ug1165-zynq-embedded-design-tutorial-2020-1",
+    "Tools And Documentation/ug821-zynq-7000-swdev/ug821-zynq-7000-swdev_meta.json",
+    "Tools And Documentation/ug821-zynq-7000-swdev.md",
+    "Tools And Documentation/ug821-zynq-7000-swdev",
+    "Tools And Documentation/ug898-vivado-embedded-design-2020-1.md",
+    "IP/pg020_axi_vdma.md",
+    "IP/pg144-axi-gpio.md",
+    "IP/pg044_v_axis_vid_out.md"
+  ]
+}
