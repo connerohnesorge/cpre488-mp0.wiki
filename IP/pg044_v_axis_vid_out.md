@@ -6,9 +6,9 @@
 
 **PG044 October 4, 2017**
 
-![_page_0_Picture_4](pg044_v_axis_vid_out/_page_0_Picture_4.jpeg)
+![_page_0_Picture_4](IP/pg044_v_axis_vid_out/_page_0_Picture_4.jpeg)
 
-![_page_1_Picture_0](pg044_v_axis_vid_out/_page_1_Picture_0.jpeg)
+![_page_1_Picture_0](IP/pg044_v_axis_vid_out/_page_1_Picture_0.jpeg)
 
 # Table of Contents
 
@@ -58,7 +58,7 @@
 |-----------------------------|--|
 |-----------------------------|--|
 
-![_page_2_Picture_0](pg044_v_axis_vid_out/_page_2_Picture_0.jpeg)
+![_page_2_Picture_0](IP/pg044_v_axis_vid_out/_page_2_Picture_0.jpeg)
 
 | Appendix<br>A:<br>Verification, Compliance, and Interoperability |  |  |  |
 |------------------------------------------------------------------|--|--|--|
@@ -92,7 +92,7 @@
 
 ## **IP Facts**
 
-![_page_3_Picture_1](pg044_v_axis_vid_out/_page_3_Picture_1.jpeg)
+![_page_3_Picture_1](IP/pg044_v_axis_vid_out/_page_3_Picture_1.jpeg)
 
 # **Introduction**
 
@@ -141,7 +141,7 @@ The Xilinx LogiCORE™ IP AXI4-Stream to Video Out core is designed to interface
 - <span id="page-3-3"/>3. Example designs are provided in FPGA device-specific application notes
 - <span id="page-3-4"/>4. For the supported versions of the tools, see the [Xilinx Design Tools: Release Notes Guide](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2017.3;t=vivado+release+notes).
 
-![_page_4_Picture_0](pg044_v_axis_vid_out/_page_4_Picture_0.jpeg)
+![_page_4_Picture_0](IP/pg044_v_axis_vid_out/_page_4_Picture_0.jpeg)
 
 # *Chapter 1*
 
@@ -164,7 +164,7 @@ The AXI4-Stream to Video Out core outputs video. For the purposes of this docume
 
 The core is designed to be used in parallel with the generator functionality of the VTC. The VTC produces video timing signals based on video timing parameters such as the number of active pixels per line and the number of active lines through an AXI4-Lite interface. The Output Synchronizer section of the core synchronizes timing from the VTC to the video data
 
-![_page_5_Picture_1](pg044_v_axis_vid_out/_page_5_Picture_1.jpeg)
+![_page_5_Picture_1](IP/pg044_v_axis_vid_out/_page_5_Picture_1.jpeg)
 
 from the AXI4-Stream Bus. A diagram of an AXI4Stream to Video Out core with a video timing generator is shown in [Figure](#page-5-0) [1-1.](#page-5-0)
 
@@ -174,7 +174,7 @@ from the AXI4-Stream Bus. A diagram of an AXI4Stream to Video Out core with a vi
 
 <span id="page-5-0"/>There are two timing modes supported: slave and master timing mode. Changing the timing mode effects the algorithm used by the synchronizer to lock onto the incoming stream. Slave timing mode has the ability to control the phase difference between the AXI4-Stream input and the VTC through the VTC generator clock enable for low latency applications. In master timing mode the VTC free runs and the phase difference depends on startup conditions. In general, it is recommended to use the slave timing mode to minimize buffering and latency requirements.
 
-![_page_6_Picture_1](pg044_v_axis_vid_out/_page_6_Picture_1.jpeg)
+![_page_6_Picture_1](IP/pg044_v_axis_vid_out/_page_6_Picture_1.jpeg)
 
 ## <span id="page-6-0"/>**Feature Summary**
 
@@ -197,7 +197,7 @@ This Xilinx LogiCORE IP module is provided at no additional cost with the Xilinx
 
 *Chapter 2*
 
-![_page_7_Picture_1](pg044_v_axis_vid_out/_page_7_Picture_1.jpeg)
+![_page_7_Picture_1](IP/pg044_v_axis_vid_out/_page_7_Picture_1.jpeg)
 
 # <span id="page-7-0"/>Product Specification
 
@@ -221,7 +221,7 @@ When the upstream processing block on the AXI4-Stream bus can source data at the
 
 If the upstream block sources pixels at a slower rate, the FIFO is used to balance the mismatch in the input and output rates over the course of lines and frames. This storage of pixels in the FIFO adds to the latency and varies according to the data flow in and out of the core.
 
-![_page_8_Picture_1](pg044_v_axis_vid_out/_page_8_Picture_1.jpeg)
+![_page_8_Picture_1](IP/pg044_v_axis_vid_out/_page_8_Picture_1.jpeg)
 
 #### *Master Timing Mode*
 
@@ -243,7 +243,7 @@ For details about resource utilization, visit [Performance and Resource Utilizat
 
 The AXI4-Stream to Video Out core uses industry-standard control and data interfaces to connect to other system components. The following sections describe the various interfaces available with the core. [Figure](#page-9-0) [2-1](#page-9-0) illustrates an I/O diagram of the AXI4-Stream to Video Out core.
 
-![_page_9_Picture_1](pg044_v_axis_vid_out/_page_9_Picture_1.jpeg)
+![_page_9_Picture_1](IP/pg044_v_axis_vid_out/_page_9_Picture_1.jpeg)
 
 ![_page_9_Figure_2](pg044_v_axis_vid_out/_page_9_Figure_2.jpeg)
 
@@ -265,7 +265,7 @@ The AXI4-Stream to Video Out core uses industry-standard control and data interf
 | vid_io_out_reset | Input     | 1     | Native video clock domain reset. Synchronous to<br>vid_io_out_clk. Only available in independent clock<br>mode. Active High.                                                                                                                                                                                                                            |  |
 | vtg_ce           | Output    | 1     | VTC clock enable. Used to halt the timing generator<br>for synchronization purposes.                                                                                                                                                                                                                                                                    |  |
 
-![_page_10_Picture_1](pg044_v_axis_vid_out/_page_10_Picture_1.jpeg)
+![_page_10_Picture_1](IP/pg044_v_axis_vid_out/_page_10_Picture_1.jpeg)
 
 | Signal Name | Direction | Width | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 |-------------|-----------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -284,7 +284,7 @@ The AXI4-Stream interface must be synchronous to the clock signal ACLK. AXI4-Str
 
 The ACLKEN pin is an active-High, synchronous clock-enable input pertaining to the AXI4-Stream interface. Setting ACLKEN Low (deasserted) halts the operation of the AXI4-Stream Bus despite rising edges on the ACLK pin. Internal states are maintained, and output signal levels are held until ACLKEN is asserted again. When ACLKEN is deasserted, core AXI4-Stream inputs are not sampled, except ARESETn, which supersedes ACLKEN.
 
-![_page_11_Picture_1](pg044_v_axis_vid_out/_page_11_Picture_1.jpeg)
+![_page_11_Picture_1](IP/pg044_v_axis_vid_out/_page_11_Picture_1.jpeg)
 
 #### *ARESETn*
 
@@ -317,7 +317,7 @@ The video reset signal vid_io_out_reset signal is only available when the core i
 
 **IMPORTANT:** *All timing control signals are required for the proper operation of the AXI4-Stream to Video Out core. The only exception is vtg_field_id which is not required for non-interlace operation. Although all syncs and blanks may not be required at the video output, they are all required for the correct internal operation of the AXI4-Stream to Video Out core.*
 
-![_page_12_Picture_1](pg044_v_axis_vid_out/_page_12_Picture_1.jpeg)
+![_page_12_Picture_1](IP/pg044_v_axis_vid_out/_page_12_Picture_1.jpeg)
 
 ## <span id="page-12-1"/>**Video Output Interface**
 
@@ -354,7 +354,7 @@ The AXI4-Stream interface specification restricts TDATA widths to integer multip
 
 Data on the AXI4-Stream input s_axis_video_tdata is packed and padded to multiples of 8 bits as necessary. [Figure](#page-13-0) [2-2](#page-13-0) shows an example for 12-bit RGB data with one pixel per clock. For multiple pixels per clock, the pixels are packed together, and padded to multiples of 8 bits as necessary. [Figure](#page-13-1) [2-3](#page-13-1) shows an example of three pixels per clock with 12-bit per component RGB data. Although this is the expected packing, the core itself does not parse
 
-![_page_13_Picture_1](pg044_v_axis_vid_out/_page_13_Picture_1.jpeg)
+![_page_13_Picture_1](IP/pg044_v_axis_vid_out/_page_13_Picture_1.jpeg)
 
 <span id="page-13-0"/>X-Ref Target - Figure 2-3
 
@@ -372,13 +372,13 @@ the data. In other words, the video output data will be the AXI4-Stream Input da
 
 ![_page_13_Figure_6](pg044_v_axis_vid_out/_page_13_Figure_6.jpeg)
 
-<span id="page-13-2"/>![_page_13_Figure_7](pg044_v_axis_vid_out/_page_13_Figure_7.jpeg)
+<span id="page-13-2"/>![_page_13_Figure_7](IP/pg044_v_axis_vid_out/_page_13_Figure_7.jpeg)
 
 The example shown in [Figure](#page-14-0) [2-5](#page-14-0) illustrates padding the component width from 8 bits on AXI4-Stream to 12 bits on the Video output. The four LSB's on the output of each component are padded to zeros and the upper MSB's are mapped onto the bus from the AXI4-Stream input.
 
 X-Ref Target - Figure 2-4
 
-![_page_14_Picture_1](pg044_v_axis_vid_out/_page_14_Picture_1.jpeg)
+![_page_14_Picture_1](IP/pg044_v_axis_vid_out/_page_14_Picture_1.jpeg)
 
 ![_page_14_Figure_2](pg044_v_axis_vid_out/_page_14_Figure_2.jpeg)
 
@@ -392,7 +392,7 @@ A valid transfer occurs whenever READY, VALID, ACLKEN, and ARESETn are high at t
 
 Once s_axis_video_tvalid is asserted, no interface signals (except s_axis_video_tready) may change value until the transaction completes (s_axis_video_tready, s_axis_video_tvalid ACLKEN high on the rising edge of ACLK). Once asserted, s_axis_video_tvalid may only be de-asserted after a transaction has completed. Transactions may not be retracted or aborted. In any cycle following a transaction, s_axis_video_tvalid can either be de-asserted or remain asserted to initiate a new transfer.
 
-![_page_14_Figure_8](pg044_v_axis_vid_out/_page_14_Figure_8.jpeg)
+![_page_14_Figure_8](IP/pg044_v_axis_vid_out/_page_14_Figure_8.jpeg)
 
 *Figure 2‐6:* **Example of READY/VALID Handshake, Start of a New Frame**
 
@@ -402,7 +402,7 @@ The SOF signal, physically transmitted over the AXI4-Stream tuser signal, marks 
 
 ![_page_14_Picture_14](pg044_v_axis_vid_out/_page_14_Picture_14.jpeg)
 
-![_page_15_Picture_1](pg044_v_axis_vid_out/_page_15_Picture_1.jpeg)
+![_page_15_Picture_1](IP/pg044_v_axis_vid_out/_page_15_Picture_1.jpeg)
 
 be asserted an arbitrary number of aclk cycles before the first pixel value is presented on tdata, as long as a tvalid is not asserted.
 
@@ -416,7 +416,7 @@ The EOL signal, physically transmitted over the AXI4-Stream tlast signal, marks 
 
 # *Chapter 3*
 
-![_page_16_Picture_1](pg044_v_axis_vid_out/_page_16_Picture_1.jpeg)
+![_page_16_Picture_1](IP/pg044_v_axis_vid_out/_page_16_Picture_1.jpeg)
 
 X-Ref Target - Figure 3-1
 
@@ -434,7 +434,7 @@ The video outputs of the AXI4 Stream to Video Out core should be connected to th
 
 [Figure](#page-16-2) [3-1](#page-16-2) shows that the AXI4-Stream to Video Out core is used in conjunction with the Video Timing Controller, which generates the video timing used for the video output. The
 
-![_page_17_Picture_1](pg044_v_axis_vid_out/_page_17_Picture_1.jpeg)
+![_page_17_Picture_1](IP/pg044_v_axis_vid_out/_page_17_Picture_1.jpeg)
 
 timing parameters for the Video Timing Controller must match the video line standard (active pixels per line and active lines per frame) of the video data on the AXI4-Stream interface. Otherwise, it is impossible for the output_sync section to lock the VTC timing to the incoming video. Also, the video clock must be synchronous with the original source of the video on the AXI4-Stream bus. That is, both the AXI4-Stream video and the video timing controller must be roughly isochronous such that the frame rates are identical, with no long term drift.
 
@@ -460,7 +460,7 @@ The ACLKEN pin facilitates:
 
 In general, the core does not need to be reset during normal operation. The core will continuously and automatically attempt to lock the video output to the incoming AXI4-video stream until successful. The state machine in the output synchronizer block
 
-![_page_18_Picture_1](pg044_v_axis_vid_out/_page_18_Picture_1.jpeg)
+![_page_18_Picture_1](IP/pg044_v_axis_vid_out/_page_18_Picture_1.jpeg)
 
 detects when the video is not locked to the AXI4-Stream. It resets the FIFO and starts an initialization sequence. Whenever it is detected that the output is not locked, the reset and initialize sequence is repeated.
 
@@ -482,7 +482,7 @@ FIFO Initial Fill Level = 32 + Nhactive * (1- R) + Nhstall * (1/R)
 
 ![_page_18_Picture_13](pg044_v_axis_vid_out/_page_18_Picture_13.jpeg)
 
-![_page_19_Picture_1](pg044_v_axis_vid_out/_page_19_Picture_1.jpeg)
+![_page_19_Picture_1](IP/pg044_v_axis_vid_out/_page_19_Picture_1.jpeg)
 
 where Nhactive is the number of clock ticks for the line active period. Nhblank is the number of clock ticks for the horizontal blanking period. Nhstall is the number of clock ticks that the incoming stream is stalled for a horizontal active period. R is the clock ratio computed as Faclk/Fvclk.
 
@@ -506,7 +506,7 @@ In video processing, two basic configurations are used for output timing: with f
 
 There are two timing modes supported: slave timing mode and master timing mode. In slave mode, the VTC generator is a slave to the Video Out core which controls it through clock enable. In master mode, the VTC is the timing master for the output side of the VDMA, the output processing cores, and the Video Out core. In master mode, the Video Out core
 
-![_page_20_Picture_1](pg044_v_axis_vid_out/_page_20_Picture_1.jpeg)
+![_page_20_Picture_1](IP/pg044_v_axis_vid_out/_page_20_Picture_1.jpeg)
 
 does not control the VTC generator timing; instead, it uses the VTC timing as a reference, and synchronizes the video pipeline to it.
 
@@ -527,7 +527,7 @@ Based on your configuration of the FIFO hysteresis (or fill level), the synchron
 
 [Figure](#page-21-0) [3-2](#page-21-0) shows an example of slave timing mode.
 
-![_page_21_Picture_1](pg044_v_axis_vid_out/_page_21_Picture_1.jpeg)
+![_page_21_Picture_1](IP/pg044_v_axis_vid_out/_page_21_Picture_1.jpeg)
 
 ![_page_21_Figure_2](pg044_v_axis_vid_out/_page_21_Figure_2.jpeg)
 
@@ -543,7 +543,7 @@ The master timing mode is used when the VTC phase relationship to the incoming s
 
 [Figure](#page-22-0) [3-3](#page-22-0) shows an example of Master timing mode.
 
-![_page_22_Picture_1](pg044_v_axis_vid_out/_page_22_Picture_1.jpeg)
+![_page_22_Picture_1](IP/pg044_v_axis_vid_out/_page_22_Picture_1.jpeg)
 
 X-Ref Target - Figure 3-4
 
@@ -561,7 +561,7 @@ You have control over phase relationship between the incoming stream and VTC. [F
 
 <span id="page-22-1"/>*Figure 3‐4:* **Genlock with VDMA - Master Timing Mode**
 
-![_page_23_Picture_1](pg044_v_axis_vid_out/_page_23_Picture_1.jpeg)
+![_page_23_Picture_1](IP/pg044_v_axis_vid_out/_page_23_Picture_1.jpeg)
 
 ## <span id="page-23-0"/>**Interlaced Operation**
 
@@ -577,7 +577,7 @@ To support standard definition video input such as PAL and NTSC, the Video In to
 
 The AXI4-Stream to Video Out core has a field ID input, fid, sampled in time with the AXI4-Stream input bus. This fid bit must be asserted by the upstream source of AXI4-Stream video. For systems without a frame buffer or de-interlacing, the field ID input originates from the Video In core, as shown in [Figure](#page-24-0) [3-6](#page-24-0).
 
-![_page_24_Picture_1](pg044_v_axis_vid_out/_page_24_Picture_1.jpeg)
+![_page_24_Picture_1](IP/pg044_v_axis_vid_out/_page_24_Picture_1.jpeg)
 
 ![_page_24_Figure_2](pg044_v_axis_vid_out/_page_24_Figure_2.jpeg)
 
@@ -589,7 +589,7 @@ The AXI4-Stream to Video Out core has a field ID input, fid, sampled in time wit
 
 A deinterlacer can be used after the Video In to AXI4-Stream core to convert the video format from interlaced to progressive. In this case, the deinterlacer uses the field ID bit, fid, from the Video In to AXI4-Stream core, as shown in [Figure](#page-25-0) [3-7.](#page-25-0)
 
-![_page_25_Picture_1](pg044_v_axis_vid_out/_page_25_Picture_1.jpeg)
+![_page_25_Picture_1](IP/pg044_v_axis_vid_out/_page_25_Picture_1.jpeg)
 
 <span id="page-25-1"/>X-Ref Target - Figure 3-8
 
@@ -603,7 +603,7 @@ A deinterlacer can be used after the Video In to AXI4-Stream core to convert the
 
 *Figure 3‐8:* **Timing of Field ID for AXI4-Stream**
 
-![_page_26_Picture_1](pg044_v_axis_vid_out/_page_26_Picture_1.jpeg)
+![_page_26_Picture_1](IP/pg044_v_axis_vid_out/_page_26_Picture_1.jpeg)
 
 # <span id="page-26-0"/>**Module Descriptions**
 
@@ -630,7 +630,7 @@ The buffering requirements are dependent on the ratio of the AXI4-Stream data ra
 
 The function of the write logic is to control the handshaking for the AXI4-Stream bus and to accept pixels from this bus as rapidly as possible. In general, the strategy for Video Over AXI4-Stream is downstream-greedy. That is, downstream modules take pixels as soon as they are available and there is buffer space to accommodate them. Because the AXI4-Stream to Video Out core is at the end of the pipeline, it strives to fill its FIFO as fast as possible.
 
-![_page_27_Picture_1](pg044_v_axis_vid_out/_page_27_Picture_1.jpeg)
+![_page_27_Picture_1](IP/pg044_v_axis_vid_out/_page_27_Picture_1.jpeg)
 
 The Write Logic controls the tready handshaking signal based on the full flag from the FIFO. Whenever there is room in the FIFO, tready is asserted. When tvalid becomes active while tready is asserted, the FIFO is written. The tready signal is asserted except when there is almost no space available in the FIFO. Usually the FIFO will empty at the end of the active line when the downstream core is still taking pixels, but the incoming video data is in the horizontal blanking period and no pixels are entering the FIFO.
 
@@ -664,15 +664,15 @@ For either Slave or Master timing mode, the operation of the self synchronizing 
 
 [Figure](#page-29-0) [3-10](#page-29-0) expands the self synchronizer flow chart run phase into more detailed processes. After the initial alignment and FIFO fill level are achieved, the Fine Alignment process beings. Fine alignment ensures that EOL's and SOF's are matching between consecutive lines and frames, respectively. When the bridge is configured in Slave mode, if there is a mismatch indicating that the VTC is leading the FIFO, the synchronizer automatically increases the VTC lag. In Master mode there is no such mechanism and relies solely on initial coarse alignment.
 
-![_page_29_Picture_1](pg044_v_axis_vid_out/_page_29_Picture_1.jpeg)
+![_page_29_Picture_1](IP/pg044_v_axis_vid_out/_page_29_Picture_1.jpeg)
 
-![_page_29_Figure_2](pg044_v_axis_vid_out/_page_29_Figure_2.jpeg)
+![_page_29_Figure_2](IP/pg044_v_axis_vid_out/_page_29_Figure_2.jpeg)
 
 ![_page_29_Figure_3](pg044_v_axis_vid_out/_page_29_Figure_3.jpeg)
 
 <span id="page-29-0"/>The fine tuning process is shown in more detail in [Figure](#page-30-0) [3-11.](#page-30-0)
 
-![_page_30_Picture_1](pg044_v_axis_vid_out/_page_30_Picture_1.jpeg)
+![_page_30_Picture_1](IP/pg044_v_axis_vid_out/_page_30_Picture_1.jpeg)
 
 ![_page_30_Figure_2](pg044_v_axis_vid_out/_page_30_Figure_2.jpeg)
 
@@ -706,11 +706,11 @@ The output synchronizer is shown in [Figure](#page-31-0) [3-12.](#page-31-0) Thi
 
 [Figure](#page-33-0) [3-13](#page-33-0) is a state diagram of the state machine of the output synchronizer for slave timing mode. [Figure](#page-34-0) [3-14](#page-34-0) is a state diagram of the output synchronizer state machine for master timing mode. They both execute the initialize-run algorithm described in [Algorithm](#page-27-0). Initialization consists of a coarse alignment, setting additional lag, and fine tuning. When the EOLs are aligned, and matching SOFs occur, the state machine goes to the "EOLs Matched" state. If matching SOFs occur a second time, the "Locked" state is entered, which concludes initialization. It will remain in this state as long the system is stable.
 
-![_page_32_Picture_1](pg044_v_axis_vid_out/_page_32_Picture_1.jpeg)
+![_page_32_Picture_1](IP/pg044_v_axis_vid_out/_page_32_Picture_1.jpeg)
 
 The initialization process is done over three frame times. The first is waiting for the FIFO SOF. The second is for the fine tuning to align EOLs. The third is basically a double check that the EOLs and SOFs are aligned. If an SOF mismatch occurs during fine tuning, it means that fine tuning has failed to align within the frame time. In this case, the initialization process is re-started. Also, in the "EOLs Matched" or "Locked" states, EOL and SOF matching is continuously checked. If there is any mismatch, it means the output is unlocked, and the initialization is re-started.
 
-![_page_33_Picture_1](pg044_v_axis_vid_out/_page_33_Picture_1.jpeg)
+![_page_33_Picture_1](IP/pg044_v_axis_vid_out/_page_33_Picture_1.jpeg)
 
 ![_page_33_Figure_2](pg044_v_axis_vid_out/_page_33_Figure_2.jpeg)
 
@@ -718,7 +718,7 @@ The initialization process is done over three frame times. The first is waiting 
 
 <span id="page-33-0"/>[Figure](#page-34-0) [3-14](#page-34-0) is a state diagram of the state machine of the output synchronizer for master timing mode.
 
-![_page_34_Picture_1](pg044_v_axis_vid_out/_page_34_Picture_1.jpeg)
+![_page_34_Picture_1](IP/pg044_v_axis_vid_out/_page_34_Picture_1.jpeg)
 
 ![_page_34_Figure_2](pg044_v_axis_vid_out/_page_34_Figure_2.jpeg)
 
@@ -726,7 +726,7 @@ The initialization process is done over three frame times. The first is waiting 
 
 ![_page_35_Picture_0](pg044_v_axis_vid_out/_page_35_Picture_0.jpeg)
 
-![_page_35_Picture_1](pg044_v_axis_vid_out/_page_35_Picture_1.jpeg)
+![_page_35_Picture_1](IP/pg044_v_axis_vid_out/_page_35_Picture_1.jpeg)
 
 # <span id="page-35-0"/>Design Flow Steps
 
@@ -750,7 +750,7 @@ For details, see the sections, "Working with IP" and "Customizing IP for the Des
 
 If you are customizing and generating the core in the Vivado IP Integrator, see the *Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator* (UG994) [\[Ref](#page-52-8) [13\](#page-52-8) for detailed information. IP Integrator might auto-compute certain configuration values when validating or generating the design. To check whether the values do change, see the description of the parameter in this chapter. To view the parameter value you can run the validate_bd_design command in the Tcl console.
 
-![_page_36_Picture_1](pg044_v_axis_vid_out/_page_36_Picture_1.jpeg)
+![_page_36_Picture_1](IP/pg044_v_axis_vid_out/_page_36_Picture_1.jpeg)
 
 *Note:* Figures in this chapter are illustrations of the Vivado IDE. This layout might vary from the current version.
 
@@ -768,7 +768,7 @@ The GUI displays a representation of the IP symbol on the left side, and the par
 - **Output Component Width**: Specifies the video component bit width over the output video data bus.
 - **Clock Mode**: The clock mode is used to specify whether the AXI4-Stream input and Video output signals are clocked using common or independent clocks.
 
-![_page_37_Picture_1](pg044_v_axis_vid_out/_page_37_Picture_1.jpeg)
+![_page_37_Picture_1](IP/pg044_v_axis_vid_out/_page_37_Picture_1.jpeg)
 
 - **Video Format**: Specifies the video format used. The video formats are specified in the *Video IP: AXI Feature Adoption* section of the *Vivado AXI Reference Guide* (UG1037) [\[Ref](#page-52-2) [4\](#page-52-2) The format selected determines the number of components used. The number of components (1-4) is multiplied by pixels per clock and the component width to determine the width of the video data bus, v_data. In turn, this width is rounded up to the nearest factor of 8 to determine the width of the AXI4-Stream data bus, m_axis_video_tdata. For example, if the component width is 14, pixels per clock is 2, and the Video Format is RGB (3 components), the vid_data is 84 bits wide and m_axis_video_tdata is 88 bits. When using IP Integrator, this parameter is automatically computed based on the Video Format of the video IP core connected to the slave AXI-Stream video interface.
 - **FIFO Depth**: Specifies the number of locations in the input FIFO. The options for FIFO depth are 32, 1024, 2048, 4096, and 8192.
@@ -790,7 +790,7 @@ There are no device, package, or speed grade requirements for this core. This co
 
 The pixel clock frequency is the required frequency for this core. See [Maximum Frequencies](#page-7-3)  [in Chapter](#page-7-3) [2](#page-7-3).
 
-![_page_38_Picture_1](pg044_v_axis_vid_out/_page_38_Picture_1.jpeg)
+![_page_38_Picture_1](IP/pg044_v_axis_vid_out/_page_38_Picture_1.jpeg)
 
 ## **Clock Management**
 
@@ -822,7 +822,7 @@ For details about synthesis and implementation, see "Synthesizing IP" and "Imple
 
 # *Chapter 5*
 
-![_page_39_Picture_1](pg044_v_axis_vid_out/_page_39_Picture_1.jpeg)
+![_page_39_Picture_1](IP/pg044_v_axis_vid_out/_page_39_Picture_1.jpeg)
 
 # <span id="page-39-0"/>Detailed Example Design
 
@@ -839,7 +839,7 @@ For a comprehensive listing of Video and Imaging application notes, white papers
 
 *Chapter 6*
 
-![_page_40_Picture_1](pg044_v_axis_vid_out/_page_40_Picture_1.jpeg)
+![_page_40_Picture_1](IP/pg044_v_axis_vid_out/_page_40_Picture_1.jpeg)
 
 # <span id="page-40-0"/>Test Bench
 
@@ -866,7 +866,7 @@ Included in this file are the following modules:
 - test_vid_out
 - phy_emulation
 
-![_page_41_Picture_1](pg044_v_axis_vid_out/_page_41_Picture_1.jpeg)
+![_page_41_Picture_1](IP/pg044_v_axis_vid_out/_page_41_Picture_1.jpeg)
 
 ## **Test Bench Structure**
 
@@ -884,7 +884,7 @@ The AXI4-Stream to Video Out core instance under test.
 - timing_gen
 The timing generator module generates video timing based on the parameters specified by the test program. It also generates the video data that is input to the DUT.
 
-![_page_42_Picture_1](pg044_v_axis_vid_out/_page_42_Picture_1.jpeg)
+![_page_42_Picture_1](IP/pg044_v_axis_vid_out/_page_42_Picture_1.jpeg)
 
 - axis_gen
 AXI4-Stream generator. This module generates the video timing based on the parameters specified by the test program. It also emulates the AXI4-Stream master bus which interfaces to the DUT.
@@ -897,7 +897,7 @@ The video PHY emulator simulates the video PHY interface driven by the DUT. It g
 
 *Appendix A*
 
-![_page_43_Picture_1](pg044_v_axis_vid_out/_page_43_Picture_1.jpeg)
+![_page_43_Picture_1](IP/pg044_v_axis_vid_out/_page_43_Picture_1.jpeg)
 
 # <span id="page-43-0"/>Verification, Compliance, and Interoperability
 
@@ -921,13 +921,13 @@ The AXI4-Stream input interface is compatible with any video processing block th
 
 The video output is compatible with digital video PHYs such as DVI that accept data in the format provided: Component video data, syncs, blanks, and data valid. With the addition of
 
-![_page_44_Picture_1](pg044_v_axis_vid_out/_page_44_Picture_1.jpeg)
+![_page_44_Picture_1](IP/pg044_v_axis_vid_out/_page_44_Picture_1.jpeg)
 
 additional sync embed logic external to the core, it can also interface with many other digital standards such as HDMI and SDI.
 
 *Appendix B*
 
-![_page_45_Picture_1](pg044_v_axis_vid_out/_page_45_Picture_1.jpeg)
+![_page_45_Picture_1](IP/pg044_v_axis_vid_out/_page_45_Picture_1.jpeg)
 
 # <span id="page-45-0"/>Upgrading
 
@@ -970,7 +970,7 @@ Added the following ports:
 
 *Appendix C*
 
-![_page_47_Picture_1](pg044_v_axis_vid_out/_page_47_Picture_1.jpeg)
+![_page_47_Picture_1](IP/pg044_v_axis_vid_out/_page_47_Picture_1.jpeg)
 
 # <span id="page-47-0"/>Debugging
 
@@ -996,7 +996,7 @@ Answer Records for this core are listed below, and can also be located by using 
 - Tool message(s)
 - Summary of the issue encountered
 
-![_page_48_Picture_1](pg044_v_axis_vid_out/_page_48_Picture_1.jpeg)
+![_page_48_Picture_1](IP/pg044_v_axis_vid_out/_page_48_Picture_1.jpeg)
 
 A filter search is available after results are returned to further target the results.
 
@@ -1031,7 +1031,7 @@ The AXI4-Stream to Video Out core is used in several reference designs and appli
 
 The Vivado® Design Suite debug feature inserts logic analyzer and virtual I/O cores directly into your design. The debug feature also allows you to set trigger conditions to capture application and integrated block port signals in hardware. Captured signals can then be
 
-![_page_49_Picture_1](pg044_v_axis_vid_out/_page_49_Picture_1.jpeg)
+![_page_49_Picture_1](IP/pg044_v_axis_vid_out/_page_49_Picture_1.jpeg)
 
 analyzed. This feature in the Vivado IDE is used for logic debugging and validation of a design running in Xilinx.
 
@@ -1117,7 +1117,7 @@ Xilinx Design Hubs provide links to documentation organized by design tasks and 
 
 For more information on Documentation Navigator, see the [Documentation Navigator](https://www.xilinx.com/cgi-bin/docs/rdoc?t=docnav) page on the Xilinx website.
 
-![_page_52_Picture_1](pg044_v_axis_vid_out/_page_52_Picture_1.jpeg)
+![_page_52_Picture_1](IP/pg044_v_axis_vid_out/_page_52_Picture_1.jpeg)
 
 # <span id="page-52-0"/>**References**
 
@@ -1150,7 +1150,7 @@ The following table shows the revision history for this document.
 | 12/18/2013 | 3.0     | Added UltraScale Architecture support.                                                  |
 | 10/02/2013 | 3.0     | Sync document version with core version. Updated Constraints and Migration<br>chapters. |
 
-![_page_53_Picture_1](pg044_v_axis_vid_out/_page_53_Picture_1.jpeg)
+![_page_53_Picture_1](IP/pg044_v_axis_vid_out/_page_53_Picture_1.jpeg)
 
 | Date       | Version | Revision                                                                                                                                            |
 |------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------|

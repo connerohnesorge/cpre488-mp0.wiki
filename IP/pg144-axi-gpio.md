@@ -6,9 +6,9 @@
 
 **PG144 October 5, 2016**
 
-![_page_0_Picture_4](pg144-axi-gpio/_page_0_Picture_4.jpeg)
+![_page_0_Picture_4](IP/pg144-axi-gpio/_page_0_Picture_4.jpeg)
 
-![_page_1_Picture_0](pg144-axi-gpio/_page_1_Picture_0.jpeg)
+![_page_1_Picture_0](IP/pg144-axi-gpio/_page_1_Picture_0.jpeg)
 
 # Table of Contents
 
@@ -59,7 +59,7 @@
 |------------------------------------------|--|
 | Upgrading in the Vivado Design Suite 28  |  |
 
-![_page_2_Picture_0](pg144-axi-gpio/_page_2_Picture_0.jpeg)
+![_page_2_Picture_0](IP/pg144-axi-gpio/_page_2_Picture_0.jpeg)
 
 #### **[Appendix](#page-28-0) [B:](#page-28-0) [Debugging](#page-28-0)**
 
@@ -77,11 +77,11 @@
 | Revision History 33                     |  |
 | Please Read: Important Legal Notices 34 |  |
 
-![_page_2_Picture_6](pg144-axi-gpio/_page_2_Picture_6.jpeg)
+![_page_2_Picture_6](_page_2_Picture_6.jpeg)
 
-![_page_3_Picture_0](pg144-axi-gpio/_page_3_Picture_0.jpeg)
+![_page_3_Picture_0](_page_3_Picture_0.jpeg)
 
-![_page_3_Picture_1](pg144-axi-gpio/_page_3_Picture_1.jpeg)
+![_page_3_Picture_1](IP/pg144-axi-gpio/_page_3_Picture_1.jpeg)
 
 # **Introduction**
 
@@ -130,11 +130,11 @@ The Xilinx® LogiCORE™ IP AXI General Purpose Input/Output (GPIO) core provide
 Linux OS and driver support information is available from the [Linux GPIO Driver page](http://www.wiki.xilinx.com/Linux+GPIO+Driver)[.](http://wiki.xilinx.com)
 
 - <span id="page-3-3"/>3. For the supported versions of the tools, see the [Xilinx Design Tools: Release Notes Guide](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2016.3;t=vivado+release+notes).
-![_page_3_Picture_20](pg144-axi-gpio/_page_3_Picture_20.jpeg)
+![_page_3_Picture_20](_page_3_Picture_20.jpeg)
 
 *Chapter 1*
 
-![_page_4_Picture_1](pg144-axi-gpio/_page_4_Picture_1.jpeg)
+![_page_4_Picture_1](IP/pg144-axi-gpio/_page_4_Picture_1.jpeg)
 
 # <span id="page-4-0"/>Overview
 
@@ -148,11 +148,11 @@ The ports are configured dynamically for input or output by enabling or disablin
 
 The top-level block diagram of AXI GPIO core is shown in [Figure](#page-4-2) [1-1.](#page-4-2)
 
-![_page_4_Figure_7](pg144-axi-gpio/_page_4_Figure_7.jpeg)
+![_page_4_Figure_7](_page_4_Figure_7.jpeg)
 
 *Figure 1-1:* **AXI GPIO Block Diagram**
 
-![_page_5_Picture_1](pg144-axi-gpio/_page_5_Picture_1.jpeg)
+![_page_5_Picture_1](IP/pg144-axi-gpio/_page_5_Picture_1.jpeg)
 
 ### **AXI4-Lite Interface**
 
@@ -180,7 +180,7 @@ Information about this and other Xilinx LogiCORE IP modules is available at the 
 
 ## *Chapter 2*
 
-![_page_6_Picture_1](pg144-axi-gpio/_page_6_Picture_1.jpeg)
+![_page_6_Picture_1](IP/pg144-axi-gpio/_page_6_Picture_1.jpeg)
 
 # <span id="page-6-0"/>Product Specification
 
@@ -208,7 +208,7 @@ The summary of performance FMAX is shown in [Table](#page-6-1) [2-1.](#page-6-1)
 |------------------------------------------------------|
 |------------------------------------------------------|
 
-![_page_7_Picture_1](pg144-axi-gpio/_page_7_Picture_1.jpeg)
+![_page_7_Picture_1](IP/pg144-axi-gpio/_page_7_Picture_1.jpeg)
 
 [Table](#page-7-1) [2-2](#page-7-1) shows the resource utilization for AXI GPIO for 7 series FPGAs. These values were generated using the Vivado® Design Suite.
 
@@ -232,7 +232,7 @@ The summary of performance FMAX is shown in [Table](#page-6-1) [2-1.](#page-6-1)
 
 <span id="page-7-1"/><span id="page-7-0"/>*Table 2-2:* **Resource Utilization for 7 Series FPGAs**
 
-![_page_8_Picture_1](pg144-axi-gpio/_page_8_Picture_1.jpeg)
+![_page_8_Picture_1](IP/pg144-axi-gpio/_page_8_Picture_1.jpeg)
 
 ## <span id="page-8-0"/>**Port Descriptions**
 
@@ -268,7 +268,7 @@ The AXI GPIO I/O signals are listed and described in [Table](#page-8-4) [2-3.](#
 - <span id="page-8-2"/>3. By default, the Vivado Design Suite (IP integrator) auto inserts a 3-state buffer which is available in the top of the HDL file after you generate the wrapper file.
 - <span id="page-8-5"/>4. You can choose the default value of the general purpose outputs (*io_o, *io_t) while customizing the core.
 
-![_page_9_Picture_1](pg144-axi-gpio/_page_9_Picture_1.jpeg)
+![_page_9_Picture_1](IP/pg144-axi-gpio/_page_9_Picture_1.jpeg)
 
 # <span id="page-9-0"/>**Register Space**
 
@@ -309,7 +309,7 @@ Depending on the value of certain configuration parameters, some of these regist
 | Enable          | 0                      |           | No       |            |           |                            |
 | Interrupt       | 1                      | NA        |          |            |           | Yes                        |
 
-![_page_10_Picture_1](pg144-axi-gpio/_page_10_Picture_1.jpeg)
+![_page_10_Picture_1](IP/pg144-axi-gpio/_page_10_Picture_1.jpeg)
 
 <span id="page-10-0"/>X-Ref Target - Figure 2-1
 
@@ -321,7 +321,7 @@ There are two GPIO data registers (GPIO_DATA and GPIO2_DATA), one corresponding 
 
 The AXI GPIO Data Register is shown in [Figure](#page-10-0) [2-1,](#page-10-0) and [Table](#page-10-1) [2-6](#page-10-1) details the functionality of this register.
 
-![_page_10_Figure_6](pg144-axi-gpio/_page_10_Figure_6.jpeg)
+![_page_10_Figure_6](_page_10_Figure_6.jpeg)
 
 *Figure 2-1:* **AXI GPIO Data Register**
 
@@ -336,7 +336,7 @@ The AXI GPIO Data Register is shown in [Figure](#page-10-0) [2-1,](#page-10-0) a
 | [GPIOx_Width-1 :0] | GPIOx_DATA | Read/Write     | GPIO: Default Output Value<br>GPIO2: Default Output Value | AXI GPIO Data Register.<br>For each I/O bit programmed<br>as input:<br>•<br>R: Reads value on the input<br>pin.<br>•<br>W: No effect.<br>For each I/O bit programmed<br>as output:<br>•<br>R: Reads to these bits<br>always return zeros<br>•<br>W: Writes value to the<br>corresponding AXI GPIO |
 |                    |            |                |                                                           | data register bit and output<br>pin.                                                                                                                                                                                                                                                              |
 
-![_page_11_Picture_1](pg144-axi-gpio/_page_11_Picture_1.jpeg)
+![_page_11_Picture_1](_page_11_Picture_1.jpeg)
 
 <span id="page-11-1"/>X-Ref Target - Figure 2-2
 
@@ -348,7 +348,7 @@ There are two AXI GPIO 3-state control registers (GPIO_TRI and GPIO2_TRI), one c
 
 The AXI GPIO 3-state control register is shown in [Figure](#page-11-1) [2-2;](#page-11-1) the register function is described in [Table](#page-11-2) [2-7.](#page-11-2)
 
-![_page_11_Figure_6](pg144-axi-gpio/_page_11_Figure_6.jpeg)
+![_page_11_Figure_6](_page_11_Figure_6.jpeg)
 
 *Figure 2-2:* **AXI GPIO Three-State Register**
 
@@ -370,7 +370,7 @@ The AXI GPIO 3-state control register is shown in [Figure](#page-11-1) [2-2;](#p
 
 The AXI GPIO core can be configured under the control of the Enable Interrupt parameter to generate a level interrupt when a transition occurs in any of the channel inputs. The GPIO interface module includes interrupt detection logic to identify any transition on channel inputs. When a transition is detected, it is indicated to the Interrupt Controller module. The Interrupt Controller module implements the necessary registers to enable and maintain the status of the interrupts.
 
-![_page_12_Picture_1](pg144-axi-gpio/_page_12_Picture_1.jpeg)
+![_page_12_Picture_1](IP/pg144-axi-gpio/_page_12_Picture_1.jpeg)
 
 To support interrupt capability for channels, the Interrupt Controller module implements the following registers:
 
@@ -384,7 +384,7 @@ The Global Interrupt Enable register provides the master enable/disable for the 
 
 *Note:* Because this is the master bit to control interrupt generation, it must be set to generate interrupts, even if the interrupts are enabled in the IP Interrupt Enable Register (IP IER). The bit definition for Global Interrupt Enable Register is given in [Table](#page-12-2) [2-8](#page-12-2).
 
-![_page_12_Figure_9](pg144-axi-gpio/_page_12_Figure_9.jpeg)
+![_page_12_Figure_9](_page_12_Figure_9.jpeg)
 
 *Figure 2-3:* **Global Interrupt Enable Register**
 
@@ -397,7 +397,7 @@ The Global Interrupt Enable register provides the master enable/disable for the 
 
 <span id="page-12-1"/>X-Ref Target - Figure 2-3
 
-![_page_13_Picture_1](pg144-axi-gpio/_page_13_Picture_1.jpeg)
+![_page_13_Picture_1](IP/pg144-axi-gpio/_page_13_Picture_1.jpeg)
 
 <span id="page-13-1"/>X-Ref Target - Figure 2-4
 
@@ -405,13 +405,13 @@ The Global Interrupt Enable register provides the master enable/disable for the 
 
 The IP Interrupt Enable Register (IPIER) and IP Interrupt Status Register (IPISR), shown in [Figure](#page-13-1) [2-4,](#page-13-1) provide a bit for each of the interrupts. These registers are valid only if the Enable Interrupt parameter is set.
 
-![_page_13_Picture_4](pg144-axi-gpio/_page_13_Picture_4.jpeg)
+![_page_13_Picture_4](_page_13_Picture_4.jpeg)
 
 **IMPORTANT:** *The interrupt enable bits in the IP Interrupt Enable Register have a one-to-one correspondence with the status bits in the IP Interrupt Status Register. The interrupt events are registered in the IP Interrupt Status Register by the AXI4-Lite clock, and therefore the change in the input port must be stable for at least one clock period to guarantee interrupt capture. Each IPISR register bit can be set or cleared through software by the Toggle-On-Write behavior.*
 
 The bit definitions for IP Interrupt Enable Register and IP Interrupt Status Register are given in [Table](#page-13-2) [2-9](#page-13-2) and [Table](#page-13-3) [2-10](#page-13-3) respectively.
 
-![_page_13_Figure_7](pg144-axi-gpio/_page_13_Figure_7.jpeg)
+![_page_13_Figure_7](_page_13_Figure_7.jpeg)
 
 *Figure 2-4:* **IP Interrupt Enable and IP Interrupt Status Register**
 
@@ -437,7 +437,7 @@ The bit definitions for IP Interrupt Enable Register and IP Interrupt Status Reg
 
 *Chapter 3*
 
-![_page_14_Picture_1](pg144-axi-gpio/_page_14_Picture_1.jpeg)
+![_page_14_Picture_1](IP/pg144-axi-gpio/_page_14_Picture_1.jpeg)
 
 # <span id="page-14-0"/>Designing with the Core
 
@@ -455,7 +455,7 @@ The GPIOx_DATA and the GPIOx_TRI registers are reset to the values set on the Vi
 
 If the interrupt is enabled, a transition on any input causes a level interrupt. There are independent interrupt enable and interrupt status bits for each channel if dual channel operation is used.
 
-![_page_15_Picture_1](pg144-axi-gpio/_page_15_Picture_1.jpeg)
+![_page_15_Picture_1](IP/pg144-axi-gpio/_page_15_Picture_1.jpeg)
 
 ### <span id="page-15-0"/>**Programming Sequence**
 
@@ -485,9 +485,9 @@ The AXI GPIO operates on the s_axi_aclk.
 
 The AXI GPIO is reset when s_axi_aresetn is asserted. This is an active-Low reset synchronous to s_axi_aclk clock.
 
-![_page_16_Picture_0](pg144-axi-gpio/_page_16_Picture_0.jpeg)
+![_page_16_Picture_0](_page_16_Picture_0.jpeg)
 
-![_page_16_Picture_1](pg144-axi-gpio/_page_16_Picture_1.jpeg)
+![_page_16_Picture_1](IP/pg144-axi-gpio/_page_16_Picture_1.jpeg)
 
 # <span id="page-16-2"/><span id="page-16-0"/>Design Flow Steps
 
@@ -511,7 +511,7 @@ You can customize the IP for use in your design by specifying values for the var
 - 3. In the View by Function pane, expand **Embedded Processing/AXI Peripheral & Low Speed Peripheral** and select **AXI GPIO**.
 - 4. Double-click the IP, or select the **Customize IP** command from the toolbar or right-click menu.
 
-![_page_17_Picture_1](pg144-axi-gpio/_page_17_Picture_1.jpeg)
+![_page_17_Picture_1](IP/pg144-axi-gpio/_page_17_Picture_1.jpeg)
 
 For details, see:
 
@@ -534,7 +534,7 @@ This option sets this GPIO channel bits in input mode only. By default, the opti
 
 This option sets this GPIO channel bits in output mode only. By default, the option is unchecked.
 
-![_page_18_Picture_1](pg144-axi-gpio/_page_18_Picture_1.jpeg)
+![_page_18_Picture_1](IP/pg144-axi-gpio/_page_18_Picture_1.jpeg)
 
 #### **GPIO Width**
 
@@ -560,7 +560,7 @@ These fields get activated only when **Enable Dual Channel** is checked. All the
 
 This parameter enables interrupt control logic and interrupt registers in GPIO module. By default, the option is unchecked, that is, interrupts are not enabled.
 
-![_page_19_Picture_1](pg144-axi-gpio/_page_19_Picture_1.jpeg)
+![_page_19_Picture_1](IP/pg144-axi-gpio/_page_19_Picture_1.jpeg)
 
 ### **User Parameters**
 
@@ -603,7 +603,7 @@ This parameter enables interrupt control logic and interrupt registers in GPIO m
 | 0                                    |                      |               |  |
 | 1                                    |                      |               |  |
 
-![_page_20_Picture_1](pg144-axi-gpio/_page_20_Picture_1.jpeg)
+![_page_20_Picture_1](IP/pg144-axi-gpio/_page_20_Picture_1.jpeg)
 
 ### **Output Generation**
 
@@ -645,13 +645,13 @@ This section is not applicable for this IP core.
 
 This section is not applicable for this IP core.
 
-![_page_21_Picture_1](pg144-axi-gpio/_page_21_Picture_1.jpeg)
+![_page_21_Picture_1](IP/pg144-axi-gpio/_page_21_Picture_1.jpeg)
 
 # <span id="page-21-0"/>**Simulation**
 
 For comprehensive information about Vivado simulation components, as well as information about using supported third-party tools, see the *Vivado Design Suite User Guide: Logic Simulation* (UG900) [\[Ref](#page-31-8) [6\](#page-31-8).
 
-![_page_21_Picture_4](pg144-axi-gpio/_page_21_Picture_4.jpeg)
+![_page_21_Picture_4](_page_21_Picture_4.jpeg)
 
 **IMPORTANT:** *For cores targeting 7 series or Zynq®-7000 devices, UNIFAST libraries are not supported. Xilinx IP is tested and qualified with UNISIM libraries only.*
 
@@ -659,9 +659,9 @@ For comprehensive information about Vivado simulation components, as well as inf
 
 For details about synthesis and implementation, see the *Vivado Design Suite User Guide: Designing with IP* (UG896) [\[Ref](#page-31-4) [2\](#page-31-4)
 
-![_page_22_Picture_0](pg144-axi-gpio/_page_22_Picture_0.jpeg)
+![_page_22_Picture_0](_page_22_Picture_0.jpeg)
 
-![_page_22_Picture_1](pg144-axi-gpio/_page_22_Picture_1.jpeg)
+![_page_22_Picture_1](IP/pg144-axi-gpio/_page_22_Picture_1.jpeg)
 
 # <span id="page-22-0"/>Example Design
 
@@ -673,11 +673,11 @@ This chapter contains information about the example design provided in the Vivad
 
 The top module instantiates all components of the core and example design that are needed to implement the design in hardware, as shown in [Figure](#page-22-2) [5-1](#page-22-2). This includes the clock generator (clocking wizard), register configuration, data generator, and data checker modules.
 
-![_page_22_Figure_6](pg144-axi-gpio/_page_22_Figure_6.jpeg)
+![_page_22_Figure_6](_page_22_Figure_6.jpeg)
 
 *Figure 5-1:* **Block Diagram of Example Design**
 
-![_page_23_Picture_1](pg144-axi-gpio/_page_23_Picture_1.jpeg)
+![_page_23_Picture_1](IP/pg144-axi-gpio/_page_23_Picture_1.jpeg)
 
 - **Clock generator:** Clocking wizard is used to generate the clocks for the example design. MMCME2 is used to generate 100 MHz clock for s_axi_aclk. Device Under Test (DUT) and other modules of the example design are kept under reset until MMCME2 is locked.
 - **AXI Traffic Generator (ATG):** This module (IP) is configured in System Test Mode. All the AXI_GPIO related AXI4-Lite transactions are stored in the Coefficient file extension (COE) or Memory Initialization File (MIF) file. For more information, see the *AXI Traffic Generator LogiCORE IP Product Guide* (PG125) [\[Ref](#page-31-9) [7\](#page-31-9) The ATG automatically starts the AXI4-Lite transaction after coming out of reset.
@@ -708,7 +708,7 @@ You must provide stimulus as 0xA to these input pins, such as:
 - ° gpio_input(1) = 1
 - ° gpio_input(2) = 0
 
-![_page_24_Picture_1](pg144-axi-gpio/_page_24_Picture_1.jpeg)
+![_page_24_Picture_1](IP/pg144-axi-gpio/_page_24_Picture_1.jpeg)
 
 - ° gpio_input(3) = 1
 - On completion of a successful transaction, the GPIO_LED_7 glows.
@@ -743,7 +743,7 @@ A new project is automatically created in the selected directory and it is opene
 
 [Table](#page-25-1) [5-2](#page-25-1) lists the example demonstration test bench file delivered with the example design.
 
-![_page_25_Picture_1](pg144-axi-gpio/_page_25_Picture_1.jpeg)
+![_page_25_Picture_1](IP/pg144-axi-gpio/_page_25_Picture_1.jpeg)
 
 #### <span id="page-25-1"/>*Table 5-2:* **Example Demonstration Test Bench File**
 
@@ -761,7 +761,7 @@ A new project is automatically created in the selected directory and it is opene
 
 The XDC has all the necessary constraints needed to run the example design on the KC705 board. All the I/O constraints are commented in the XDC file.
 
-![_page_25_Figure_8](pg144-axi-gpio/_page_25_Figure_8.jpeg)
+![_page_25_Figure_8](_page_25_Figure_8.jpeg)
 
 **TIP:** *Uncomment all I/O constraints in the XDC file before implementing the design for a KC705 board.*
 
@@ -773,11 +773,11 @@ This section contains information about the test bench provided in the Vivado De
 
 [Figure](#page-25-3) [5-2](#page-25-3) shows test bench for AXI GPIO example design. The top-level test bench generates a 200 MHz differential and drives initial reset to the example design.
 
-![_page_25_Figure_13](pg144-axi-gpio/_page_25_Figure_13.jpeg)
+![_page_25_Figure_13](_page_25_Figure_13.jpeg)
 
 *Figure 5-2:* **AXI GPIO Example Design Test Bench**
 
-![_page_26_Picture_1](pg144-axi-gpio/_page_26_Picture_1.jpeg)
+![_page_26_Picture_1](IP/pg144-axi-gpio/_page_26_Picture_1.jpeg)
 
 # <span id="page-26-0"/>**Simulating the Example Design**
 
@@ -804,7 +804,7 @@ Test Failed ! Test Timed Out !
 
 # *Appendix A*
 
-![_page_27_Picture_1](pg144-axi-gpio/_page_27_Picture_1.jpeg)
+![_page_27_Picture_1](IP/pg144-axi-gpio/_page_27_Picture_1.jpeg)
 
 # <span id="page-27-0"/>Migrating and Upgrading
 
@@ -818,11 +818,11 @@ For information on migrating to the Vivado Design Suite, see *ISE to Vivado Desi
 
 There are no port or parameter changes.
 
-![_page_27_Picture_9](pg144-axi-gpio/_page_27_Picture_9.jpeg)
+![_page_27_Picture_9](_page_27_Picture_9.jpeg)
 
 *Appendix B*
 
-![_page_28_Picture_1](pg144-axi-gpio/_page_28_Picture_1.jpeg)
+![_page_28_Picture_1](IP/pg144-axi-gpio/_page_28_Picture_1.jpeg)
 
 # <span id="page-28-0"/>Debugging
 
@@ -850,7 +850,7 @@ Answer Records for this core can be located by using the Search Support box on t
 
 A filter search is available after results are returned to further target the results.
 
-![_page_29_Picture_1](pg144-axi-gpio/_page_29_Picture_1.jpeg)
+![_page_29_Picture_1](IP/pg144-axi-gpio/_page_29_Picture_1.jpeg)
 
 #### **Master Answer Record for the AXI GPIO**
 
@@ -879,7 +879,7 @@ Several internal signal are marked as debug signals. These can be easily added t
 
 See the *Vivado Design Suite User Guide: Programming and Debugging* (UG908) [Ref 9].
 
-![_page_30_Picture_1](pg144-axi-gpio/_page_30_Picture_1.jpeg)
+![_page_30_Picture_1](IP/pg144-axi-gpio/_page_30_Picture_1.jpeg)
 
 # <span id="page-30-0"/>**Hardware Debug**
 
@@ -897,7 +897,7 @@ Read from a register that does not have all 0s as a default to verify that the i
 - The interface is not being held in reset, and s_axi_areset is an active-Low reset.
 - If the simulation has been run, verify in simulation and/or a debug feature capture that the waveform is correct for accessing the AXI4-Lite interface.
 
-![_page_31_Picture_0](pg144-axi-gpio/_page_31_Picture_0.jpeg)
+![_page_31_Picture_0](IP/pg144-axi-gpio/_page_31_Picture_0.jpeg)
 
 *Appendix C*
 
@@ -924,7 +924,7 @@ For support resources such as Answers, Documentation, Downloads, and Forums, see
 - 11. *AXI Interconnect LogiCORE IP Product Guide* ([PG059](http://www.xilinx.com/cgi-bin/docs/ipdoc?c=axi_interconnect;v=latest;d=pg059-axi-interconnect.pdf))
 - 12. [ARM AMBA AXI4 Protocol Version: 2.0 Specification](http://www.arm.com/products/system-ip/amba/amba-open-specifications.php)
 
-![_page_32_Picture_1](pg144-axi-gpio/_page_32_Picture_1.jpeg)
+![_page_32_Picture_1](IP/pg144-axi-gpio/_page_32_Picture_1.jpeg)
 
 ## <span id="page-32-0"/>**Revision History**
 
@@ -949,7 +949,7 @@ The following table shows the revision history for this document.
 |            |         | •<br>Added support for Vivado IP integrator.                                                       |
 | 03/20/2013 | 1.0     | Initial Xilinx release of this product guide. It replaces ds744.                                   |
 
-![_page_33_Picture_1](pg144-axi-gpio/_page_33_Picture_1.jpeg)
+![_page_33_Picture_1](IP/pg144-axi-gpio/_page_33_Picture_1.jpeg)
 
 ### <span id="page-33-0"/>**Please Read: Important Legal Notices**
 

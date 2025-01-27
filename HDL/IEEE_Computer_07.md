@@ -194,7 +194,7 @@ In traditional hardware design systems, components comprise black boxes with lim
 
 r3herb.qxp 23/2/07 12:12 PM Page 55
 
-![_page_5_Figure_1](HDL/IEEE_Computer_07/_page_5_Figure_1.jpeg)
+![_page_5_Figure_1](IEEE_Computer_07/_page_5_Figure_1.jpeg)
 
 *Figure 1. Logical structure of application family for DP-based approximate string matching. Each level of design hierarchy has fixed interfaces to the components above and below that hierarchy. Within a hierarchical level, each component type has several possible implementations, which the fixed interface hides from other design layers.*
 
@@ -222,7 +222,7 @@ The application family defines the computation array's geometry. As shown in Fig
 
 Although the application family defines the computing array's form, sizes of PEs in the array depend on the specific family member. In string matching, for example, PE size depends on the number of bits in the string
 
-![_page_6_Figure_0](_page_6_Figure_0.jpeg)
+![_page_6_Figure_0](IEEE_Computer_07/_page_6_Figure_0.jpeg)
 
 r3herb.qxp 23/2/07 12:12 PM Page 56
 

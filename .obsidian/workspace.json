@@ -11,14 +11,12 @@
             "id": "b88131d4c87d42b3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "ZedBoard/ZedBoard_HW_UG_v2_2.md",
-                "mode": "source",
-                "source": false
+                "file": "Software Development and Embedded Linux/linux-device-drivers-3.0.pdf"
               },
-              "icon": "lucide-file",
-              "title": "ZedBoard_HW_UG_v2_2"
+              "icon": "lucide-file-text",
+              "title": "linux-device-drivers-3.0"
             }
           }
         ]
@@ -165,14 +163,20 @@
   },
   "active": "b88131d4c87d42b3",
   "lastOpenFiles": [
+    "flake.nix",
+    "Software Development and Embedded Linux/flake.nix",
+    "IP/pg144-axi-gpio.md",
+    "IP/pg044_v_axis_vid_out.md",
+    "IP/pg020_axi_vdma.md",
+    "IP/pg016_v_tc.md",
+    "IP/Basys2_VGA/Basys2_VGA.md",
+    "HDL/VHDL_Overview_S2024.md",
+    "ZedBoard/ZedBoard_HW_UG_v2_2.md",
     "ZedBoard/zedboard_CTT_v14.4_130322.md",
     "ZedBoard/ug873-zynq-ctt.md",
     "ZedBoard/ug873-zynq-ctt/_page_88_Picture_0.jpeg",
-    "IP/pg016_v_tc.md",
-    "IP/Basys2_VGA.md",
     "IP/pg016_v_tc/_page_0_Picture_3.jpeg",
     "IP/Basys2_VGA/_page_2_Figure_8.jpeg",
-    "HDL/VHDL_Overview_S2024.md",
     "HDL/ISU_488_common_mistakes.md",
     "HDL/IEEE_Computer_07.md",
     "HDL/VHDL_Overview_S2024/_page_169_Figure_4.jpeg",
@@ -187,7 +191,6 @@
     "ZedBoard/zedboard_CTT_v14.4_130322/_page_83_Picture_0.jpeg",
     "ZedBoard/zedboard_CTT_v14.4_130322",
     "ZedBoard/ZedBoard_HW_UG_v2_2/ZedBoard_HW_UG_v2_2_meta.json",
-    "ZedBoard/ZedBoard_HW_UG_v2_2.md",
     "ZedBoard/ZedBoard_HW_UG_v2_2",
     "Tools And Documentation/ug940-vivado-tutorial-embedded-design-2020-1/ug940-vivado-tutorial-embedded-design-2020-1_meta.json",
     "Tools And Documentation/ug940-vivado-tutorial-embedded-design-2020-1.md",
@@ -197,10 +200,6 @@
     "Tools And Documentation/ug1165-zynq-embedded-design-tutorial-2020-1",
     "Tools And Documentation/ug821-zynq-7000-swdev/ug821-zynq-7000-swdev_meta.json",
     "Tools And Documentation/ug821-zynq-7000-swdev.md",
-    "Tools And Documentation/ug821-zynq-7000-swdev",
-    "Tools And Documentation/ug898-vivado-embedded-design-2020-1.md",
-    "IP/pg020_axi_vdma.md",
-    "IP/pg144-axi-gpio.md",
-    "IP/pg044_v_axis_vid_out.md"
+    "Tools And Documentation/ug898-vivado-embedded-design-2020-1.md"
   ]
 }
