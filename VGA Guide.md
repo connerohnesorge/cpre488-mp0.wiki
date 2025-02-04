@@ -10,13 +10,8 @@ tags: []
 
 APPROX diagram:
 ![](Pasted%20image%2020250204064004.png)
-
-<details >
-<summary>Timing Diagram CHEATSHEET</summary>
-   ![vga-timing-dia.png](assets/imgs/vga-timing-dia.png)
-   ![](Pasted%20image%2020250204063742.png)
-<br>
-</details>
+![vga-timing-dia.png](assets/imgs/vga-timing-dia.png)
+![](Pasted%20image%2020250204063742.png)
 
 Components:
 
@@ -96,9 +91,13 @@ This signal is asserted when valid video data is present on the `s_axis_video_td
 
 The SOF signal may be asserted an arbitrary number of aclk cycles before the first pixel value is presented on tdata, as long as a tvalid is not asserted.
 
+**PROBS COMES FROM THE OUTPUT OF WHERE EVER `tdata` COMES FROM**
+
 #### `+ vtiming_in`
 
 Represents incoming video timing signals that help synchronize video processing. This includes horizontal and vertical synchronization pulses and active video region indicators.
+
+**MOST DEFINITELY COMES FROM THE OUTPUT OF THE TIMING CONTROLLER**
 
 #### `aclk`
 
@@ -141,6 +140,8 @@ Frame Identification signal used to distinguish between odd and even frames in i
 #### `vid_io_out_ce`
 
 Clock enable signal for video output. This signal ensures proper clocking and timing synchronization between video processing blocks.
+
+**MOST DEFINITELY COMES FROM THE OUTPUT OF THE TIMING CONTROLLER**
 
 #### summary
 
