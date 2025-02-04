@@ -34,6 +34,8 @@ The design uses:
 
 ## AXI4-Stream to Video Out
 
+### Inputs
+
 ![](Pasted%20image%2020250204063531.png)
 Inputs:
 
@@ -44,17 +46,17 @@ Inputs:
 - [ ] `s_axis_video_tuser`
 - [ ] `s_axis_video_tvalid`
 - [ ] `+ vtiming_in`
-- [ ] `ack`
-- [ ] `acken`
+- [ ] `aclk`
+- [ ] `acklen`
 - [ ] `aresetn`
 - [ ] `fid`
 - [ ] `vid_io_out_ce`
 
-### `video_in`
+#### `video_in`
 
 This signal represents the primary video data input, carrying pixel information in AXI4-Stream format. It is a structured signal set used to transfer video frames from an AXI4-Stream source.
 
-### `s_axis_video_tdata[23:0]`
+#### `s_axis_video_tdata[23:0]`
 
 This 24-bit data bus carries the pixel color information. Typically following an RGB888 format; i.e.
 
@@ -62,15 +64,15 @@ This 24-bit data bus carries the pixel color information. Typically following an
 - **Bits [15:8]** - Green component (8 bits)
 - **Bits [7:0]** - Blue component (8 bits)
 
-### `s_axis_video_tlast`
+#### `s_axis_video_tlast`
 
 This signal marks the last pixel in a scanline (row) of the video frame. It is asserted at the end of each horizontal line to indicate the end of transmission for that row.
 
-### `s_axis_video_tready`
+#### `s_axis_video_tready`
 
 A flow control signal that indicates when the downstream module is ready to accept data. If `tready` is deasserted, the upstream source must pause data transmission.
 
-### `s_axis_video_tuser`
+#### `s_axis_video_tuser`
 
 A user-defined sideband signal typically used to indicate the start of a frame, ie **the first pixel**. It is asserted at the beginning of a new video frame (on the first pixel of the first row).
 
@@ -82,7 +84,7 @@ A user-defined sideband signal typically used to indicate the start of a frame, 
 <br>
 </details>
 
-### `s_axis_video_tvalid`
+#### `s_axis_video_tvalid`
 
 ![](Pasted%20image%2020250204063851.png)
 
@@ -90,47 +92,100 @@ This signal is asserted when valid video data is present on the `s_axis_video_td
 
 The SOF signal may be asserted an arbitrary number of aclk cycles before the first pixel value is presented on tdata, as long as a tvalid is not asserted.
 
-### `+ vtiming_in`
+#### `+ vtiming_in`
 
 Represents incoming video timing signals that help synchronize video processing. This includes horizontal and vertical synchronization pulses and active video region indicators.
 
-### `ack`
+#### `aclk`
 
 An acknowledgment signal that confirms reception of control signals or commands, ensuring synchronization between processing blocks.
 
 **THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken` or `clken`)**
 
-### `acken`
+#### `aclken`
 
-Acknowledgment enable signal, controlling whether the `ack` signal is actively used in the design.
+Acknowledgment enable signal, controlling whether the any signals besides `ARESETn` should be used.
+
+Setting `ACLKEN` Low (deasserted) halts the operation of the AXI4-Stream Bus despite rising edges on the `ACLK` pin.
+When `ACLKEN` is deasserted, core AXI4-Stream inputs are not sampled, except `ARESETn`, which supersedes `ACLKEN`.
 
 **THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken` or `clken`)**
 
-### `aresetn`
+#### `aresetn`
 
-Active-low asynchronous reset signal used to initialize or reset the module. When `aresetn` is low, the module is held in reset state.
+Active-low `ACLK` synchronous reset signal used to initialize or reset the module. When `aresetn` is low, the module is held in reset state.
 
 **MAYBE GOES BACK TO TIMING CONTROLLER `resetn`**
 
-### `fid`
+#### `fid`
+
+**ONLY FOR INTERLACED VIDEO**
+
+**It should be connected to the field-ID bit of the next device downstream that is field-aware, otherwise it should be left unconnected or driven to ground.**
 
 Frame Identification signal used to distinguish between odd and even frames in interlaced video formats. It helps maintain correct field sequencing in progressive and interlaced video applications.
 
-### `vid_io_out_ce`
+#### `vid_io_out_ce`
 
 Clock enable signal for video output. This signal ensures proper clocking and timing synchronization between video processing blocks.
 
-## CONTINUE
+#### summary
 
-<!--TODO-->
-
-These signals control the raster scan behavior of a VGA monitor.
+These inputs signals control the raster scan behavior of a VGA monitor.
 
 <details >
 <summary>What is a raster scan?</summary>
    A raster scan is the systematic pattern in which an electron beam moves across a CRT (cathode-ray tube) display to create an image, moving horizontally from left to right to draw each line, then quickly returning to the left edge (horizontal retrace) before moving down slightly to start the next line. When it reaches the bottom of the screen, the beam returns to the top (vertical retrace) to begin the next frame. In VGA monitors, this scanning pattern is controlled by synchronization signals (hsync and vsync) that coordinate the timing of these beam movements to ensure proper image formation.
 <br>
 </details>
+
+### Outputs
+
+- [ ] `vid_io_out`
+- [ ] `vtg_ce`
+- [ ] `locked`
+- [ ] `overflow`
+- [ ] `underflow`
+- [ ] `fifo_read_level[10:0]`
+- [ ] `write[31:0]`
+
+#### `vid_io_out`
+
+#### `vtg_ce`
+
+VTC clock enable. Used to halt the timing generator
+for synchronization purposes.
+
+#### `locked`
+
+#### `overflow`
+
+Flag saying the FIFO has over-flowed. **Synchronous to `vid_io_in_clk`**
+
+#### `underflow`
+
+Flag saying the FIFO has under-flowed. (SHOULD NEVER OCCUR)
+
+#### `fifo_read_level[10:0]`
+
+#### `status[31:0]`
+
+Status flag used to monitor synchronizer state machine transitions and VTG lag. Anytime the synchronizer state changes the state transition is captured in the status flag. The state transition bits are sticky and cleared on reset. The VTG lag is a count of the number of clocks that the VTG was lagged as a result of stalls in the stream. VTG lag is updated on every vid_io_out_clk.
+
+- [ ] status[0] – Idle state
+- [ ] status[1] – Course Align, Wait for VTG SOF
+- [ ] status[2] – Course Align, Wait for FIFO SOF
+- [ ] status[3] – Fine Align, VTG EOL Leading
+- [ ] status[4] – Fine Align, VTG EOL Lagging
+- [ ] status[5] – Fine Align, VTG SOF Leading
+- [ ] status[6] – Fine Align, VTG SOF Lagging
+- [ ] status[7] – Fine Align Active
+- [ ] status[8] – Fine Align Locked
+- [ ] status[9] – Lost Align, VTG EOL Leading
+- [ ] status[10] – Lost Align, VTG EOL Lagging
+- [ ] status[11] – Lost Align, VTG SOF Leading
+- [ ] status[12] – Lost Align, VTG SOF Lagging
+- [ ] status[31:16] – VTG Lag
 
 ### VGA Timing
 
@@ -212,12 +267,13 @@ For **640×480 @ 60Hz** VGA, the required timing is:
 - Increase FIFO depth in **AXI4-Stream to Video Out**.
 - Ensure **VDMA MM2S** is fetching frames at the right rate.
 
-## Conclusion
+### **Video Timing Interface**
 
-This guide covered:
-
-- **Configuring AXI VDMA, VTC, and AXI4-Stream to Video Out** for VGA.
-- **Generating VGA timing in master mode**.
-- **FPGA block design and Verilog implementation**.
-
-This setup ensures **smooth video display at 640x480 @ 60Hz VGA** using **Xilinx FPGA with AXI video pipeline**.
+| Signal Name  | Direction | Width | Description                                                                                                 |     |
+| ------------ | --------- | ----- | ----------------------------------------------------------------------------------------------------------- | --- |
+| vtg_vsync    | In        | 1     | VTC vertical sync. Active High                                                                              |     |
+| vtg_hsync    | In        | 1     | VTC horizontal sync. Active High                                                                            |     |
+| vtg_vblank   | In        | 1     | VTC vertical blank. Active High                                                                             |     |
+| vtg_hblank   | In        | 1     | VTC horizontal blank. Active High                                                                           |     |
+| vtg_act_vid  | In        | 1     | VTC active video signal.<br>1 = active video, 0 = blanked video                                             |     |
+| vtg_field_id | In        | 1     | VTC field ID. Used only for interlace. 0= even field, 1= odd field.<br>Tie LOW for non-interlace operation. |     |
