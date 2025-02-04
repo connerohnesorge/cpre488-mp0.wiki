@@ -8,6 +8,12 @@ tags: []
 
 ![vga-incomplete-working-context.png](assets/imgs/vga-incomplete-working-context.png)
 
+<details >
+<summary>Timing Diagram CHEATSHEET</summary>
+   ![vga-timing-dia.png](assets/imgs/vga-timing-dia.png)
+<br>
+</details>
+
 Components:
 
 - AXI VDMA (AXI Video Direct Memory Access)
