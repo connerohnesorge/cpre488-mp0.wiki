@@ -1,10 +1,7 @@
 {
   "app:toggle-left-sidebar": [
     {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
+      "modifiers": ["Mod", "Shift"],
       "key": "Z"
     }
   ],
@@ -12,9 +9,7 @@
   "editor:save-file": [],
   "markdown:toggle-preview": [
     {
-      "modifiers": [
-        "Mod"
-      ],
+      "modifiers": ["Mod"],
       "key": "S"
     }
   ]

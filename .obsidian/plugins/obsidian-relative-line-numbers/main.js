@@ -9,22 +9,41 @@ var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropNames = Object.getOwnPropertyNames;
 var __getProtoOf = Object.getPrototypeOf;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
-var __markAsModule = (target) => __defProp(target, "__esModule", { value: true });
+var __markAsModule = (target) =>
+  __defProp(target, "__esModule", { value: true });
 var __export = (target, all) => {
   __markAsModule(target);
   for (var name in all)
     __defProp(target, name, { get: all[name], enumerable: true });
 };
 var __reExport = (target, module2, desc) => {
-  if (module2 && typeof module2 === "object" || typeof module2 === "function") {
+  if (
+    (module2 && typeof module2 === "object") ||
+    typeof module2 === "function"
+  ) {
     for (let key of __getOwnPropNames(module2))
       if (!__hasOwnProp.call(target, key) && key !== "default")
-        __defProp(target, key, { get: () => module2[key], enumerable: !(desc = __getOwnPropDesc(module2, key)) || desc.enumerable });
+        __defProp(target, key, {
+          get: () => module2[key],
+          enumerable:
+            !(desc = __getOwnPropDesc(module2, key)) || desc.enumerable,
+        });
   }
   return target;
 };
 var __toModule = (module2) => {
-  return __reExport(__markAsModule(__defProp(module2 != null ? __create(__getProtoOf(module2)) : {}, "default", module2 && module2.__esModule && "default" in module2 ? { get: () => module2.default, enumerable: true } : { value: module2, enumerable: true })), module2);
+  return __reExport(
+    __markAsModule(
+      __defProp(
+        module2 != null ? __create(__getProtoOf(module2)) : {},
+        "default",
+        module2 && module2.__esModule && "default" in module2
+          ? { get: () => module2.default, enumerable: true }
+          : { value: module2, enumerable: true },
+      ),
+    ),
+    module2,
+  );
 };
 var __async = (__this, __arguments, generator) => {
   return new Promise((resolve, reject) => {
@@ -42,14 +61,17 @@ var __async = (__this, __arguments, generator) => {
         reject(e);
       }
     };
-    var step = (x) => x.done ? resolve(x.value) : Promise.resolve(x.value).then(fulfilled, rejected);
+    var step = (x) =>
+      x.done
+        ? resolve(x.value)
+        : Promise.resolve(x.value).then(fulfilled, rejected);
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
 
 // main.ts
 __export(exports, {
-  default: () => RelativeLineNumbers
+  default: () => RelativeLineNumbers,
 });
 var import_obsidian = __toModule(require("obsidian"));
 
@@ -75,8 +97,12 @@ var absoluteLineNumberGutter = (0, import_view.gutter)({
   lineMarker: (view, line) => {
     const lineNo = view.state.doc.lineAt(line.from).number;
     const charLength = linesCharLength(view.state);
-    const absoluteLineNo = new Marker(lineNo.toString().padStart(charLength, " "));
-    const cursorLine = view.state.doc.lineAt(view.state.selection.asSingle().ranges[0].to).number;
+    const absoluteLineNo = new Marker(
+      lineNo.toString().padStart(charLength, " "),
+    );
+    const cursorLine = view.state.doc.lineAt(
+      view.state.selection.asSingle().ranges[0].to,
+    ).number;
     if (lineNo === cursorLine) {
       return absoluteLineNo;
     }
@@ -85,7 +111,7 @@ var absoluteLineNumberGutter = (0, import_view.gutter)({
   initialSpacer: (view) => {
     const spacer = new Marker("0".repeat(linesCharLength(view.state)));
     return spacer;
-  }
+  },
 });
 function relativeLineNumbers(lineNo, state) {
   const charLength = linesCharLength(state);
@@ -93,9 +119,17 @@ function relativeLineNumbers(lineNo, state) {
   if (lineNo > state.doc.lines) {
     return blank;
   }
-  const cursorLine = state.doc.lineAt(state.selection.asSingle().ranges[0].to).number;
-  const start = Math.min(state.doc.line(lineNo).from, state.selection.asSingle().ranges[0].to);
-  const stop = Math.max(state.doc.line(lineNo).from, state.selection.asSingle().ranges[0].to);
+  const cursorLine = state.doc.lineAt(
+    state.selection.asSingle().ranges[0].to,
+  ).number;
+  const start = Math.min(
+    state.doc.line(lineNo).from,
+    state.selection.asSingle().ranges[0].to,
+  );
+  const stop = Math.max(
+    state.doc.line(lineNo).from,
+    state.selection.asSingle().ranges[0].to,
+  );
   const folds = (0, import_language.foldedRanges)(state);
   let foldedCount = 0;
   folds.between(start, stop, (from, to) => {
@@ -106,17 +140,25 @@ function relativeLineNumbers(lineNo, state) {
   if (lineNo === cursorLine) {
     return blank;
   } else {
-    return (Math.abs(cursorLine - lineNo) - foldedCount).toString().padStart(charLength, " ");
+    return (Math.abs(cursorLine - lineNo) - foldedCount)
+      .toString()
+      .padStart(charLength, " ");
   }
 }
-var showLineNumbers = relativeLineNumberGutter.of((0, import_view.lineNumbers)({ formatNumber: relativeLineNumbers }));
-var lineNumbersUpdateListener = import_view.EditorView.updateListener.of((viewUpdate) => {
-  if (viewUpdate.selectionSet) {
-    viewUpdate.view.dispatch({
-      effects: relativeLineNumberGutter.reconfigure((0, import_view.lineNumbers)({ formatNumber: relativeLineNumbers }))
-    });
-  }
-});
+var showLineNumbers = relativeLineNumberGutter.of(
+  (0, import_view.lineNumbers)({ formatNumber: relativeLineNumbers }),
+);
+var lineNumbersUpdateListener = import_view.EditorView.updateListener.of(
+  (viewUpdate) => {
+    if (viewUpdate.selectionSet) {
+      viewUpdate.view.dispatch({
+        effects: relativeLineNumberGutter.reconfigure(
+          (0, import_view.lineNumbers)({ formatNumber: relativeLineNumbers }),
+        ),
+      });
+    }
+  },
+);
 function lineNumbersRelative() {
   return [absoluteLineNumberGutter, showLineNumbers, lineNumbersUpdateListener];
 }
@@ -161,7 +203,10 @@ var RelativeLineNumbers = class extends import_obsidian.Plugin {
   legacyDisable() {
     this.app.workspace.iterateCodeMirrors((cm) => {
       cm.off("cursorActivity", this.legacyRelativeLineNumbers);
-      cm.setOption("lineNumberFormatter", CodeMirror.defaults["lineNumberFormatter"]);
+      cm.setOption(
+        "lineNumberFormatter",
+        CodeMirror.defaults["lineNumberFormatter"],
+      );
     });
   }
   setupConfigChangeListener() {

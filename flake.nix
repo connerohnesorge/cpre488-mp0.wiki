@@ -175,6 +175,11 @@
               dx.exec = ''
                 $EDITOR $REPO_ROOT/flake.nix
               '';
+
+              format.exec = ''
+                prettier --write $REPO_ROOT \
+                  --ignore-path .gitignorefl
+              '';
             };
 
             cachix.enable = true;

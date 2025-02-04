@@ -12,19 +12,23 @@ var __export = (target, all) => {
     __defProp(target, name, { get: all[name], enumerable: true });
 };
 var __copyProps = (to, from, except, desc) => {
-  if (from && typeof from === "object" || typeof from === "function") {
+  if ((from && typeof from === "object") || typeof from === "function") {
     for (let key of __getOwnPropNames(from))
       if (!__hasOwnProp.call(to, key) && key !== except)
-        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
+        __defProp(to, key, {
+          get: () => from[key],
+          enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable,
+        });
   }
   return to;
 };
-var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
+var __toCommonJS = (mod) =>
+  __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
 // main.ts
 var main_exports = {};
 __export(main_exports, {
-  default: () => CodePlugin
+  default: () => CodePlugin,
 });
 module.exports = __toCommonJS(main_exports);
 var import_obsidian = require("obsidian");
@@ -39,7 +43,8 @@ var CodePlugin = class extends import_obsidian.Plugin {
           const div = pre.createEl("div");
           div.createEl("span", {
             text: m[1],
-            cls: "console-prompt" + (m[1] === "#" ? " console-prompt-root" : "")
+            cls:
+              "console-prompt" + (m[1] === "#" ? " console-prompt-root" : ""),
           });
           div.createEl("span", { text: m[2], cls: "console-command" });
         } else {
@@ -49,6 +54,5 @@ var CodePlugin = class extends import_obsidian.Plugin {
     });
   }
 };
-
 
 /* nosourcemap */

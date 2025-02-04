@@ -15,20 +15,14 @@
   "preferredRenderer": "webgl",
   "profiles": {
     "darwinExternalDefault": {
-      "args": [
-        "\"$PWD\""
-      ],
+      "args": ["\"$PWD\""],
       "executable": "/System/Applications/Utilities/Terminal.app/Contents/macOS/Terminal",
       "name": "",
       "platforms": {
         "darwin": true
       },
       "restoreHistory": true,
-      "successExitCodes": [
-        "0",
-        "SIGINT",
-        "SIGTERM"
-      ],
+      "successExitCodes": ["0", "SIGINT", "SIGTERM"],
       "terminalOptions": {
         "documentOverride": null
       },
@@ -43,11 +37,7 @@
       },
       "pythonExecutable": "python3",
       "restoreHistory": true,
-      "successExitCodes": [
-        "0",
-        "SIGINT",
-        "SIGTERM"
-      ],
+      "successExitCodes": ["0", "SIGINT", "SIGTERM"],
       "terminalOptions": {
         "documentOverride": null
       },
@@ -57,11 +47,7 @@
     "developerConsole": {
       "name": "",
       "restoreHistory": true,
-      "successExitCodes": [
-        "0",
-        "SIGINT",
-        "SIGTERM"
-      ],
+      "successExitCodes": ["0", "SIGINT", "SIGTERM"],
       "terminalOptions": {
         "documentOverride": null
       },
@@ -75,11 +61,7 @@
         "linux": true
       },
       "restoreHistory": true,
-      "successExitCodes": [
-        "0",
-        "SIGINT",
-        "SIGTERM"
-      ],
+      "successExitCodes": ["0", "SIGINT", "SIGTERM"],
       "terminalOptions": {
         "documentOverride": null
       },
@@ -94,11 +76,7 @@
       },
       "pythonExecutable": "python3",
       "restoreHistory": true,
-      "successExitCodes": [
-        "0",
-        "SIGINT",
-        "SIGTERM"
-      ],
+      "successExitCodes": ["0", "SIGINT", "SIGTERM"],
       "terminalOptions": {
         "documentOverride": null
       },
@@ -113,11 +91,7 @@
         "win32": true
       },
       "restoreHistory": true,
-      "successExitCodes": [
-        "0",
-        "SIGINT",
-        "SIGTERM"
-      ],
+      "successExitCodes": ["0", "SIGINT", "SIGTERM"],
       "terminalOptions": {
         "documentOverride": null
       },
@@ -132,11 +106,7 @@
       },
       "pythonExecutable": "python3",
       "restoreHistory": true,
-      "successExitCodes": [
-        "0",
-        "SIGINT",
-        "SIGTERM"
-      ],
+      "successExitCodes": ["0", "SIGINT", "SIGTERM"],
       "terminalOptions": {
         "documentOverride": null
       },
