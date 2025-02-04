@@ -290,8 +290,6 @@ _Table 2‐2:_ **Port Name I/O Width Description**
 
 **IMPORTANT:** _All timing control signals are required for the proper operation of the AXI4-Stream to Video Out core. The only exception is vtg_field_id which is not required for non-interlace operation. Although all syncs and blanks may not be required at the video output, they are all required for the correct internal operation of the AXI4-Stream to Video Out core._
 
-![_page_12_Picture_1](IP/pg044_v_axis_vid_out/_page_12_Picture_1.jpeg)
-
 ## <span id="page-12-1"/>**Video Output Interface**
 
 The AXI4-Stream to Video Out core receives video through the AXI4-Stream slave interface defined in the _Video IP: AXI Feature Adoption_ section of the (UG761) _AXI Reference Guide_ [\[Ref](#page-52-2) [4\](#page-52-2). This video is output as parallel video data along with timing signals from a VTC.
@@ -640,13 +638,7 @@ At the end of the frame, the EOLs are aligned through the fine-tuning process, a
 
 When the Vsync from the VTC becomes active, the EOLs from the FIFO and the VTC are aligned. If everything is stable, the SOFs and EOLs are aligned, and after the lock threshold count is reached, locked mode is entered. The default value for the lock threshold is 4 frames, which means that four consecutive frames must match all EOLs and SOFs. The video output is enabled at the next rising edge of vblank and pixel data and timing signals are output from the bridge. This is the run state and can continue indefinitely.
 
-![_page_31_Picture_1](pg044_v_axis_vid_out/_page_31_Picture_1.jpeg)
-
 The EOLs and SOFs are continuously compared while the output is locked. If they do not match the system is considered unlocked and a new initialization cycle begins. In the case of a disconnected or unstable input to the system, initialization cycles are repeated until the system is stable.
-
-![_page_31_Picture_3](pg044_v_axis_vid_out/_page_31_Picture_3.jpeg)
-
-X-Ref Target - Figure 3-12
 
 **IMPORTANT:** _The lock threshold is used to control how many cycles to wait before declaring that the synchronizer is locked. The default value is four frames, but this value can be adjusted by changing the user parameter property. Increasing the lock threshold maybe useful in slave mode when the input stream contains jitter in the number of stall cycles._
 
@@ -662,11 +654,7 @@ _Figure 3‐12:_ **Output Synchronizer Block Diagram**
 
 [Figure](#page-33-0) [3-13](#page-33-0) is a state diagram of the state machine of the output synchronizer for slave timing mode. [Figure](#page-34-0) [3-14](#page-34-0) is a state diagram of the output synchronizer state machine for master timing mode. They both execute the initialize-run algorithm described in [Algorithm](#page-27-0). Initialization consists of a coarse alignment, setting additional lag, and fine tuning. When the EOLs are aligned, and matching SOFs occur, the state machine goes to the "EOLs Matched" state. If matching SOFs occur a second time, the "Locked" state is entered, which concludes initialization. It will remain in this state as long the system is stable.
 
-![_page_32_Picture_1](IP/pg044_v_axis_vid_out/_page_32_Picture_1.jpeg)
-
 The initialization process is done over three frame times. The first is waiting for the FIFO SOF. The second is for the fine tuning to align EOLs. The third is basically a double check that the EOLs and SOFs are aligned. If an SOF mismatch occurs during fine tuning, it means that fine tuning has failed to align within the frame time. In this case, the initialization process is re-started. Also, in the "EOLs Matched" or "Locked" states, EOL and SOF matching is continuously checked. If there is any mismatch, it means the output is unlocked, and the initialization is re-started.
-
-![_page_33_Picture_1](IP/pg044_v_axis_vid_out/_page_33_Picture_1.jpeg)
 
 ![_page_33_Figure_2](pg044_v_axis_vid_out/_page_33_Figure_2.jpeg)
 
@@ -674,15 +662,11 @@ _Figure 3‐13:_ **Output Synchronizer State Diagram - Slave Timing Mode**
 
 <span id="page-33-0"/>[Figure](#page-34-0) [3-14](#page-34-0) is a state diagram of the state machine of the output synchronizer for master timing mode.
 
-![_page_34_Picture_1](IP/pg044_v_axis_vid_out/_page_34_Picture_1.jpeg)
-
 ![_page_34_Figure_2](pg044_v_axis_vid_out/_page_34_Figure_2.jpeg)
 
 <span id="page-34-0"/>_Figure 3‐14:_ **Self Synchronizer Flow Chart Showing Initialization Steps - Master Timing Mode**
 
 ![_page_35_Picture_0](pg044_v_axis_vid_out/_page_35_Picture_0.jpeg)
-
-![_page_35_Picture_1](IP/pg044_v_axis_vid_out/_page_35_Picture_1.jpeg)
 
 # <span id="page-35-0"/>Design Flow Steps
 
@@ -705,8 +689,6 @@ You can customize the IP for use in your design by specifying values for the var
 For details, see the sections, "Working with IP" and "Customizing IP for the Design" in the _Vivado Design Suite User Guide: Designing with IP_ ([UG896](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug896-vivado-ip.pdf)) []([UG910)](https://www.xilinx.com/support/documentation/sw_manuals_j/v=latest/ug910-vivado-getting-started.pdf|[#page-52-6|%5C[Ref) [\[Ref](#page-52-7) [11\](#page-52-7).
 
 If you are customizing and generating the core in the Vivado IP Integrator, see the _Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator_ (UG994) [\[Ref](#page-52-8) [13\](#page-52-8) for detailed information. IP Integrator might auto-compute certain configuration values when validating or generating the design. To check whether the values do change, see the description of the parameter in this chapter. To view the parameter value you can run the validate_bd_design command in the Tcl console.
-
-![_page_36_Picture_1](IP/pg044_v_axis_vid_out/_page_36_Picture_1.jpeg)
 
 _Note:_ Figures in this chapter are illustrations of the Vivado IDE. This layout might vary from the current version.
 
@@ -814,8 +796,6 @@ The following file is expected to be generated in the in the demonstration test 
 - test_vid_out
 - phy_emulation
 
-![_page_41_Picture_1](IP/pg044_v_axis_vid_out/_page_41_Picture_1.jpeg)
-
 ## **Test Bench Structure**
 
 [Figure](#page-41-0) [6-1](#page-41-0) shows the test bench structure.
@@ -842,8 +822,6 @@ The top-level entity test bench module instantiates the following modules:
   The video PHY emulator simulates the video PHY interface driven by the DUT. It generates handshaking, and receives data from the core. It also generates expected values and compares these to incoming video data. Based on the syncs and blanks from the DUT, it creates an expected data value, and compares this to the incoming video.
 
 _Appendix A_
-
-![_page_43_Picture_1](IP/pg044_v_axis_vid_out/_page_43_Picture_1.jpeg)
 
 # <span id="page-43-0"/>Verification, Compliance, and Interoperability
 
@@ -892,8 +870,6 @@ The Clock Mode parameter has been added to allow for common or independent clock
 The Video Component Width parameter has been replaced by Input Video Component Width and Output Video Component Width parameters to allow for component width conversion.
 
 Added the Lock Threshold parameter not visible in the GUI. The default value is set to 4, but can be changed by updating the property through the TCL console.
-
-![_page_46_Picture_0](pg044_v_axis_vid_out/_page_46_Picture_0.jpeg)
 
 ## **Port Changes**
 

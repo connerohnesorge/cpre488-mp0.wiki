@@ -158,6 +158,10 @@ for synchronization purposes.
 
 #### `locked`
 
+If using MMCMs in the design, ensure that all MMCMs have obtained lock by monitoring the LOCKED port.
+
+MAYBE this is like a mutex.
+
 #### `overflow`
 
 Flag saying the FIFO has over-flowed. **Synchronous to `vid_io_in_clk`**
