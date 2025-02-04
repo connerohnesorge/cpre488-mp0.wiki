@@ -81,17 +81,19 @@ Represents incoming video timing signals that help synchronize video processing.
 
 An acknowledgment signal that confirms reception of control signals or commands, ensuring synchronization between processing blocks.
 
-**THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken`)**
+**THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken` or `clken`)**
 
 ### `acken`
 
 Acknowledgment enable signal, controlling whether the `ack` signal is actively used in the design.
 
-**THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken`)**
+**THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken` or `clken`)**
 
 ### `aresetn`
 
 Active-low asynchronous reset signal used to initialize or reset the module. When `aresetn` is low, the module is held in reset state.
+
+**MAYBE GOES BACK TO TIMING CONTROLLER `resetn`**
 
 ### `fid`
 
