@@ -93,11 +93,9 @@ class n extends t.PluginSettingTab {
         );
     const i = e.createDiv("coffee");
     i.addClass("oz-coffee-div");
-    i
-      .createEl("a", { href: "https://ko-fi.com/L3L356V6Q" })
-      .createEl("img", {
-        attr: { src: "https://cdn.ko-fi.com/cdn/kofi2.png?v=3" },
-      }).height = 45;
+    i.createEl("a", { href: "https://ko-fi.com/L3L356V6Q" }).createEl("img", {
+      attr: { src: "https://cdn.ko-fi.com/cdn/kofi2.png?v=3" },
+    }).height = 45;
   }
 }
 const o = (t, i) =>

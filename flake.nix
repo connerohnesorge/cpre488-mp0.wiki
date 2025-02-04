@@ -178,7 +178,7 @@
 
               format.exec = ''
                 prettier --write $REPO_ROOT \
-                  --ignore-path .gitignorefl
+                  --ignore-path=.gitignore
               '';
             };
 
