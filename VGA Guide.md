@@ -16,19 +16,78 @@ The design uses:
 - **VTC (Video Timing Controller):** Generates VGA timing signals (HSYNC, VSYNC).
 - **AXI4-Stream to Video Out:** Converts streamed video data into parallel VGA signals.
 
-## VGA Video Output on Basys2 FPGA
+## AXI4-Stream to Video Out
 
-### VGA Port Details
+Inputs:
 
-The **Basys2 board** uses **10 FPGA signals** for VGA:
+- [ ] `video_in`
+- [ ] `s_axis_video_tdata[23:0]`
+- [ ] `s_axis_video_tlast`
+- [ ] `s_axis_video_tready`
+- [ ] `s_axis_video_tuser`
+- [ ] `s_axis_video_tvalid`
+- [ ] `+ vtiming_in`
+- [ ] `ack`
+- [ ] `acken`
+- [ ] `aresetn`
+- [ ] `fid`
+- [ ] `vid_io_out_ce`
 
-- **8-bit color**:
-  - 3 bits for **Red (R2, R1, R0)**
-  - 3 bits for **Green (G2, G1, G0)**
-  - 2 bits for **Blue (B1, B0)**
-- **2 sync signals**:
-  - **HS (Horizontal Sync)**
-  - **VS (Vertical Sync)**
+### `video_in`
+
+This signal represents the primary video data input, carrying pixel information in AXI4-Stream format. It is a structured signal set used to transfer video frames from an AXI4-Stream source.
+
+### `s_axis_video_tdata[23:0]`
+
+This 24-bit data bus carries the pixel color information. Typically, this follows an RGB888 format:
+
+- **Bits [23:16]** - Red component (8 bits)
+- **Bits [15:8]** - Green component (8 bits)
+- **Bits [7:0]** - Blue component (8 bits)
+
+### `s_axis_video_tlast`
+
+This signal marks the last pixel in a scanline (row) of the video frame. It is asserted at the end of each horizontal line to indicate the end of transmission for that row.
+
+### `s_axis_video_tready`
+
+A flow control signal that indicates when the downstream module is ready to accept data. If `tready` is deasserted, the upstream source must pause data transmission.
+
+### `s_axis_video_tuser`
+
+A user-defined sideband signal typically used to indicate the start of a frame. It is asserted at the beginning of a new video frame (on the first pixel of the first row).
+
+### `s_axis_video_tvalid`
+
+This signal is asserted when valid video data is present on the `s_axis_video_tdata` bus. It ensures that data is only processed when both `tvalid` and `tready` are high.
+
+### `+ vtiming_in`
+
+Represents incoming video timing signals that help synchronize video processing. This includes horizontal and vertical synchronization pulses and active video region indicators.
+
+### `ack`
+
+An acknowledgment signal that confirms reception of control signals or commands, ensuring synchronization between processing blocks.
+
+### `acken`
+
+Acknowledgment enable signal, controlling whether the `ack` signal is actively used in the design.
+
+### `aresetn`
+
+Active-low asynchronous reset signal used to initialize or reset the module. When `aresetn` is low, the module is held in reset state.
+
+### `fid`
+
+Frame Identification signal used to distinguish between odd and even frames in interlaced video formats. It helps maintain correct field sequencing in progressive and interlaced video applications.
+
+### `vid_io_out_ce`
+
+Clock enable signal for video output. This signal ensures proper clocking and timing synchronization between video processing blocks.
+
+## CONTINUE
+
+<!--TODO-->
 
 These signals control the raster scan behavior of a VGA monitor.
 
