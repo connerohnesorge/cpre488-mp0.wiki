@@ -69,6 +69,14 @@ A flow control signal that indicates when the downstream module is ready to acce
 
 A user-defined sideband signal typically used to indicate the start of a frame. It is asserted at the beginning of a new video frame (on the first pixel of the first row).
 
+**COMES FROM THE TIMING CONTROLLER**
+
+<details >
+<summary>EXAMPLE</summary>
+   For example, if a 1920x1080 resolution image is being streamed, tuser will be high for the first pixel (X=0, Y=0) and low for all other pixels in the frame.
+<br>
+</details>
+
 ### `s_axis_video_tvalid`
 
 This signal is asserted when valid video data is present on the `s_axis_video_tdata` bus. It ensures that data is only processed when both `tvalid` and `tready` are high.
