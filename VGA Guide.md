@@ -51,7 +51,7 @@ This signal represents the primary video data input, carrying pixel information 
 
 ### `s_axis_video_tdata[23:0]`
 
-This 24-bit data bus carries the pixel color information. Typically, this follows an RGB888 format:
+This 24-bit data bus carries the pixel color information. Typically following an RGB888 format; i.e.
 
 - **Bits [23:16]** - Red component (8 bits)
 - **Bits [15:8]** - Green component (8 bits)
@@ -81,9 +81,13 @@ Represents incoming video timing signals that help synchronize video processing.
 
 An acknowledgment signal that confirms reception of control signals or commands, ensuring synchronization between processing blocks.
 
+**THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken`)**
+
 ### `acken`
 
 Acknowledgment enable signal, controlling whether the `ack` signal is actively used in the design.
+
+**THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken`)**
 
 ### `aresetn`
 
