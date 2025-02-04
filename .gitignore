@@ -1,3 +1,5 @@
 .devenv
 .direnv
 .venv
+
+.obsidian/workspace.json
