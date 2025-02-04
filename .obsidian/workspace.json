@@ -8,13 +8,46 @@
         "type": "tabs",
         "children": [
           {
+            "id": "6392c93f76d498f3",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "assets/imgs/vga-incomplete-working-context.png"
+              },
+              "icon": "lucide-image",
+              "title": "vga-incomplete-working-context"
+            }
+          },
+          {
+            "id": "e09c3ab3f238db9a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IP/pg044_v_axis_vid_out.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "pg044_v_axis_vid_out"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "13740f605eaca26d",
+        "type": "tabs",
+        "children": [
+          {
             "id": "b88131d4c87d42b3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "VGA Guide.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -78,7 +111,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "4a66ff5a83f69fbc",
@@ -165,13 +199,21 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "b88131d4c87d42b3",
+  "active": "e09c3ab3f238db9a",
   "lastOpenFiles": [
-    "VGA Guide.md~",
+    "main.go~",
     "VGA Guide.md",
+    "Pasted image 20250204064004.png",
+    "IP/pg044_v_axis_vid_out.md",
+    "assets/imgs/vga-incomplete-working-context.png",
+    "Pasted image 20250204063918.png",
+    "Pasted image 20250204063851.png",
+    "Pasted image 20250204063742.png",
+    "Pasted image 20250204063531.png",
+    "IP/pg044_v_axis_vid_out/_page_0_Picture_4.jpeg",
+    "VGA Guide.md~",
     "IP/pg020_axi_vdma.md",
     "assets/imgs/vga-timing-dia.png",
-    "assets/imgs/vga-incomplete-working-context.png",
     "assets/imgs",
     "assets",
     "IP/pg016_v_tc.md",
@@ -182,7 +224,6 @@
     "flake.nix",
     "Software Development and Embedded Linux/flake.nix",
     "IP/pg144-axi-gpio.md",
-    "IP/pg044_v_axis_vid_out.md",
     "IP/Basys2_VGA/Basys2_VGA.md",
     "HDL/VHDL_Overview_S2024.md",
     "ZedBoard/ZedBoard_HW_UG_v2_2.md",
@@ -190,17 +231,11 @@
     "ZedBoard/ug873-zynq-ctt.md",
     "ZedBoard/ug873-zynq-ctt/_page_88_Picture_0.jpeg",
     "IP/pg016_v_tc/_page_0_Picture_3.jpeg",
-    "IP/Basys2_VGA/_page_2_Figure_8.jpeg",
     "HDL/ISU_488_common_mistakes.md",
     "HDL/IEEE_Computer_07.md",
-    "HDL/VHDL_Overview_S2024/_page_169_Figure_4.jpeg",
-    "HDL/IEEE_Computer_07/_page_6_Figure_0.jpeg",
-    "HDL/IEEE_Computer_07/_page_5_Figure_1.jpeg",
     "Home.md",
     "README.md",
     "ZedBoard/zedboard_CTT_v14.4_130322/zedboard_CTT_v14.4_130322_meta.json",
-    "ZedBoard/zedboard_CTT_v14.4_130322/_page_9_Picture_0.jpeg",
-    "ZedBoard/zedboard_CTT_v14.4_130322/_page_8_Picture_0.jpeg",
     "ZedBoard/zedboard_CTT_v14.4_130322",
     "Tools And Documentation/ug940-vivado-tutorial-embedded-design-2020-1.md",
     "Tools And Documentation/ug1165-zynq-embedded-design-tutorial-2020-1.md",

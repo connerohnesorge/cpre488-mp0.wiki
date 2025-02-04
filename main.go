@@ -21,7 +21,6 @@ func processFile(path string) error {
 		"/home/connerohnesorge/Documents/001Repos/cpre488.wiki/.venv/bin/marker_single",
 		filename,
 		"--output_dir=.",
-		"--google_api_key=AIzaSyBK-_1SwFlriWivpbu0sYg_1SKNa4P0s3s",
 		"--use_llm",
 	)
 	cmd.Dir = dir

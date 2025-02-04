@@ -8,9 +8,13 @@ tags: []
 
 ![vga-incomplete-working-context.png](assets/imgs/vga-incomplete-working-context.png)
 
+APPROX diagram:
+![](Pasted%20image%2020250204064004.png)
+
 <details >
 <summary>Timing Diagram CHEATSHEET</summary>
    ![vga-timing-dia.png](assets/imgs/vga-timing-dia.png)
+   ![](Pasted%20image%2020250204063742.png)
 <br>
 </details>
 
@@ -30,6 +34,7 @@ The design uses:
 
 ## AXI4-Stream to Video Out
 
+![](Pasted%20image%2020250204063531.png)
 Inputs:
 
 - [ ] `video_in`
@@ -67,7 +72,7 @@ A flow control signal that indicates when the downstream module is ready to acce
 
 ### `s_axis_video_tuser`
 
-A user-defined sideband signal typically used to indicate the start of a frame. It is asserted at the beginning of a new video frame (on the first pixel of the first row).
+A user-defined sideband signal typically used to indicate the start of a frame, ie **the first pixel**. It is asserted at the beginning of a new video frame (on the first pixel of the first row).
 
 **COMES FROM THE TIMING CONTROLLER**
 
@@ -79,7 +84,11 @@ A user-defined sideband signal typically used to indicate the start of a frame. 
 
 ### `s_axis_video_tvalid`
 
-This signal is asserted when valid video data is present on the `s_axis_video_tdata` bus. It ensures that data is only processed when both `tvalid` and `tready` are high.
+![](Pasted%20image%2020250204063851.png)
+
+This signal is asserted when valid video data is present on the `s_axis_video_tdata` bus.
+
+The SOF signal may be asserted an arbitrary number of aclk cycles before the first pixel value is presented on tdata, as long as a tvalid is not asserted.
 
 ### `+ vtiming_in`
 
