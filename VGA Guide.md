@@ -67,16 +67,20 @@ This 24-bit data bus carries the pixel color information. Typically following an
 #### `s_axis_video_tlast`
 
 This signal marks the last pixel in a scanline (row) of the video frame. It is asserted at the end of each horizontal line to indicate the end of transmission for that row.
+![](Pasted%20image%2020250204070844.png)
 
 #### `s_axis_video_tready`
 
 A flow control signal that indicates when the downstream module is ready to accept data. If `tready` is deasserted, the upstream source must pause data transmission.
 
+AXI4-Stream TREADY. Inverted FIFO full
+
 #### `s_axis_video_tuser`
 
-A user-defined sideband signal typically used to indicate the start of a frame, ie **the first pixel**. It is asserted at the beginning of a new video frame (on the first pixel of the first row).
+A user-defined sideband signal is used to indicate the start of a frame, ie **the first pixel**. It is asserted at the beginning of a new video frame (on the first pixel of the first row).
+The SOF signal may be asserted an arbitrary number of aclk cycles before the first pixel value is presented on tdata, as long as a tvalid is not asserted.
 
-**COMES FROM THE TIMING CONTROLLER**
+**COMES FROM THE TIMING CONTROLLER?**
 
 <details >
 <summary>EXAMPLE</summary>
@@ -109,6 +113,12 @@ Acknowledgment enable signal, controlling whether the any signals besides `ARESE
 Setting `ACLKEN` Low (deasserted) halts the operation of the AXI4-Stream Bus despite rising edges on the `ACLK` pin.
 When `ACLKEN` is deasserted, core AXI4-Stream inputs are not sampled, except `ARESETn`, which supersedes `ACLKEN`.
 
+The ACLKEN pin facilitates:
+
+- Multi-cycle path designs (high speed clock division without clock gating)
+- Standby operation of subsystems to save on power
+- Hardware controlled bring-up of system components
+
 **THIS WILL LIKELY GO BACK TO THE INPUT OF THE TIMING CONTROLLER (either `det_clken` or `gen_clken` or `clken`)**
 
 #### `aresetn`
@@ -116,6 +126,9 @@ When `ACLKEN` is deasserted, core AXI4-Stream inputs are not sampled, except `AR
 Active-low `ACLK` synchronous reset signal used to initialize or reset the module. When `aresetn` is low, the module is held in reset state.
 
 **MAYBE GOES BACK TO TIMING CONTROLLER `resetn`**
+In general, the core does not need to be reset during normal operation. The core will continuously and automatically attempt to lock the video output to the incoming AXI4-video stream until successful. The state machine in the output synchronizer block
+
+When the core is in common clock mode (I think what we are going to use as we are doing master), there is only a single reset input port aresetn that is used to reset both the AXI4-Stream output and Video input sides of the bridge
 
 #### `fid`
 
@@ -215,6 +228,19 @@ The AXI4-Stream to Video Out core receives video through the AXI4-Stream slave i
 | vtg_hblank   | In        | 1     | VTC horizontal blank. Active High                                                                           |
 | vtg_act_vid  | In        | 1     | VTC active video signal.<br>1 = active video, 0 = blanked video                                             |
 | vtg_field_id | In        | 1     | VTC field ID. Used only for interlace. 0= even field, 1= odd field.<br>Tie LOW for non-interlace operation. |
+
+### **AXI4-Stream Interface**
+
+Table below describes the AXI4-Stream signal names and descriptions. See AXI4-Stream Video IP and System Design Guide.
+
+<span id="page-12-0"/>_Table 2‐4:_ **AXI4-Stream Data Interface Signal Descriptions**
+
+| Signal Name         | Direction | Width | Description                                  |     |
+| ------------------- | --------- | ----- | -------------------------------------------- | --- |
+| s_axis_video_tvalid | Input     | 1     | AXI4-Stream TVALID. Active video data enable |     |
+| s_axis_video_tuser  | Input     | 1     | AXI4-Stream TUSER. Start of Frame            |     |
+| s_axis_video_tlast  | Input     | 1     | AXI4-Stream TLAST. End of Line               |     |
+| s_axis_video_tready | Output    | 1     | AXI4-Stream TREADY. Inverted FIFO full       |     |
 
 _Table 2‐2:_ **Port Name I/O Width Description**
 

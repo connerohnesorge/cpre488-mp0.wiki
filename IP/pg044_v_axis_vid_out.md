@@ -325,8 +325,6 @@ The AXI4-Stream interface specification restricts TDATA widths to integer multip
 
 Data on the AXI4-Stream input s_axis_video_tdata is packed and padded to multiples of 8 bits as necessary. [Figure](#page-13-0) [2-2](#page-13-0) shows an example for 12-bit RGB data with one pixel per clock. For multiple pixels per clock, the pixels are packed together, and padded to multiples of 8 bits as necessary. [Figure](#page-13-1) [2-3](#page-13-1) shows an example of three pixels per clock with 12-bit per component RGB data. Although this is the expected packing, the core itself does not parse
 
-![_page_13_Picture_1](IP/pg044_v_axis_vid_out/_page_13_Picture_1.jpeg)
-
 <span id="page-13-0"/>X-Ref Target - Figure 2-3
 
 112
@@ -348,8 +346,6 @@ _Figure 2‐3:_ **Three Pixels per Clock Format on s_axis_video_tdata.**
 The example shown in [Figure](#page-14-0) [2-5](#page-14-0) illustrates padding the component width from 8 bits on AXI4-Stream to 12 bits on the Video output. The four LSB's on the output of each component are padded to zeros and the upper MSB's are mapped onto the bus from the AXI4-Stream input.
 
 X-Ref Target - Figure 2-4
-
-![_page_14_Picture_1](IP/pg044_v_axis_vid_out/_page_14_Picture_1.jpeg)
 
 ![_page_14_Figure_2](pg044_v_axis_vid_out/_page_14_Figure_2.jpeg)
 
@@ -381,8 +377,6 @@ The EOL signal, physically transmitted over the AXI4-Stream tlast signal, marks 
 _Figure 2‐7:_ **Use of EOL and SOF Signals**
 
 # _Chapter 3_
-
-![_page_16_Picture_1](IP/pg044_v_axis_vid_out/_page_16_Picture_1.jpeg)
 
 X-Ref Target - Figure 3-1
 
@@ -483,8 +477,6 @@ Based on your configuration of the FIFO hysteresis (or fill level), the synchron
 
 [Figure](#page-21-0) [3-2](#page-21-0) shows an example of slave timing mode.
 
-![_page_21_Picture_1](IP/pg044_v_axis_vid_out/_page_21_Picture_1.jpeg)
-
 ![_page_21_Figure_2](pg044_v_axis_vid_out/_page_21_Figure_2.jpeg)
 
 _Figure 3‐2:_ **Without VDMA - Slave Timing Mode**
@@ -515,8 +507,6 @@ You have control over phase relationship between the incoming stream and VTC. [F
 
 <span id="page-22-1"/>_Figure 3‐4:_ **Genlock with VDMA - Master Timing Mode**
 
-![_page_23_Picture_1](IP/pg044_v_axis_vid_out/_page_23_Picture_1.jpeg)
-
 ## <span id="page-23-0"/>**Interlaced Operation**
 
 To support standard definition video input such as PAL and NTSC, the Video In to AXI4-Stream core supports interlace on the video (with timing) side, the video input has a vid_field_id bit as part of its interface and embedded vertical blanks and horizontal blanks. The VTC has a corresponding vid_field_id pin defined for this purpose.
@@ -531,8 +521,6 @@ _Figure 3‐5:_ **Interlace Signals on Video Cores**
 
 The AXI4-Stream to Video Out core has a field ID input, fid, sampled in time with the AXI4-Stream input bus. This fid bit must be asserted by the upstream source of AXI4-Stream video. For systems without a frame buffer or de-interlacing, the field ID input originates from the Video In core, as shown in [Figure](#page-24-0) [3-6](#page-24-0).
 
-![_page_24_Picture_1](IP/pg044_v_axis_vid_out/_page_24_Picture_1.jpeg)
-
 ![_page_24_Figure_2](pg044_v_axis_vid_out/_page_24_Figure_2.jpeg)
 
 _Figure 3‐6:_ **Field ID Connections with a Frame Buffer**
@@ -542,8 +530,6 @@ _Figure 3‐6:_ **Field ID Connections with a Frame Buffer**
 _Note:_ In [Figure](#page-24-0) [3-6](#page-24-0), the AXI4-Stream to Video Out core is operating in slave mode.
 
 A deinterlacer can be used after the Video In to AXI4-Stream core to convert the video format from interlaced to progressive. In this case, the deinterlacer uses the field ID bit, fid, from the Video In to AXI4-Stream core, as shown in [Figure](#page-25-0) [3-7.](#page-25-0)
-
-![_page_25_Picture_1](IP/pg044_v_axis_vid_out/_page_25_Picture_1.jpeg)
 
 <span id="page-25-1"/>X-Ref Target - Figure 3-8
 
@@ -556,8 +542,6 @@ _Figure 3‐7:_ **Field ID Connections with a DeInterlacer**
 ![_page_25_Figure_5](pg044_v_axis_vid_out/_page_25_Figure_5.jpeg)
 
 _Figure 3‐8:_ **Timing of Field ID for AXI4-Stream**
-
-![_page_26_Picture_1](IP/pg044_v_axis_vid_out/_page_26_Picture_1.jpeg)
 
 # <span id="page-26-0"/>**Module Descriptions**
 
@@ -584,11 +568,7 @@ The buffering requirements are dependent on the ratio of the AXI4-Stream data ra
 
 The function of the write logic is to control the handshaking for the AXI4-Stream bus and to accept pixels from this bus as rapidly as possible. In general, the strategy for Video Over AXI4-Stream is downstream-greedy. That is, downstream modules take pixels as soon as they are available and there is buffer space to accommodate them. Because the AXI4-Stream to Video Out core is at the end of the pipeline, it strives to fill its FIFO as fast as possible.
 
-![_page_27_Picture_1](IP/pg044_v_axis_vid_out/_page_27_Picture_1.jpeg)
-
 The Write Logic controls the tready handshaking signal based on the full flag from the FIFO. Whenever there is room in the FIFO, tready is asserted. When tvalid becomes active while tready is asserted, the FIFO is written. The tready signal is asserted except when there is almost no space available in the FIFO. Usually the FIFO will empty at the end of the active line when the downstream core is still taking pixels, but the incoming video data is in the horizontal blanking period and no pixels are entering the FIFO.
-
-![_page_27_Picture_3](pg044_v_axis_vid_out/_page_27_Picture_3.jpeg)
 
 **IMPORTANT:** _In master timing mode, the phase difference between the VTC and incoming stream cannot be controlled and is dependent upon the startup conditions of the VTC relative to the input stream._
 
@@ -606,8 +586,6 @@ Since the video input source may be disconnected or change line standards, the V
 
 For either Slave or Master timing mode, the operation of the self synchronizing circuit can be broadly defined in two steps: **initialization** and **run**. In the run mode, alignment must be continually checked and if there is a discrepancy, a new initialization is required, as shown in [Figure](#page-28-0) [3-9](#page-28-0).
 
-![_page_28_Picture_0](pg044_v_axis_vid_out/_page_28_Picture_0.jpeg)
-
 ![_page_28_Figure_2](pg044_v_axis_vid_out/_page_28_Figure_2.jpeg)
 
 _Figure 3‐9:_ **Basic Self Synchronizer Flow Chart**
@@ -618,15 +596,11 @@ _Figure 3‐9:_ **Basic Self Synchronizer Flow Chart**
 
 [Figure](#page-29-0) [3-10](#page-29-0) expands the self synchronizer flow chart run phase into more detailed processes. After the initial alignment and FIFO fill level are achieved, the Fine Alignment process beings. Fine alignment ensures that EOL's and SOF's are matching between consecutive lines and frames, respectively. When the bridge is configured in Slave mode, if there is a mismatch indicating that the VTC is leading the FIFO, the synchronizer automatically increases the VTC lag. In Master mode there is no such mechanism and relies solely on initial coarse alignment.
 
-![_page_29_Picture_1](IP/pg044_v_axis_vid_out/_page_29_Picture_1.jpeg)
-
 ![_page_29_Figure_2](IP/pg044_v_axis_vid_out/_page_29_Figure_2.jpeg)
 
 ![_page_29_Figure_3](pg044_v_axis_vid_out/_page_29_Figure_3.jpeg)
 
 <span id="page-29-0"/>The fine tuning process is shown in more detail in [Figure](#page-30-0) [3-11.](#page-30-0)
-
-![_page_30_Picture_1](IP/pg044_v_axis_vid_out/_page_30_Picture_1.jpeg)
 
 ![_page_30_Figure_2](pg044_v_axis_vid_out/_page_30_Figure_2.jpeg)
 
@@ -665,8 +639,6 @@ _Figure 3‐13:_ **Output Synchronizer State Diagram - Slave Timing Mode**
 ![_page_34_Figure_2](pg044_v_axis_vid_out/_page_34_Figure_2.jpeg)
 
 <span id="page-34-0"/>_Figure 3‐14:_ **Self Synchronizer Flow Chart Showing Initialization Steps - Master Timing Mode**
-
-![_page_35_Picture_0](pg044_v_axis_vid_out/_page_35_Picture_0.jpeg)
 
 # <span id="page-35-0"/>Design Flow Steps
 
@@ -1022,51 +994,3 @@ Xilinx Design Hubs provide links to documentation organized by design tasks and 
 - On the Xilinx website, see the [Design Hubs](https://www.xilinx.com/cgi-bin/docs/ndoc?t=design+hubs) page.
 
 For more information on Documentation Navigator, see the [Documentation Navigator](https://www.xilinx.com/cgi-bin/docs/rdoc?t=docnav) page on the Xilinx website.
-
-# <span id="page-52-0"/>**References**
-
-These documents provide supplemental material useful with this user guide:
-
-- 1. _[S](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_2/sim.pdf)ynthesis and Simulation Design Guide_ ([UG626](https://www.xilinx.com/support/documentation/sw_manuals/xilinx11/sim.pdf))
-- <span id="page-52-10"/>2. _Creating a Video Design From Scratch Tutorial from Avnet Electronics_. https://www.em.avnet.com/Support%20And%20Downloads/ [FMC_IMAGEON_Building_Video_Design_Tutorial_14_4_20130110.zip](https://www.em.avnet.com/Support%20And%20Downloads/FMC_IMAGEON_Building_Video_Design_Tutorial_14_4_20130110.zip)
-- <span id="page-52-3"/>3. _Bridging Xilinx Streaming Video Interface with AXI4-Stream Protocol_ ([XAPP521](https://www.xilinx.com/support/documentation/application_notes/xapp521_XSVI_AXI4.pdf))
-- <span id="page-52-2"/>4. _AXI Reference Guide_ ([UG1037](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=axi_ref_guide;v=latest;d=ug1037-vivado-axi-reference-guide.pdf))
-- <span id="page-52-5"/>5. _Video Timing Controller LogiCORE IP Product Guide_ (PG016)
-- <span id="page-52-11"/>6. _ISE to Vivado Design Suite Migration Guide_ ([UG911](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug911-vivado-migration.pdf))
-- <span id="page-52-6"/>7. _Vivado Design Suite User Guide: Designing with IP_ ([UG896](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug896-vivado-ip.pdf))
-- 8. _Video Timing Controller Product Guide_ ([PG016](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=v_tc;v=latest;d=pg016_v_tc.pdf))
-- <span id="page-52-9"/>9. _Vivado Design Suite User Guide: Logic Simulation_ ([UG900](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug900-vivado-logic-simulation.pdf))
-- 10. _Vivado Design Suite User Guide: Programming and Debugging_ ([UG908](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug908-vivado-programming-debugging.pdf))
-- <span id="page-52-7"/>11. _Vivado Design Suite User Guide: Getting Started_ ([UG910](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug910-vivado-getting-started.pdf))
-- <span id="page-52-4"/>12. _AXI4-Stream Video IP and System Design Guide_ ([UG934](https://www.xilinx.com/support/documentation/ip_documentation/axi_videoip/v1_0/ug934_axi_videoIP.pdf))
-- <span id="page-52-8"/>13. _Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator_ ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf)
-
-## <span id="page-52-1"/>**Revision History**
-
-The following table shows the revision history for this document.
-
-| Date       | Version | Revision                                                                                |
-| ---------- | ------- | --------------------------------------------------------------------------------------- |
-| 10/04/2017 | 4.0     | Added clock domain for field-id signals<br>Update to approximate FIFO fill level.       |
-| 11/18/2015 | 4.0     | Added UltraScale+ support.                                                              |
-| 09/30/2015 | 4.0     | Updated System Clocking and Resets.                                                     |
-| 04/01/2014 | 3.0     | Added support for multiple pixels per clock.                                            |
-| 12/18/2013 | 3.0     | Added UltraScale Architecture support.                                                  |
-| 10/02/2013 | 3.0     | Sync document version with core version. Updated Constraints and Migration<br>chapters. |
-
-| Date       | Version | Revision                                                                                                                                            |
-| ---------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 03/20/2013 | 4.0     | Updated for core version. Removed ISE chapters. Updated Debugging<br>appendix. Updated Core Interfaces. Updated Designing with the Core<br>chapter. |
-| 10/16/2012 | 3.0     | Updated for core version. Updated for ISE v14.3 and Vivado v2012.3. Added<br>Vivado test bench.                                                     |
-| 07/25/2012 | 2.0     | Updated for core version. Added Vivado information.                                                                                                 |
-| 04/24/2012 | 1.0     | Initial Xilinx release of core.                                                                                                                     |
-
-## <span id="page-53-0"/>**Please Read: Important Legal Notices**
-
-The information disclosed to you hereunder (the "Materials") is provided solely for the selection and use of Xilinx products. To the maximum extent permitted by applicable law: (1) Materials are made available "AS IS" and with all faults, Xilinx hereby DISCLAIMS ALL WARRANTIES AND CONDITIONS, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, NON-INFRINGEMENT, OR FITNESS FOR ANY PARTICULAR PURPOSE; and (2) Xilinx shall not be liable (whether in contract or tort, including negligence, or under any other theory of liability) for any loss or damage of any kind or nature related to, arising under, or in connection with, the Materials (including your use of the Materials), including for any direct, indirect, special, incidental, or consequential loss or damage (including loss of data, profits, goodwill, or any type of loss or damage suffered as a result of any action brought by a third party) even if such damage or loss was reasonably foreseeable or Xilinx had been advised of the possibility of the same. Xilinx assumes no obligation to correct any errors contained in the Materials or to notify you of updates to the Materials or to product specifications. You may not reproduce, modify, distribute, or publicly display the Materials without prior written consent. Certain products are subject to the terms and conditions of Xilinx's limited warranty, please refer to Xilinx's Terms of Sale which can be viewed at <https://www.xilinx.com/legal.htm#tos>; IP cores may be subject to warranty and support terms contained in a license issued to you by Xilinx. Xilinx products are not designed or intended to be fail-safe or for use in any application requiring fail-safe performance; you assume sole risk and liability for use of Xilinx products in such critical applications, please refer to Xilinx's Terms of Sale which can be viewed at<https://www.xilinx.com/legal.htm#tos>.
-
-#### **AUTOMOTIVE APPLICATIONS DISCLAIMER**
-
-AUTOMOTIVE PRODUCTS (IDENTIFIED AS "XA" IN THE PART NUMBER) ARE NOT WARRANTED FOR USE IN THE DEPLOYMENT OF AIRBAGS OR FOR USE IN APPLICATIONS THAT AFFECT CONTROL OF A VEHICLE ("SAFETY APPLICATION") UNLESS THERE IS A SAFETY CONCEPT OR REDUNDANCY FEATURE CONSISTENT WITH THE ISO 26262 AUTOMOTIVE SAFETY STANDARD ("SAFETY DESIGN"). CUSTOMER SHALL, PRIOR TO USING OR DISTRIBUTING ANY SYSTEMS THAT INCORPORATE PRODUCTS, THOROUGHLY TEST SUCH SYSTEMS FOR SAFETY PURPOSES. USE OF PRODUCTS IN A SAFETY APPLICATION WITHOUT A SAFETY DESIGN IS FULLY AT THE RISK OF CUSTOMER, SUBJECT ONLY TO APPLICABLE LAWS AND REGULATIONS GOVERNING LIMITATIONS ON PRODUCT LIABILITY.
-
-© Copyright 2012-2017 Xilinx, Inc. Xilinx, the Xilinx logo, Artix, ISE, Kintex, Spartan, Virtex, Vivado, Zynq, and other designated brands included herein are trademarks of Xilinx in the United States and other countries. All other trademarks are the property of their respective owners.
