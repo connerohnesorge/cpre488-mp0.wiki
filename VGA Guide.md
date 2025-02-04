@@ -191,6 +191,35 @@ Status flag used to monitor synchronizer state machine transitions and VTG lag. 
 - [ ] status[12] – Lost Align, VTG SOF Lagging
 - [ ] status[31:16] – VTG Lag
 
+## <span id="page-12-1"/>**Video Output Interface**
+
+The AXI4-Stream to Video Out core receives video through the AXI4-Stream slave interface defined in the \_Video IP:
+
+| Signal Name      | Direction | Width<br>Description |                                                                             |
+| ---------------- | --------- | -------------------- | --------------------------------------------------------------------------- |
+| vid_active_video | Out       | 1                    | Video output data valid.<br>1 = active video, 0 = blanked video             |
+| vid_vsync        | Out       | 1                    | Video output vertical sync. Active HIGH                                     |
+| vid_hsync        | Out       | 1                    | Video output horizontal sync. Active HIGH                                   |
+| vid_vblank       | Out       | 1                    | Video output vertical blank. Active HIGH                                    |
+| vid_hblank       | Out       | 1                    | Video output horizontal blank. Active HIGH                                  |
+| vid_data         | Out       | 8-256                | Parallel video output data. Active HIGH                                     |
+| vid_field_id     | Out       | 1                    | Video field. 0= even field, 1= odd field.<br>Synchronous to vid_out_in_clk. |
+
+### **Video Timing Interface**
+
+| Signal Name  | Direction | Width | Description                                                                                                 |
+| ------------ | --------- | ----- | ----------------------------------------------------------------------------------------------------------- |
+| vtg_vsync    | In        | 1     | VTC vertical sync. Active High                                                                              |
+| vtg_hsync    | In        | 1     | VTC horizontal sync. Active High                                                                            |
+| vtg_vblank   | In        | 1     | VTC vertical blank. Active High                                                                             |
+| vtg_hblank   | In        | 1     | VTC horizontal blank. Active High                                                                           |
+| vtg_act_vid  | In        | 1     | VTC active video signal.<br>1 = active video, 0 = blanked video                                             |
+| vtg_field_id | In        | 1     | VTC field ID. Used only for interlace. 0= even field, 1= odd field.<br>Tie LOW for non-interlace operation. |
+
+_Table 2‐2:_ **Port Name I/O Width Description**
+
+**IMPORTANT:** _All timing control signals are required for the proper operation of the AXI4-Stream to Video Out core. The only exception is vtg_field_id which is not required for non-interlace operation. Although all syncs and blanks may not be required at the video output, they are all required for the correct internal operation of the AXI4-Stream to Video Out core._
+
 ### VGA Timing
 
 For **640×480 @ 60Hz** VGA, the required timing is:
