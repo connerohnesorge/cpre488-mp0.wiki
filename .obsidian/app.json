@@ -2,5 +2,7 @@
   "promptDelete": false,
   "showUnsupportedFiles": true,
   "alwaysUpdateLinks": true,
-  "useMarkdownLinks": true
+  "useMarkdownLinks": true,
+  "vimMode": true,
+  "showLineNumber": true
 }

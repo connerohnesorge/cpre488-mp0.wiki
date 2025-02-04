@@ -74,7 +74,43 @@
                 tcl
                 gnum4
 
+                templ
+                doppler
+                buf
+                alejandra
+                isort
+                sqldiff
+                uv
+                podman
+                esbuild
+                buf
+                black
+                pprof
+                golangci-lint
+                golangci-lint-langserver
+                revive
+                gomarkdoc
+                gotests
+                gotools
+                grpcurl
+                sqlc
+                flyctl
+                air
+                espeak-ng
+                wireguard-tools
+                ffmpeg
+                protols
+                grpc-tools
+                iferr
+                reftools
+                go-tools
+                protoc-gen-go
+                protoc-gen-go-grpc
+                protoc-gen-doc
+                clang
+                libclang
                 watchexec
+
                 meson
                 gnumake
                 cmake
@@ -114,6 +150,10 @@
                     stdenv.cc
                     tbb # Intel Threading Building Blocks
                     llvmPackages.openmp # OpenMP support
+                    libGL
+                    libGLU
+                    pkgs.glib
+                    pkgs.zlib
                   ])
                   ++ (lib.optionals isLinux [
                     pkgs.xorg.libX11
@@ -149,6 +189,10 @@
               zig = {
                 enable = true;
                 package = pkgs.zig;
+              };
+              go = {
+                enable = true;
+                package = pkgs.go;
               };
             };
           }

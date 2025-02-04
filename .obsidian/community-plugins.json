@@ -5,5 +5,7 @@
   "console",
   "update-relative-links",
   "obsidian-vimrc-support",
-  "marker-api"
+  "marker-api",
+  "obsidian-relative-line-numbers",
+  "terminal"
 ]
