@@ -4,55 +4,55 @@
 
 **Version 2.2 27 January 2014**
 
-| 1 |              | INTRODUCTION 2                              |  |
-|---|--------------|---------------------------------------------|--|
-|   | 1.1          | ZYNQ BANK PIN ASSIGNMENTS  4                |  |
-| 2 |              | FUNCTIONAL DESCRIPTION 5                    |  |
-|   | 2.1          | ALL PROGRAMMABLE SOC  5                     |  |
-|   | 2.2          | MEMORY 5                                    |  |
-|   | 2.2.1        | DDR3 5                                      |  |
-|   | 2.2.2        | SPI Flash  7                                |  |
-|   | 2.2.3        | SD Card Interface10                         |  |
-|   | 2.3          | USB 11                                      |  |
-|   | 2.3.1        | USB OTG11                                   |  |
-|   | 2.3.2        | USB-to-UART Bridge 11                       |  |
-|   | 2.3.3        | USB-JTAG 12                                 |  |
-|   | 2.3.4        | USB circuit protection 13                   |  |
-|   | 2.4          | DISPLAY AND AUDIO13                         |  |
-|   | 2.4.1        | HDMI Output13                               |  |
-|   | 2.4.2        | VGA Connector16                             |  |
-|   | 2.4.3        | I2S Audio Codec 17                          |  |
-|   | 2.4.4        | OLED18                                      |  |
-|   | 2.5          | CLOCK SOURCES18                             |  |
-|   | 2.6          | RESET SOURCES 18                            |  |
-|   | 2.6.1        | Power<br>on Reset (PS_POR_B)18<br>‐         |  |
-|   | 2.6.2        | Program Push Button Switch19                |  |
-|   | 2.6.3        | Processor Subsystem Reset19                 |  |
-|   | 2.7          | USER I/O 19                                 |  |
-|   | 2.7.1        | User Push Buttons19                         |  |
-|   | 2.7.2        | User DIP Switches19                         |  |
-|   | 2.7.3        | User LEDs20                                 |  |
-|   | 2.8          | 10/100/1000 ETHERNET PHY 20                 |  |
-|   | 2.9<br>2.9.1 | EXPANSION HEADERS 21<br>LPC FMC Connector21 |  |
-|   | 2.9.2        | Digilent Pmod™ Compatible Headers (2x6)22   |  |
-|   | 2.9.3        | Agile Mixed Signaling (AMS) Connector, J223 |  |
-|   | 2.10         | CONFIGURATION MODES26                       |  |
-|   | 2.10.1       | JTAG27                                      |  |
-|   | 2.11         | POWER 28                                    |  |
-|   | 2.11.1       | Primary Power Input28                       |  |
-|   | 2.11.2       | On/Off Switch 28                            |  |
-|   | 2.11.3       | Regulators28                                |  |
-|   | 2.11.4       | Sequencing29                                |  |
-|   | 2.11.5       | Power Good LED 30                           |  |
-|   | 2.11.6       | Power Estimation 30                         |  |
-|   | 2.11.7       | Testing 31                                  |  |
-|   | 2.11.8       | Probes31                                    |  |
-| 3 |              | ZYNQ-7000 AP SOC BANKS 32                   |  |
-|   | 3.1          | ZYNQ-7000 AP SOC BANK VOLTAGES 33           |  |
-| 4 |              | JUMPER SETTINGS34                           |  |
-| 5 |              | MECHANICAL 36                               |  |
-|   |              |                                             |  |
-| 6 |              | REVISION HISTORY 37                         |  |
+| 1   |              | INTRODUCTION 2                              |     |
+| --- | ------------ | ------------------------------------------- | --- |
+|     | 1.1          | ZYNQ BANK PIN ASSIGNMENTS 4                 |     |
+| 2   |              | FUNCTIONAL DESCRIPTION 5                    |     |
+|     | 2.1          | ALL PROGRAMMABLE SOC 5                      |     |
+|     | 2.2          | MEMORY 5                                    |     |
+|     | 2.2.1        | DDR3 5                                      |     |
+|     | 2.2.2        | SPI Flash 7                                 |     |
+|     | 2.2.3        | SD Card Interface10                         |     |
+|     | 2.3          | USB 11                                      |     |
+|     | 2.3.1        | USB OTG11                                   |     |
+|     | 2.3.2        | USB-to-UART Bridge 11                       |     |
+|     | 2.3.3        | USB-JTAG 12                                 |     |
+|     | 2.3.4        | USB circuit protection 13                   |     |
+|     | 2.4          | DISPLAY AND AUDIO13                         |     |
+|     | 2.4.1        | HDMI Output13                               |     |
+|     | 2.4.2        | VGA Connector16                             |     |
+|     | 2.4.3        | I2S Audio Codec 17                          |     |
+|     | 2.4.4        | OLED18                                      |     |
+|     | 2.5          | CLOCK SOURCES18                             |     |
+|     | 2.6          | RESET SOURCES 18                            |     |
+|     | 2.6.1        | Power<br>on Reset (PS_POR_B)18<br>‐         |     |
+|     | 2.6.2        | Program Push Button Switch19                |     |
+|     | 2.6.3        | Processor Subsystem Reset19                 |     |
+|     | 2.7          | USER I/O 19                                 |     |
+|     | 2.7.1        | User Push Buttons19                         |     |
+|     | 2.7.2        | User DIP Switches19                         |     |
+|     | 2.7.3        | User LEDs20                                 |     |
+|     | 2.8          | 10/100/1000 ETHERNET PHY 20                 |     |
+|     | 2.9<br>2.9.1 | EXPANSION HEADERS 21<br>LPC FMC Connector21 |     |
+|     | 2.9.2        | Digilent Pmod™ Compatible Headers (2x6)22  |     |
+|     | 2.9.3        | Agile Mixed Signaling (AMS) Connector, J223 |     |
+|     | 2.10         | CONFIGURATION MODES26                       |     |
+|     | 2.10.1       | JTAG27                                      |     |
+|     | 2.11         | POWER 28                                    |     |
+|     | 2.11.1       | Primary Power Input28                       |     |
+|     | 2.11.2       | On/Off Switch 28                            |     |
+|     | 2.11.3       | Regulators28                                |     |
+|     | 2.11.4       | Sequencing29                                |     |
+|     | 2.11.5       | Power Good LED 30                           |     |
+|     | 2.11.6       | Power Estimation 30                         |     |
+|     | 2.11.7       | Testing 31                                  |     |
+|     | 2.11.8       | Probes31                                    |     |
+| 3   |              | ZYNQ-7000 AP SOC BANKS 32                   |     |
+|     | 3.1          | ZYNQ-7000 AP SOC BANK VOLTAGES 33           |     |
+| 4   |              | JUMPER SETTINGS34                           |     |
+| 5   |              | MECHANICAL 36                               |     |
+|     |              |                                             |     |
+| 6   |              | REVISION HISTORY 37                         |     |
 
 ![_page_1_Picture_2](ZedBoard_HW_UG_v2_2/_page_1_Picture_2.jpeg)
 
@@ -61,43 +61,43 @@
 The ZedBoard is an evaluation and development board based on the Xilinx ZynqTM-7000 All Programmable SoC (AP SoC). Combining a dual Corex-A9 Processing System (PS) with 85,000 Series-7 Programmable Logic (PL) cells, the Zynq-7000 AP SoC can be targeted for broad use in many applications. The ZedBoard's robust mix of on-board peripherals and expansion capabilities make it an ideal platform for both novice and experienced designers. The features provided by the ZedBoard consist of:
 
 - Xilinx® XC7Z020-1CLG484C Zynq-7000 AP SoC
-	- o Primary configuration = QSPI Flash
-	- o Auxiliary configuration options
-		- Cascaded JTAG
-		- SD Card
+  - o Primary configuration = QSPI Flash
+  - o Auxiliary configuration options
+    - Cascaded JTAG
+    - SD Card
 - Memory
-	- o 512 MB DDR3 (128M x 32)
-	- o 256 Mb QSPI Flash
+  - o 512 MB DDR3 (128M x 32)
+  - o 256 Mb QSPI Flash
 - Interfaces
-	- o USB-JTAG Programming using Digilent SMT1-equivalent circuit
-		- Accesses PL JTAG
-		- PS JTAG pins connected through PS Pmod
-	- o 10/100/1G Ethernet
-	- o USB OTG 2.0
-	- o SD Card
-	- o USB 2.0 FS USB-UART bridge
-	- o Five Digilent Pmod™ compatible headers (2x6) (1 PS, 4 PL)
-	- o One LPC FMC
-	- o One AMS Header
-	- o Two Reset Buttons (1 PS, 1 PL)
-	- o Seven Push Buttons (2 PS, 5 PL)
-	- o Eight dip/slide switches (PL)
-	- o Nine User LEDs (1 PS, 8 PL)
-	- o DONE LED (PL)
+  - o USB-JTAG Programming using Digilent SMT1-equivalent circuit
+    - Accesses PL JTAG
+    - PS JTAG pins connected through PS Pmod
+  - o 10/100/1G Ethernet
+  - o USB OTG 2.0
+  - o SD Card
+  - o USB 2.0 FS USB-UART bridge
+  - o Five Digilent Pmod™ compatible headers (2x6) (1 PS, 4 PL)
+  - o One LPC FMC
+  - o One AMS Header
+  - o Two Reset Buttons (1 PS, 1 PL)
+  - o Seven Push Buttons (2 PS, 5 PL)
+  - o Eight dip/slide switches (PL)
+  - o Nine User LEDs (1 PS, 8 PL)
+  - o DONE LED (PL)
 - On-board Oscillators
-	- o 33.333 MHz (PS)
-	- o 100 MHz (PL)
+  - o 33.333 MHz (PS)
+  - o 100 MHz (PL)
 - Display/Audio
-	- o HDMI Output
-	- o VGA (12-bit Color)
-	- o 128x32 OLED Display
-	- o Audio Line-in, Line-out, headphone, microphone
+  - o HDMI Output
+  - o VGA (12-bit Color)
+  - o 128x32 OLED Display
+  - o Audio Line-in, Line-out, headphone, microphone
 - Power
-	- o On/Off Switch
-	- o 12V @ 5A AC/DC regulator
+  - o On/Off Switch
+  - o 12V @ 5A AC/DC regulator
 - Software
-	- o ISE® WebPACK Design Software
-	- o License voucher for ChipScope™ Pro locked to XC7Z020
+  - o ISE® WebPACK Design Software
+  - o License voucher for ChipScope™ Pro locked to XC7Z020
 
 ![_page_2_Picture_40](ZedBoard_HW_UG_v2_2/_page_2_Picture_40.jpeg)
 
@@ -139,7 +139,7 @@ The multi-protocol DDR memory controller is configured for 32-bit wide accesses 
 
 The DDR3 uses 1.5V SSTL-compatible inputs. DDR3 Termination is utilized on the ZedBoard. The Zynq-7000 AP SoC and DDR3 have been placed close together keeping traces short and matched.
 
-DDR3 on the PS was routed with 50 ohm targeted trace impedance for single-ended signals, and DCI resistors (VRP/VRN) as well as differential clocks set to 80 ohms. Each DDR3 chip needs its own 240-ohm pull-down on ZQ. The Xilinx *Zynq-7000 All Programmable SoC PCB Design and Pin Planning Guide* (UG933) recommends using 40 ohm trace impedance for DDR3 single-ended signals, so designers looking to duplicate the ZedBoard design may want consider this in their own board design. See the appropriate ZedBoard Errata document for more details.
+DDR3 on the PS was routed with 50 ohm targeted trace impedance for single-ended signals, and DCI resistors (VRP/VRN) as well as differential clocks set to 80 ohms. Each DDR3 chip needs its own 240-ohm pull-down on ZQ. The Xilinx _Zynq-7000 All Programmable SoC PCB Design and Pin Planning Guide_ (UG933) recommends using 40 ohm trace impedance for DDR3 single-ended signals, so designers looking to duplicate the ZedBoard design may want consider this in their own board design. See the appropriate ZedBoard Errata document for more details.
 
 DDR-VDDQ is set to 1.5V to support the DDR3 devices selected. DDR-VTT is the termination voltage which is ½ DDR-VDDQ. DDR-VREF is a separate buffered output that is equal to ½ nominal DDR-VDDQ. The DDR-VREF is isolated to provide a cleaner reference for the DDR level transitions.
 
@@ -147,26 +147,26 @@ DDR-VDDQ is set to 1.5V to support the DDR3 devices selected. DDR-VTT is the ter
 
 The PCB design guidelines outlined in Zynq datasheet must be followed for trace matching, etc.
 
-| Signal Name                               | Description                                | Zynq pin          | DDR3 pin     |  |
-|-------------------------------------------|--------------------------------------------|-------------------|--------------|--|
-| DDR_CK_P                                  | Differential clock<br>output               | N4                | J7           |  |
-| DDR_CK_N                                  | Differential clock<br>N5<br>output         |                   | K7           |  |
-| DDR_CKE                                   | Clock enable                               | V3                |              |  |
-| DDR_CS_B                                  | Chip select<br>P6                          |                   | L2           |  |
-| DDR_RAS_B                                 | RAS row address<br>select                  | R5                | J3           |  |
-| DDR_CAS_B                                 | RAS column address<br>select               | P3                |              |  |
-| DDR_WE_B                                  | Write enable                               | R4                | L3           |  |
-| DDR_BA[2:0]                               | Bank address                               | PS_DDR_BA[2:0]    | BA[2:0]      |  |
-| DDR_A[14:0]                               | Address                                    | PS_DDR_A[14:0]    | A[14:0]      |  |
-| DDR_ODT                                   | Output dynamic<br>termination              | P5                | K1           |  |
-| DDR_RESET_B                               | Reset                                      | F3                | T2           |  |
-| DDR_DQ[31:0]                              | I/O Data                                   | PS_DDR_[31:0]     | DDR3_DQ pins |  |
-| DDR_DM[3:0]                               | Data mask                                  | PS_DDR_DM[3:0]    | LDM/UDM x2   |  |
-| DDR_DQS_P[3:0]                            | I/O Differential data<br>strobe            | PS_DDR_DQS_P[3:0] | UDQS/LDQS    |  |
-| DDR_DQS_N[3:0]                            | I/O Differential data<br>strobe            | PS_DDR_DQS_N[3:0] | UDQS#/LDQS#  |  |
-| DDR_VRP                                   | I/O Used to calibrate<br>input termination | N7                | N/A          |  |
-| DDR_VRN                                   | I/O Used to calibrate<br>input termination | M7                | N/A          |  |
-| I/O Reference<br>DDR_VREF[1:0]<br>voltage |                                            | H7, P7            | H1           |  |
+| Signal Name                               | Description                                | Zynq pin          | DDR3 pin     |     |
+| ----------------------------------------- | ------------------------------------------ | ----------------- | ------------ | --- |
+| DDR_CK_P                                  | Differential clock<br>output               | N4                | J7           |     |
+| DDR_CK_N                                  | Differential clock<br>N5<br>output         |                   | K7           |     |
+| DDR_CKE                                   | Clock enable                               | V3                |              |     |
+| DDR_CS_B                                  | Chip select<br>P6                          |                   | L2           |     |
+| DDR_RAS_B                                 | RAS row address<br>select                  | R5                | J3           |     |
+| DDR_CAS_B                                 | RAS column address<br>select               | P3                |              |     |
+| DDR_WE_B                                  | Write enable                               | R4                | L3           |     |
+| DDR_BA[2:0]                               | Bank address                               | PS_DDR_BA[2:0]    | BA[2:0]      |     |
+| DDR_A[14:0]                               | Address                                    | PS_DDR_A[14:0]    | A[14:0]      |     |
+| DDR_ODT                                   | Output dynamic<br>termination              | P5                | K1           |     |
+| DDR_RESET_B                               | Reset                                      | F3                | T2           |     |
+| DDR_DQ[31:0]                              | I/O Data                                   | PS*DDR*[31:0]     | DDR3_DQ pins |     |
+| DDR_DM[3:0]                               | Data mask                                  | PS_DDR_DM[3:0]    | LDM/UDM x2   |     |
+| DDR_DQS_P[3:0]                            | I/O Differential data<br>strobe            | PS_DDR_DQS_P[3:0] | UDQS/LDQS    |     |
+| DDR_DQS_N[3:0]                            | I/O Differential data<br>strobe            | PS_DDR_DQS_N[3:0] | UDQS#/LDQS#  |     |
+| DDR_VRP                                   | I/O Used to calibrate<br>input termination | N7                | N/A          |     |
+| DDR_VRN                                   | I/O Used to calibrate<br>input termination | M7                | N/A          |     |
+| I/O Reference<br>DDR_VREF[1:0]<br>voltage |                                            | H7, P7            | H1           |     |
 
 For best DDR3 performance, DRAM training is enabled for write leveling, read gate, and read data eye options in the PS Configuration Tool in Xilinx Platform Studio (XPS) or the IP Editor in Vivado. Two entries allow for DQS to Clock Delay and Board Delay information to be specified for each of the four byte lanes. The tools will calculate these board training details based upon specific trace lengths for certain DDR3 signals.
 
@@ -175,7 +175,7 @@ The PCB lengths are contained in the ZedBoard PCB trace length reports. The DQS 
 ![_page_6_Picture_5](ZedBoard_HW_UG_v2_2/_page_6_Picture_5.jpeg)
 
 | Pin Group | Length<br>(mm) | Length<br>(mils) | Package<br>Length<br>(mils) | Total<br>Length<br>(mils) | Propagation<br>Delay<br>(ps/inch) | Total<br>Delay<br>(ns) | DQS to<br>CLK<br>Delay<br>(ns) | Board<br>Delay<br>(ns) |
-|-----------|----------------|------------------|-----------------------------|---------------------------|-----------------------------------|------------------------|--------------------------------|------------------------|
+| --------- | -------------- | ---------------- | --------------------------- | ------------------------- | --------------------------------- | ---------------------- | ------------------------------ | ---------------------- |
 | CLK0      | 55.77          | 2195.9           | 470                         | 2665.9                    | 160                               | 0.427                  |                                |                        |
 | CLK1      | 55.77          | 2195.9           | 470                         | 2665.9                    | 160                               | 0.427                  |                                |                        |
 | CLK2      | 41.43          | 1631.1           | 470                         | 2101.1                    | 160                               | 0.336                  |                                |                        |
@@ -193,7 +193,7 @@ The PCB lengths are contained in the ZedBoard PCB trace length reports. The DQS 
 
 The DQS to CLK Delay fields in the PS7 DDR Configuration window should be populated using the corresponding values from the previous table.
 
-The configuration fields of the tool may not allow you to input a negative delay value, this is a known problem with the 14.1 tools and scheduled for correction in the 14.2 tools release. In the case of DQS2 and DQS3 fields for DQS to CLK Delay, simply enter a value of zero rather than the negative delay values. This is an acceptable workaround since the calculated values are relatively close to zero and the values provided in these fields are used as initial values for the read/write training for DDR3. Keep in mind for LPDDR2 there is no write leveling, and for DDR2 there is no training whatsoever. In these memory use cases, the accuracy of the trace length info is more important. This is covered in further detail in section 10.6.8 of the [Xilinx Zynq TRM,](http://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf)  [UG585.](http://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf)
+The configuration fields of the tool may not allow you to input a negative delay value, this is a known problem with the 14.1 tools and scheduled for correction in the 14.2 tools release. In the case of DQS2 and DQS3 fields for DQS to CLK Delay, simply enter a value of zero rather than the negative delay values. This is an acceptable workaround since the calculated values are relatively close to zero and the values provided in these fields are used as initial values for the read/write training for DDR3. Keep in mind for LPDDR2 there is no write leveling, and for DDR2 there is no training whatsoever. In these memory use cases, the accuracy of the trace length info is more important. This is covered in further detail in section 10.6.8 of the [Xilinx Zynq TRM,](http://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf) [UG585.](http://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf)
 
 ![_page_7_Figure_4](ZedBoard_HW_UG_v2_2/_page_7_Figure_4.jpeg)
 
@@ -219,7 +219,7 @@ The SPI Flash connects to the Zynq-7000 AP SoC supporting up to Quad-I/O SPI int
 Note: Zynq only supports 24-bit addressing, however the full capacity of the 256Mb Flash can be accessed via internal bank switching. As of now the S25FL256S is not supported in iMPACT. Note: 14.x is required for in-direct QSPI Flash Programming.
 
 | Signal Name | Description       | Zynq Pin            | MIO | QSPI Pin |
-|-------------|-------------------|---------------------|-----|----------|
+| ----------- | ----------------- | ------------------- | --- | -------- |
 | DQ0         | Data0             | A2 (Bank MIO0/500)  |     | 5        |
 | DQ1         | Data1             | F6 (MIO Bank 0/500) |     | 2        |
 | DQ2         | Data2             | E4 (MIO Bank 0/500) |     | 3        |
@@ -259,7 +259,7 @@ The ZedBoard SD Card is connected through a 9-pin standard SD card connector, J1
 **Figure 6 - SD Card Interface**
 
 | Signal<br>Name | Description   | Zynq Pin                                                 | MIO   | Level Shift<br>Pin | SD Card<br>Pin                |
-|----------------|---------------|----------------------------------------------------------|-------|--------------------|-------------------------------|
+| -------------- | ------------- | -------------------------------------------------------- | ----- | ------------------ | ----------------------------- |
 | CLK            | Clock         | E14 (MIO Bank<br>1/501)                                  | 40    | Pass-Thru          | 5                             |
 | CMD            | Command       | C8 ((MIO Bank 1/501)                                     | 41    | Pass-Thru          | 2                             |
 | Data[3:0]      | Data          | MIO Bank 1/501<br>D0: D8<br>D1: B11<br>D2: E13<br>D3: B9 | 42:45 | Pass-Thru          | Data Pins<br>7<br>8<br>9<br>1 |
@@ -274,7 +274,7 @@ The ZedBoard SD Card is connected through a 9-pin standard SD card connector, J1
 
 #### <span id="page-11-1"/>**2.3.1 USB OTG**
 
-*Warning: After the design of the ZedBoard was complete, a timing incompatibility between the TUSB1210 PHY and Zynq was discovered. The TUSB1210 is not recommended for new designs with Xilinx Zynq. Please refer to the ZedBoard Errata for more details.*
+_Warning: After the design of the ZedBoard was complete, a timing incompatibility between the TUSB1210 PHY and Zynq was discovered. The TUSB1210 is not recommended for new designs with Xilinx Zynq. Please refer to the ZedBoard Errata for more details._
 
 ZedBoard implements one of the two available PS USB OTG interfaces. An external PHY with an 8-bit ULPI interface is required. A TI TUSB1210 Standalone USB Transceiver Chip is used as the PHY. The PHY features a complete HS-USB Physical Front-End supporting speeds of up to 480Mbs. This part is available in a 32-pin QFN package. VCCio for this device is 1.8V and cannot be connected through level shifters. The PHY is connected to MIO Bank 1/501, which is powered at 1.8V. Additionally the USB chip must clock the ULPI interface which requires an oscillator. A Fox XPRESSO oscillator (767-26-31) is used on ZedBoard.
 
@@ -285,7 +285,7 @@ The usb0 peripheral is used on the PS, connected through MIO[28-39] in MIO Bank 
 This USB port will not power the board. However, ZedBoard provides 5V when in Host or OTG modes. REFCLK pin of TUSB1210 is tied to ground as the Zynq-7000 AP SoC will drive the CLOCK input of this part.
 
 | Signal Name   | Description                                | Zynq Pin       | MIO   | TUSB1210<br>Pin | USB<br>Conn Pin |
-|---------------|--------------------------------------------|----------------|-------|-----------------|-----------------|
+| ------------- | ------------------------------------------ | -------------- | ----- | --------------- | --------------- |
 | OTG_Data[8:0] | USB Data lines                             | MIO Bank 1/501 |       | Data[7:0]       | N/C             |
 | OTG_CLOCK     | USB Clock                                  | MIO Bank 1/501 |       | 26              | N/C             |
 | OTG_DIR       | ULPI DIR output signal                     | MIO Bank 1/501 |       | 31              | N/C             |
@@ -315,7 +315,7 @@ The UART 1 Zynq PS peripheral is accessed through MIO[48:49] in MIO Bank 1/501 (
 This USB port will not power the board. Therefore, Vbus needs to be connected to 3.3V though a 1KΩ series resistor. The Wake pin, pin 22, connects to GND. A 24Ω series resistor was placed on each of the data lines, D+ and D-.
 
 | UART<br>Function in<br>Zynq | Zynq Pin                | MIO   | Schematic Net<br>Name | CY7C6 Pin | UART Function<br>in CY7C64225 |
-|-----------------------------|-------------------------|-------|-----------------------|-----------|-------------------------------|
+| --------------------------- | ----------------------- | ----- | --------------------- | --------- | ----------------------------- |
 | TX, data out                | D11 (MIO Bank<br>1/501) |       | USB_1_RXD             | 23        | RXD, data in                  |
 | RX, data in                 | C14 (MIO Bank<br>1/501) | 48:49 | USB_1_TXD             | 4         | TXD, data out                 |
 
@@ -358,7 +358,7 @@ The HMDI Transmitter has 25 connections to Bank 35 (3.3V) of the Zynq-7000 AP So
 ![_page_13_Picture_9](ZedBoard_HW_UG_v2_2/_page_13_Picture_9.jpeg)
 
 | Signal Name | Description                                                                             | Zynq pin                                                                                                                                                                                             | ADV7511 pin                                                                                  |
-|-------------|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| ----------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | HDP         | Hot Plug Detect signal input                                                            | N/C                                                                                                                                                                                                  | 30                                                                                           |
 | HD-INT      | Interrupt signal output                                                                 | W16                                                                                                                                                                                                  | 45                                                                                           |
 | HD-SCL      | I2C Interface. Supports CMOS                                                            | AA18                                                                                                                                                                                                 | 55                                                                                           |
@@ -389,12 +389,12 @@ The ZedBoard also allows 12-bit color video output through a through-hole VGA co
 
 ![_page_16_Picture_2](ZedBoard_HW_UG_v2_2/_page_16_Picture_2.jpeg)
 
-| Figure 10 - DB15 |  |  |
-|------------------|--|--|
-|                  |  |  |
+| Figure 10 - DB15 |     |     |
+| ---------------- | --- | --- |
+|                  |     |     |
 
 | VGA Pin | Signal    | Description               | Zynq Pin               |
-|---------|-----------|---------------------------|------------------------|
+| ------- | --------- | ------------------------- | ---------------------- |
 | 1       | RED       | Red video                 | V20, U20, V19, V18     |
 | 2       | GREEN     | Green video               | AB22, AA22, AB21, AA21 |
 | 3       | BLUE      | Blue video                | Y21, Y20, AB20, AB19   |
@@ -424,27 +424,27 @@ An Analog Devices ADAU1761 Audio Codec provides integrated digital audio process
 
 The Codec interface to the Zynq-7000 AP SoC consists of the following connections:
 
-| Signal Name | Description                                    | Zynq pin | ADAU1761 pin |  |  |  |  |
-|-------------|------------------------------------------------|----------|--------------|--|--|--|--|
-| AC-ADR0     | I2C Address Bit 0/SPI Latch<br>Signal          | AB1      | 3            |  |  |  |  |
-| AC-ADR1     | I2C Address Bit 1/SPI Data<br>Input            | Y5       | 30           |  |  |  |  |
-| AC-MCLK     | Master Clock Input                             | AB2      | 2            |  |  |  |  |
-| AC-GPIO2    | Digital Audio Bit Clock<br>Input/Output        | AA6      | 28           |  |  |  |  |
-| AC-GPIO3    | Digital Audio Left-Right Clock<br>Input/Output | Y6       | 29           |  |  |  |  |
-| AC-GPIO0    | Digital Audio Serial-Data DAC<br>Input         | Y8       | 27           |  |  |  |  |
-| AC-GPIO1    | Digital Audio Serial Data ADC<br>Output        |          | 26           |  |  |  |  |
-| AC-SDA      | I2C Serial Data interface                      | AB5      | 31           |  |  |  |  |
-| AC-SCK      | I2C Serial Data interface                      | AB4      | 32           |  |  |  |  |
+| Signal Name | Description                                    | Zynq pin | ADAU1761 pin |     |     |     |     |
+| ----------- | ---------------------------------------------- | -------- | ------------ | --- | --- | --- | --- |
+| AC-ADR0     | I2C Address Bit 0/SPI Latch<br>Signal          | AB1      | 3            |     |     |     |     |
+| AC-ADR1     | I2C Address Bit 1/SPI Data<br>Input            | Y5       | 30           |     |     |     |     |
+| AC-MCLK     | Master Clock Input                             | AB2      | 2            |     |     |     |     |
+| AC-GPIO2    | Digital Audio Bit Clock<br>Input/Output        | AA6      | 28           |     |     |     |     |
+| AC-GPIO3    | Digital Audio Left-Right Clock<br>Input/Output | Y6       | 29           |     |     |     |     |
+| AC-GPIO0    | Digital Audio Serial-Data DAC<br>Input         | Y8       | 27           |     |     |     |     |
+| AC-GPIO1    | Digital Audio Serial Data ADC<br>Output        |          | 26           |     |     |     |     |
+| AC-SDA      | I2C Serial Data interface                      | AB5      | 31           |     |     |     |     |
+| AC-SCK      | I2C Serial Data interface                      | AB4      | 32           |     |     |     |     |
 
 The Codec connects to the following connectors:
 
 #### **Table 10 - External Codec Connections**
 
-| 3.5mm Audio (Mic In) Pink        | TE | 1734152-5 |
-|----------------------------------|----|-----------|
-| 3.5mm Audio (Line In) Light Blue | TE | 1734152-6 |
-| 3.5mm Audio (Line Out) Lime      | TE | 1734152-4 |
-| 3.5mm Audio (Headphone) Black    | TE | 1734152-7 |
+| 3.5mm Audio (Mic In) Pink        | TE  | 1734152-5 |
+| -------------------------------- | --- | --------- |
+| 3.5mm Audio (Line In) Light Blue | TE  | 1734152-6 |
+| 3.5mm Audio (Line Out) Lime      | TE  | 1734152-4 |
+| 3.5mm Audio (Headphone) Black    | TE  | 1734152-7 |
 
 ![_page_17_Picture_9](ZedBoard_HW_UG_v2_2/_page_17_Picture_9.jpeg)
 
@@ -453,7 +453,7 @@ The Codec connects to the following connectors:
 An Inteltronic/Wisechip UG-2832HSWEG04 OLED Display is used on the ZedBoard. This provides a 128x32 pixel, passive-matrix, monochrome display. The display size is 30mm x 11.5mm x 1.45mm.
 
 | Pin Number      | Symbol    | Zynq Pin | Function                                            |
-|-----------------|-----------|----------|-----------------------------------------------------|
+| --------------- | --------- | -------- | --------------------------------------------------- |
 | Power Supply    |           |          |                                                     |
 | 7               | VDD       | U12      | Power Supply for Logic                              |
 | 6               | VSS       | N/C      | Ground of OEL System                                |
@@ -500,16 +500,16 @@ The ZedBoard provides 7 user GPIO push buttons to the Zynq-7000 AP SoC; five on 
 
 Pull-downs provide a known default state, pushing each button connects to Vcco.
 
-| Subsection | Zynq pin       |  |  |  |  |
-|------------|----------------|--|--|--|--|
-|            | T18            |  |  |  |  |
-| PL         | R18            |  |  |  |  |
-| PL         | R16            |  |  |  |  |
-|            | P16            |  |  |  |  |
-|            | N15            |  |  |  |  |
-| PS         | D13 (MIO 50)   |  |  |  |  |
-| PS         | C10 (MIO 51)   |  |  |  |  |
-|            | PL<br>PL<br>PL |  |  |  |  |
+| Subsection | Zynq pin       |     |     |     |     |
+| ---------- | -------------- | --- | --- | --- | --- |
+|            | T18            |     |     |     |     |
+| PL         | R18            |     |     |     |     |
+| PL         | R16            |     |     |     |     |
+|            | P16            |     |     |     |     |
+|            | N15            |     |     |     |     |
+| PS         | D13 (MIO 50)   |     |     |     |     |
+| PS         | C10 (MIO 51)   |     |     |     |     |
+|            | PL<br>PL<br>PL |     |     |     |     |
 
 #### **Table 12 - Push Button Connections**
 
@@ -517,16 +517,16 @@ Pull-downs provide a known default state, pushing each button connects to Vcco.
 
 The ZedBoard has eight user dip switches, SW0-SW7, providing user input. SPDT switches connect the I/O through a 10kΩ resistor to the VADJ voltage supply or GND.
 
-| Signal Name | Zynq pin |  |  |
-|-------------|----------|--|--|
-| SW0         | F22      |  |  |
-| SW1         | G22      |  |  |
-| SW2         | H22      |  |  |
-| SW3         | F21      |  |  |
-| SW4         | H19      |  |  |
-| SW5         | H18      |  |  |
-| SW6         | H17      |  |  |
-| SW7         | M15      |  |  |
+| Signal Name | Zynq pin |     |     |
+| ----------- | -------- | --- | --- |
+| SW0         | F22      |     |     |
+| SW1         | G22      |     |     |
+| SW2         | H22      |     |     |
+| SW3         | F21      |     |     |
+| SW4         | H19      |     |     |
+| SW5         | H18      |     |     |
+| SW6         | H17      |     |     |
+| SW7         | M15      |     |     |
 
 #### **Table 13 - DIP Switch Connections**
 
@@ -536,21 +536,21 @@ The ZedBoard has eight user dip switches, SW0-SW7, providing user input. SPDT sw
 
 The ZedBoard has eight user LEDs, LD0 – LD7. A logic high from the Zynq-7000 AP SoC I/O causes the LED to turn on. LED's are sourced from 3.3V banks through 390Ω resistors.
 
-| Signal Name | Subsection | Zynq pin  |  |
-|-------------|------------|-----------|--|
-| LD0         | PL         | T22       |  |
-| LD1         | PL         | T21       |  |
-| LD2         | PL         | U22       |  |
-| LD3         | PL         | U21       |  |
-| LD4         | PL         | V22       |  |
-| LD5         | PL         | W22       |  |
-| LD6         | PL         | U19       |  |
-| LD7         | PL         | U14       |  |
-| LD9         | PS         | D5 (MIO7) |  |
+| Signal Name | Subsection | Zynq pin  |     |
+| ----------- | ---------- | --------- | --- |
+| LD0         | PL         | T22       |     |
+| LD1         | PL         | T21       |     |
+| LD2         | PL         | U22       |     |
+| LD3         | PL         | U21       |     |
+| LD4         | PL         | V22       |     |
+| LD5         | PL         | W22       |     |
+| LD6         | PL         | U19       |     |
+| LD7         | PL         | U14       |     |
+| LD9         | PS         | D5 (MIO7) |     |
 
-| Table 14 - LED Connections |  |
-|----------------------------|--|
-|----------------------------|--|
+| Table 14 - LED Connections   |     |
+| ---------------------------- | --- |
+| ---------------------------- | --  |
 
 #### <span id="page-20-1"/>**2.8 10/100/1000 Ethernet PHY**
 
@@ -567,7 +567,7 @@ Zynq requires a voltage reference for RGMII interfaces. Thus PS_MIO_VREF, F8, is
 ![_page_20_Picture_11](ZedBoard_HW_UG_v2_2/_page_20_Picture_11.jpeg)
 
 | Signal Name | Description      | Zynq pin  | MIO   | 88E1510 pin |
-|-------------|------------------|-----------|-------|-------------|
+| ----------- | ---------------- | --------- | ----- | ----------- |
 | RX_CLK      | Receive Clock    | A14       |       | 40          |
 | RX_CTRL     | Receive Control  | D7        |       | 37          |
 |             | Receive Data     | RXD0: E11 |       | 38          |
@@ -597,21 +597,21 @@ A single low-pin count (LPC) FMC slot is provided on the ZedBoard to support a l
 
 Note, the following LPC FMC connections guidelines were followed:
 
-- **CLK_#_M2C**
-	- 50 ohm single-ended impedance
-	- Less than 10mil skew in P/N pair
-	- Connected to GC (Global Clock) preferential or MRCC (Multi-Region) if not available
-	- No length matching to any other feature
+- **CLK\_#_M2C**
+  - 50 ohm single-ended impedance
+  - Less than 10mil skew in P/N pair
+  - Connected to GC (Global Clock) preferential or MRCC (Multi-Region) if not available
+  - No length matching to any other feature
 - **LA bus**
-	- 50 ohm single-ended impedance
-	- Less than 10mil skew in P/N pair
-	- Less than 100mil length skew across all bits in a bus
-		- No restriction between LA, HA or HB
-	- LA Bus 0:16 to be located in one bank
-	- LA Bus 17:33 to be located in one bank
-	- CC Pairs 0, 17 to be placed on MRCC pins
-	- CC Pairs 1, 18 to be placed on SRCC pins
-		- HB_06_CC optional placed on clock pin if available
+  - 50 ohm single-ended impedance
+  - Less than 10mil skew in P/N pair
+  - Less than 100mil length skew across all bits in a bus
+    - No restriction between LA, HA or HB
+  - LA Bus 0:16 to be located in one bank
+  - LA Bus 17:33 to be located in one bank
+  - CC Pairs 0, 17 to be placed on MRCC pins
+  - CC Pairs 1, 18 to be placed on SRCC pins
+    - HB_06_CC optional placed on clock pin if available
 - To conserve Zynq pins, GA[1:0] were removed and connected to GND.
 
 ![_page_21_Picture_24](ZedBoard_HW_UG_v2_2/_page_21_Picture_24.jpeg)
@@ -642,7 +642,7 @@ A couple links to Pmod examples are provided:
 <span id="page-23-1"/>
 
 | Pmod | Signal<br>Name | Zynq pin | Pmod | Signal Name | Zynq pin |
-|------|----------------|----------|------|-------------|----------|
+| ---- | -------------- | -------- | ---- | ----------- | -------- |
 | JA1  | JA1            | Y11      | JB1  | JB1         | W12      |
 |      | JA2            | AA11     |      | JB2         | W11      |
 |      | JA3            | Y10      |      | JB3         | V10      |
@@ -655,7 +655,7 @@ A couple links to Pmod examples are provided:
 **Table 16 - Pmod Connections**
 
 | Pmod                | Signal Name | Zynq pin | Pmod                | Signal Name | Zynq pin |
-|---------------------|-------------|----------|---------------------|-------------|----------|
+| ------------------- | ----------- | -------- | ------------------- | ----------- | -------- |
 | JC1<br>Differential | JC1_N       | AB6      | JD1<br>Differential | JD1_N       | W7       |
 |                     | JC1_P       | AB7      |                     | JD1_P       | V7       |
 |                     | JC2_N       | AA4      |                     | JD2_N       | V4       |
@@ -665,16 +665,16 @@ A couple links to Pmod examples are provided:
 |                     | JC4_N       | U4       |                     | JD4_N       | U5       |
 |                     | JC4_P       | T4       |                     | JD4_P       | U6       |
 
-| Pmod            | Signal Name | Zynq pin | MIO   |  |
-|-----------------|-------------|----------|-------|--|
-| JE1<br>MIO Pmod | JE1         | A6       | MIO13 |  |
-|                 | JE2         | G7       | MIO10 |  |
-|                 | JE3         | B4       | MIO11 |  |
-|                 | JE4         | C5       | MIO12 |  |
-|                 | JE7         | G6       | MIO0  |  |
-|                 | JE8         | C4       | MIO9  |  |
-|                 | JE9         | B6       | MIO14 |  |
-|                 | JE10        | E6       | MIO15 |  |
+| Pmod            | Signal Name | Zynq pin | MIO   |     |
+| --------------- | ----------- | -------- | ----- | --- |
+| JE1<br>MIO Pmod | JE1         | A6       | MIO13 |     |
+|                 | JE2         | G7       | MIO10 |     |
+|                 | JE3         | B4       | MIO11 |     |
+|                 | JE4         | C5       | MIO12 |     |
+|                 | JE7         | G6       | MIO0  |     |
+|                 | JE8         | C4       | MIO9  |     |
+|                 | JE9         | B6       | MIO14 |     |
+|                 | JE10        | E6       | MIO15 |     |
 
 #### <span id="page-23-0"/>**2.9.3 Agile Mixed Signaling (AMS) Connector, J2**
 
@@ -703,7 +703,7 @@ The following anti-aliasing filters were used for the XADC inputs:
 ![_page_24_Picture_8](ZedBoard_HW_UG_v2_2/_page_24_Picture_8.jpeg)
 
 | Name                     | Description                                                   | Requirement                         | XADC<br>Header | Zynq Pin          |
-|--------------------------|---------------------------------------------------------------|-------------------------------------|----------------|-------------------|
+| ------------------------ | ------------------------------------------------------------- | ----------------------------------- | -------------- | ----------------- |
 |                          | Two pins required. Dedicated<br>pins on the 7 series package. | 1V peak-to<br>peak input            | 1              | XADC-VN-R : M12   |
 | VP/VN                    | This is the dedicated analog                                  | maximum                             | 2              | XADC-VP-R : L11   |
 |                          | input channel for the ADC(s).                                 |                                     |                |                   |
@@ -766,22 +766,22 @@ As noted above, the VMODE pins are strapped permanently to set Bank 500 and 501 
 
 The PS boot mode selections are shown in the table below, default setting highlighted in yellow:
 
-|                     | MIO[6]       | MIO[5]       | MIO[4]       | MIO[3]       | MIO[2]       |  |
-|---------------------|--------------|--------------|--------------|--------------|--------------|--|
-| Xilinx TRM         | Boot_Mode[4] | Boot_Mode[0] | Boot_Mode[2] | Boot_Mode[1] | Boot_Mode[3] |  |
-|                     |              | JTAG Mode    |              |              |              |  |
-| Cascaded<br>JTAG    |              |              |              |              | 0            |  |
-| Independent<br>JTAG |              |              |              |              | 1            |  |
-|                     | Boot Devices |              |              |              |              |  |
-| JTAG                |              | 0            | 0            | 0            |              |  |
-| Quad-SPI            |              | 1            | 0            | 0            |              |  |
-| SD Card             |              | 1            | 1            | 0            |              |  |
-| PLL Mode            |              |              |              |              |              |  |
-| PLL Used            | 0            |              |              |              |              |  |
-| PLL<br>Bypassed     | 1            |              |              |              |              |  |
-| Bank Voltages       |              |              |              |              |              |  |
-| MIO Bank 500        |              |              | 3.3V         |              |              |  |
-| MIO Bank 501        |              |              | 1.8V         |              |              |  |
+|                     | MIO[6]       | MIO[5]       | MIO[4]       | MIO[3]       | MIO[2]       |     |
+| ------------------- | ------------ | ------------ | ------------ | ------------ | ------------ | --- |
+| Xilinx TRM         | Boot_Mode[4] | Boot_Mode[0] | Boot_Mode[2] | Boot_Mode[1] | Boot_Mode[3] |     |
+|                     |              | JTAG Mode    |              |              |              |     |
+| Cascaded<br>JTAG    |              |              |              |              | 0            |     |
+| Independent<br>JTAG |              |              |              |              | 1            |     |
+|                     | Boot Devices |              |              |              |              |     |
+| JTAG                |              | 0            | 0            | 0            |              |     |
+| Quad-SPI            |              | 1            | 0            | 0            |              |     |
+| SD Card             |              | 1            | 1            | 0            |              |     |
+| PLL Mode            |              |              |              |              |              |     |
+| PLL Used            | 0            |              |              |              |              |     |
+| PLL<br>Bypassed     | 1            |              |              |              |              |     |
+| Bank Voltages       |              |              |              |              |              |     |
+| MIO Bank 500        |              |              | 3.3V         |              |              |     |
+| MIO Bank 501        |              |              | 1.8V         |              |              |     |
 
 Expected configuration time using a 50MB/s QSPI flash is 250ms.
 
@@ -827,17 +827,17 @@ The following Maxim power solution provides the power rails of the ZedBoard.
 
 The table below shows the minimum required voltage rails, currents, and tolerances.
 
-| Voltage (V)                                                  | Current (A) | Tolerance      |  |  |
-|--------------------------------------------------------------|-------------|----------------|--|--|
-| 1.0 (Vccint)                                                 | 1.3         | 5.00%          |  |  |
-| 1.5 (Vccoddr)                                                | 1.5         | 5.00%          |  |  |
-| 1.8 (Vccaux)                                                 | 0.8         | 5.00%          |  |  |
-| 1.8, 2.5, 3.3<br>(jumper adjustable, 2.5V<br>default) (Vadj) | 2           | 5.00%          |  |  |
-| 3.3 (Vcco/FMC/Pmod)                                          | 3           | 5.00%          |  |  |
-| 1.8 (analog) (Vccadc)                                        | 0.15        | 5.00%          |  |  |
-| 1.25 reference (Vrefp)                                       | 0.005       | 0.2%, 50ppm/ºC |  |  |
-| 0.75 (DDR3 Vtt)                                              | 1.5         | 5.00%          |  |  |
-| 5.0 (Filtered for XADC)                                      | 0.15        | 5.00%          |  |  |
+| Voltage (V)                                                  | Current (A) | Tolerance      |     |     |
+| ------------------------------------------------------------ | ----------- | -------------- | --- | --- |
+| 1.0 (Vccint)                                                 | 1.3         | 5.00%          |     |     |
+| 1.5 (Vccoddr)                                                | 1.5         | 5.00%          |     |     |
+| 1.8 (Vccaux)                                                 | 0.8         | 5.00%          |     |     |
+| 1.8, 2.5, 3.3<br>(jumper adjustable, 2.5V<br>default) (Vadj) | 2           | 5.00%          |     |     |
+| 3.3 (Vcco/FMC/Pmod)                                          | 3           | 5.00%          |     |     |
+| 1.8 (analog) (Vccadc)                                        | 0.15        | 5.00%          |     |     |
+| 1.25 reference (Vrefp)                                       | 0.005       | 0.2%, 50ppm/ºC |     |     |
+| 0.75 (DDR3 Vtt)                                              | 1.5         | 5.00%          |     |     |
+| 5.0 (Filtered for XADC)                                      | 0.15        | 5.00%          |     |     |
 
 **Table 19 - TPS65708 Connections**
 
@@ -862,7 +862,7 @@ A green status LED, LD13, indicates when power is good on the board. Power Good 
 The Power estimation chart is shown below.
 
 | Feature                      | Part Number            | MFG       | Bank      | 1.0V | 1.5V | 1.8V | Vadj | 3.3V |
-|------------------------------|------------------------|-----------|-----------|------|------|------|------|------|
+| ---------------------------- | ---------------------- | --------- | --------- | ---- | ---- | ---- | ---- | ---- |
 | Zynq-7000 AP SoC PS          | Z7020-CLG484           | Xilinx    |           | 600  | 250  | 150  |      | 150  |
 | Zynq-7000 AP SoC PL          | Z7020-CLG484           | Xilinx    |           | 1200 |      | 300  |      | 50   |
 | DDR3                         | MT41K128M16HA<br>15E:D | Micron    | VCCO_DDR  |      | 425  |      |      |      |
@@ -904,16 +904,16 @@ The Power estimation chart is shown below.
 The power circuitry has been tested to verify compliance with the Zynq power requirements, such as:
 
 - Tolerance
-	- o 1.0V Vccint 0.95 to 1.05V
-	- o Vccaux +/- 5%
-	- o Vcco +/-5%
+  - o 1.0V Vccint 0.95 to 1.05V
+  - o Vccaux +/- 5%
+  - o Vcco +/-5%
 - Ramp time
-	- o 0.20 to 50ms
-	- o In-rush current must be controlled so the power circuitry is not overloaded at start-up
+  - o 0.20 to 50ms
+  - o In-rush current must be controlled so the power circuitry is not overloaded at start-up
 - Monotonicity
-	- o No negative dips in Vccint or Vccaux power-up ramps
+  - o No negative dips in Vccint or Vccaux power-up ramps
 - Sequencing
-	- o Verify sequencing responds as expected based on design
+  - o Verify sequencing responds as expected based on design
 - Refer to Zynq Datasheet for the latest requirements
 
 #### <span id="page-31-1"/>**2.11.8 Probes**
@@ -934,18 +934,18 @@ The following figure and table show Zynq CLG484 I/O bank assignments on the Zynq
 
 ### <span id="page-33-0"/>**3.1 Zynq-7000 AP SoC Bank Voltages**
 
-| PS-Side        |                   |  |  |
-|----------------|-------------------|--|--|
-| Bank           | Voltage (default) |  |  |
-| MIO Bank 0/500 | 3.3V              |  |  |
-| MIO Bank 1/501 | 1.8V              |  |  |
-| DDR            | 1.5V              |  |  |
-| PL-Side        |                   |  |  |
-| Bank0          | 3.3V              |  |  |
-| Bank 13        | 3.3V              |  |  |
-| Bank 33        | 3.3V              |  |  |
-| Bank 34        | Vadj (2.5V)       |  |  |
-| Bank 35        | Vadj (2.5V)       |  |  |
+| PS-Side        |                   |     |     |
+| -------------- | ----------------- | --- | --- |
+| Bank           | Voltage (default) |     |     |
+| MIO Bank 0/500 | 3.3V              |     |     |
+| MIO Bank 1/501 | 1.8V              |     |     |
+| DDR            | 1.5V              |     |     |
+| PL-Side        |                   |     |     |
+| Bank0          | 3.3V              |     |     |
+| Bank 13        | 3.3V              |     |     |
+| Bank 33        | 3.3V              |     |     |
+| Bank 34        | Vadj (2.5V)       |     |     |
+| Bank 35        | Vadj (2.5V)       |     |     |
 
 **Note:** Banks 34 and 35 are powered from an adjustable voltage rail. Jumper, J18, selects this voltage. Selectable voltages include 1.8V, 2.5V and 3.3V. The 3.3V jumper was intentionally unpopulated on ZedBoard as these banks primarily connect to the FMC interface and many FMC cards are only 1.8V and 2.5V compatible. Connecting 3.3V to these cards can damage them, so leaving this jumper unpopulated reduces the risk of damaging FMC cards.
 
@@ -954,7 +954,7 @@ The following figure and table show Zynq CLG484 I/O bank assignments on the Zynq
 ### <span id="page-34-0"/>**4 Jumper Settings**
 
 | Ref Designator | Description                   | Default Setting                  | Function                                                                                                                                                                                                          |
-|----------------|-------------------------------|----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -------------- | ----------------------------- | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | JP1            | Microphone Input Bias         | Open – No Electret<br>Microphone | Short to enable Bias<br>Voltage for Electret<br>Microphone. Right<br>Channel only.                                                                                                                                |
 | JP2            | Vbus 5V Enable                | Open – 5V<br>Disconnected        | Short to enable 5V<br>output to USB OTG<br>Connector, J13, for<br>either Host or OTG<br>modes.                                                                                                                    |
 | JP3            | USB Vbus Capacitor<br>Setting | Open – Device<br>Mode            | Short for Host mode<br>(>120uF).<br>Open for Device or OTG<br>modes (4.7uF).                                                                                                                                      |
@@ -992,25 +992,25 @@ The ZedBoard measures 6.3"x6.3".
 
 ### <span id="page-37-0"/>**6 Revision History**
 
-| Rev date | Rev # | Reason for change                                                                     |  |  |
-|----------|-------|---------------------------------------------------------------------------------------|--|--|
-| 8/1/12   | 1.0   | Initial ZedBoard User's Guide                                                         |  |  |
-| 8/2/12   | 1.1   | Mapped Configuration Mode Table to match ZedBoard layout                              |  |  |
-| 8/14/12  | 1.2   | Added MIO Pins and Peripheral Tables; Updated Reset Section;<br>Updated Block Diagram |  |  |
-| 8/15/12  | 1.3   | Updated Part Package numbering; Matched Xilinx Trademarks                             |  |  |
-| 8/30/12  | 1.4   | Updated Board Images to Rev. C.1; Updated DDR3 section                                |  |  |
-| 9/4/12   | 1.5   | Corrected package information in ZedBoard Block Diagram (fig. 1);                     |  |  |
-|          |       | Added note regarding connecting multiple Pmods                                        |  |  |
-| 9/5/12   | 1.6   | Fixed error in Pmod Pinout Table                                                      |  |  |
-| 1/17/13  | 1.7   | Added TI USB OTG PHY design advisory notice                                           |  |  |
-| 1/18/13  | 1.8   | Added LD9 to docs; Updated Default Jumper Table; Updated                              |  |  |
-|          |       | Configuration Modes Table                                                             |  |  |
-| 1/29/13  | 1.9   | Replaced RJ-45 184808-7 (obsolete) with 1840750-7                                     |  |  |
-| 10/2/13  | 2.0   | Removed 'ES' designation from Zynq part number. Corrected DDR3                        |  |  |
-|          |       | IC25/IC26 placement description with IC26 being closest to the                        |  |  |
-|          |       | Zynq. Removed references to the Xilinx Answer Record for DDR                          |  |  |
-|          |       | training calculations as these are now included in the Xilinx tools.                  |  |  |
-| 11/1/13  | 2.1   | Corrected reference to JE1's MIO usage. Added MIO to Table 16.                        |  |  |
-| 1/27/14  | 2.2   | Updated DDR3 trace impedance used vs. UG933 recommendation.                           |  |  |
+| Rev date | Rev # | Reason for change                                                                     |     |     |
+| -------- | ----- | ------------------------------------------------------------------------------------- | --- | --- |
+| 8/1/12   | 1.0   | Initial ZedBoard User's Guide                                                         |     |     |
+| 8/2/12   | 1.1   | Mapped Configuration Mode Table to match ZedBoard layout                              |     |     |
+| 8/14/12  | 1.2   | Added MIO Pins and Peripheral Tables; Updated Reset Section;<br>Updated Block Diagram |     |     |
+| 8/15/12  | 1.3   | Updated Part Package numbering; Matched Xilinx Trademarks                             |     |     |
+| 8/30/12  | 1.4   | Updated Board Images to Rev. C.1; Updated DDR3 section                                |     |     |
+| 9/4/12   | 1.5   | Corrected package information in ZedBoard Block Diagram (fig. 1);                     |     |     |
+|          |       | Added note regarding connecting multiple Pmods                                        |     |     |
+| 9/5/12   | 1.6   | Fixed error in Pmod Pinout Table                                                      |     |     |
+| 1/17/13  | 1.7   | Added TI USB OTG PHY design advisory notice                                           |     |     |
+| 1/18/13  | 1.8   | Added LD9 to docs; Updated Default Jumper Table; Updated                              |     |     |
+|          |       | Configuration Modes Table                                                             |     |     |
+| 1/29/13  | 1.9   | Replaced RJ-45 184808-7 (obsolete) with 1840750-7                                     |     |     |
+| 10/2/13  | 2.0   | Removed 'ES' designation from Zynq part number. Corrected DDR3                        |     |     |
+|          |       | IC25/IC26 placement description with IC26 being closest to the                        |     |     |
+|          |       | Zynq. Removed references to the Xilinx Answer Record for DDR                          |     |     |
+|          |       | training calculations as these are now included in the Xilinx tools.                  |     |     |
+| 11/1/13  | 2.1   | Corrected reference to JE1's MIO usage. Added MIO to Table 16.                        |     |     |
+| 1/27/14  | 2.2   | Updated DDR3 trace impedance used vs. UG933 recommendation.                           |     |     |
 
 ![_page_37_Picture_2](ZedBoard_HW_UG_v2_2/_page_37_Picture_2.jpeg)

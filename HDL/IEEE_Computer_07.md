@@ -1,6 +1,6 @@
 # **Achieving High Performance with FPGA-Based Computing**
 
-*Martin C. Herbordt, Tom VanCourt, Yongfeng Gu, Bharat Sukhwani, Al Conti, Josh Model, and Doug DiSabello* Boston University
+_Martin C. Herbordt, Tom VanCourt, Yongfeng Gu, Bharat Sukhwani, Al Conti, Josh Model, and Doug DiSabello_ Boston University
 
 **Numerous application areas, including bioinformatics and computational biology, demand increasing amounts of processing capability. In many cases, the computation cores and data types are suited to field-programmable gate arrays.The challenge is identifying the design techniques that can extract high performance potential from the FPGA fabric.**
 
@@ -17,7 +17,7 @@ The problem of achieving significant speedups on a new architecture without expe
 - FPGAs are far more different from uniprocessors than MPPs are from uniprocessors, and
 - the process of parallelizing code for MPPs, while challenging, is still better understood and supported than porting codes to FPGAs.
 
-Lawrence Snyder stated the three basic parameters for the MPP portability problem.3 First, a parallel solution using *P* processors can improve the best sequential solution by a factor of *P*, at most. Second, HPC problems tend to have third- or fourth-order complexity, and so parallel computation, while essential, offers only modest benefits. Third, "the whole force of parallelism must be transferred to the problem, not converted to 'heat' of implementational overhead."
+Lawrence Snyder stated the three basic parameters for the MPP portability problem.3 First, a parallel solution using _P_ processors can improve the best sequential solution by a factor of _P_, at most. Second, HPC problems tend to have third- or fourth-order complexity, and so parallel computation, while essential, offers only modest benefits. Third, "the whole force of parallelism must be transferred to the problem, not converted to 'heat' of implementational overhead."
 
 Researchers have addressed the portability problem periodically over the past 30 years, with well-known approaches involving language design, optimizing compilers, emulation, software engineering tools and methods, and function and application libraries. It is generally agreed that compromises are required: Either restrict the variety of architectures or scope of application, or bound expectations of performance or ease of implementation.
 
@@ -30,7 +30,7 @@ At Boston University's Computer Architecture and Automated Design Lab (www.bu.ed
 r3herb.qxp 23/2/07 12:12 PM Page 51
 
 | Type of support required                              | Methods supported                                    |
-|-------------------------------------------------------|------------------------------------------------------|
+| ----------------------------------------------------- | ---------------------------------------------------- |
 | Electronic design automation: languages and synthesis | Use rate-matching to remove bottlenecks              |
 |                                                       | Take advantage of FPGA-specific hardware             |
 |                                                       | Use appropriate arithmetic precision                 |
@@ -44,7 +44,7 @@ r3herb.qxp 23/2/07 12:12 PM Page 51
 |                                                       | Minimize use of high-cost arithmetic operations      |
 | None                                                  | Living with Amdahl's law                             |
 
-designed 12 methods to avoid generating *implementational heat* while using FPGAs to accelerate several bioinformatics and computational biology (BCB) applications. Table 1 categorizes the methods according to the type of support required, such as programming tools, libraries, or programmer awareness of the target architecture.
+designed 12 methods to avoid generating _implementational heat_ while using FPGAs to accelerate several bioinformatics and computational biology (BCB) applications. Table 1 categorizes the methods according to the type of support required, such as programming tools, libraries, or programmer awareness of the target architecture.
 
 We chose a standard PC with an FPGA coprocessor on a high-speed bus; to motivate using a nonstandard architecture, we sought to achieve a 50 times speedup factor.
 
@@ -60,7 +60,7 @@ The first four methods address the restructuring HPC applications generally requ
 
 Having multiple plausible algorithms is common for a given task—application and target hardware determine the final selection. Frequently, the optimal algorithm for an FPGA differs from that for a serial computer or MPP when creating HPC/FPGA applications.
 
-**Application example.** Modeling molecular interactions, or *docking,* is a key computational method used for *in silico* drug screening. A common technique digitizes each molecule onto a 3D voxel grid, then correlates a candidate drug molecule's physical shape and chemical affinities to pockets within a protein or other biomolecule of medical interest. Fast Fourier transforms are used to compute the 3D correlations.5
+**Application example.** Modeling molecular interactions, or _docking,_ is a key computational method used for _in silico_ drug screening. A common technique digitizes each molecule onto a 3D voxel grid, then correlates a candidate drug molecule's physical shape and chemical affinities to pockets within a protein or other biomolecule of medical interest. Fast Fourier transforms are used to compute the 3D correlations.5
 
 **Sample HPC/FPGA solution.** The preferred FPGA algorithm is based on direct summation, which, despite having higher asymptotic complexity, offers several advantages. First, small data type sizes, such as 1-bit values for representing interior versus exterior information, offer little advantage on a microprocessor. On an FPGA, however, smaller processing elements allow for more PEs in a given amount of computing fabric, and implementing products of 1-bit values is trivial.
 
@@ -98,7 +98,7 @@ Not all is lost, however. The nonkernel code may lend itself to substantial impr
 
 **Application example.** Central to computational biochemistry, molecular dynamics applications predict molecular structure and interactions. The MD computation itself is an iterative application of Newtonian mechanics on particle ensembles and alternates between two phases: force computation and motion update. The force com-
 
-> putation comprises several terms, some of which involve bonds. The motion update and bonded force computations are *O*(*N*) in the number of particles being simulated, while the nonbonded are *O*(*N* log *N*) or (*N*2). The latter comprises the acceleratable kernel.
+> putation comprises several terms, some of which involve bonds. The motion update and bonded force computations are _O_(_N_) in the number of particles being simulated, while the nonbonded are _O_(_N_ log _N_) or (*N*2). The latter comprises the acceleratable kernel.
 
 **Sample HPC/FPGA solution.** Because MD codes tend to be highly complex, it is sometimes necessary to
 
@@ -116,7 +116,7 @@ Latency hiding is a basic technique for achieving high performance in parallel a
 
 **Latency hiding is a basic technique for achieving high performance in parallel applications.**
 
-**Sample HPC/FPGA solution.**Rather than performing an explicit rotation, an FPGA solution retrieves the pixels in "rotated order." The (*i,j,k*) of each voxel in index space can be expressed as a linear transformation of the original (*x,y,z*) coordinates and the rotation. The preferred technique is based on runtime index calculation and has two distinctive features. First, index computation can be pipelined to generate indices at operating frequency due to the predictable order of access to voxels. Second, because of the highly regular order of access, the indexing hardware can be optimized to take up just a few percent of a contemporary high-end FPGA's area.
+**Sample HPC/FPGA solution.**Rather than performing an explicit rotation, an FPGA solution retrieves the pixels in "rotated order." The (_i,j,k_) of each voxel in index space can be expressed as a linear transformation of the original (_x,y,z_) coordinates and the rotation. The preferred technique is based on runtime index calculation and has two distinctive features. First, index computation can be pipelined to generate indices at operating frequency due to the predictable order of access to voxels. Second, because of the highly regular order of access, the indexing hardware can be optimized to take up just a few percent of a contemporary high-end FPGA's area.
 
 #### **Method 6: Use rate-matching to remove bottlenecks**
 
@@ -164,7 +164,7 @@ r3herb.qxp 23/2/07 12:12 PM Page 54
 
 Microprocessors provide support for integers and floating point, and, depending on multimedia features, 8-bit saturated values. In digital signal processing systems, however, cost concerns often require DSPs to have only integers. Software can emulate floating point when required; also common is use of block floating point. FPGA's analogous situation is that, although plausible, single-precision floating points remain costly and should be avoided if possible, with well-tuned libraries available. Alternatives include the block floating point, log representations, and the semi-floating point.
 
-**Application example.** The MD computation's inner kernel operation requires computing *r*-14 and *r*-8 (the radius *r* between atoms), over a wide range, usually with a table lookup. We would generally use doubleprecision floating points for further computations.
+**Application example.** The MD computation's inner kernel operation requires computing _r_-14 and _r_-8 (the radius _r_ between atoms), over a wide range, usually with a table lookup. We would generally use doubleprecision floating points for further computations.
 
 **Sample HPC/FPGA solution.** Careful analysis shows that the number of distinct alignments that must be computed is quite small even though the range of exponents is large. This enables the use of a stripped-down floatingpoint mode, particularly one that does not require a variable shift. The resulting force pipelines (with 35-bit precision) are 25 percent smaller than ones built with a commercial single-precision (24-bit) floating-point library.
 
@@ -196,9 +196,9 @@ r3herb.qxp 23/2/07 12:12 PM Page 55
 
 ![_page_5_Figure_1](IEEE_Computer_07/_page_5_Figure_1.jpeg)
 
-*Figure 1. Logical structure of application family for DP-based approximate string matching. Each level of design hierarchy has fixed interfaces to the components above and below that hierarchy. Within a hierarchical level, each component type has several possible implementations, which the fixed interface hides from other design layers.*
+_Figure 1. Logical structure of application family for DP-based approximate string matching. Each level of design hierarchy has fixed interfaces to the components above and below that hierarchy. Within a hierarchical level, each component type has several possible implementations, which the fixed interface hides from other design layers._
 
-The term *application family* describes a computation
+The term _application family_ describes a computation
 
 that matches this description, and DP-based approximate string matching offers an example. Figure 1 illustrates the application family's hierarchical structure. Each level of design hierarchy has fixed interfaces to the components above and below in that hierarchy. The fixed interface includes data types defined and used in that level, but possibly also passed through communication channels at other levels. Within a hierarchical level, each component type has several possible implementations, including definitions of its data elements. The fixed interface, however, hides that variability from other design layers.
 
@@ -226,7 +226,7 @@ Although the application family defines the computing array's form, sizes of PEs
 
 r3herb.qxp 23/2/07 12:12 PM Page 56
 
-*Figure 2. Growth laws for computing arrays specified in terms of architectural parameters. (a) Linear array—one structural parameter. (b) Rectangular array—N1* - *N2 PEs. (c) Coupled structures—related sizes N, N2, N3. (d) Tree of depth N—2 N-1 PEs. (e) Multiple FPGA resources, with dependencies between allocation amounts.*
+_Figure 2. Growth laws for computing arrays specified in terms of architectural parameters. (a) Linear array—one structural parameter. (b) Rectangular array—N1_ - _N2 PEs. (c) Coupled structures—related sizes N, N2, N3. (d) Tree of depth N—2 N-1 PEs. (e) Multiple FPGA resources, with dependencies between allocation amounts._
 
 element—for example, 2 bits for DNA or 5 bits for proteins—and on the type of comparison performed.
 
@@ -246,29 +246,29 @@ This work was supported in part by the NIH through award #RR020209-01, the US Na
 
 #### **References**
 
-- 1. M.B. Gokhale et al., "Promises and Pitfalls of Reconfigurable Supercomputing," *Proc. 2006 Conf. Eng. of Reconfigurable Systems and Algorithms*, CSREA Press, 2006, pp. 11-20; http://nis-www.lanl.gov/~maya/papers/ersa06_gokhale_paper. pdf.
+- 1. M.B. Gokhale et al., "Promises and Pitfalls of Reconfigurable Supercomputing," _Proc. 2006 Conf. Eng. of Reconfigurable Systems and Algorithms_, CSREA Press, 2006, pp. 11-20; http://nis-www.lanl.gov/~maya/papers/ersa06_gokhale_paper. pdf.
 - 2. D. Buell, "Programming Reconfigurable Computers: Language Lessons Learned," keynote address, Reconfigurable Systems Summer Institute 2006, 12 July 2006; http://gladiator. ncsa.uiuc.edu/PDFs/rssi06/presentations/00_Duncan_Buell.pdf.
-- 3. L. Snyder, "Type Architectures, Shared Memory, and the Corollary of Modest Potential," *Ann. Rev. Computer Science, Vol. 1, 1986,* Ann. Reviews, 1986, pp. 289-317.
-- 4. T. VanCourt and M.C. Herbordt, "LAMP: A Tool Suite for Families of FPGA-Based Application Accelerators," *Proc. Int'l Conf. Field Programmable Logic and Applications*, IEEE Press, 2005, pp. 612-617.
-- 5. E. Katchalski-Katzir et al., "Molecular Surface Recognition: Determination of Geometric Fit between Proteins and Their Ligands by Correlation Techniques," *Proc. Nat'l Academy of Sciences*, vol. 89, no. 6, 1992, pp. 2195-2199; www.pnas.org/ cgi/reprint/89/6/2195.
-- 6. A. DeHon et al., "Design Patterns for Reconfigurable Computing," *Proc. 12th Ann. IEEE Symp. Field-Programmable Custom Computing Machines*, IEEE CS Press, 2004, pp. 13-23.
-- 7. D. Gusfield, *Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology*, Cambridge Univ. Press, 1997.
+- 3. L. Snyder, "Type Architectures, Shared Memory, and the Corollary of Modest Potential," _Ann. Rev. Computer Science, Vol. 1, 1986,_ Ann. Reviews, 1986, pp. 289-317.
+- 4. T. VanCourt and M.C. Herbordt, "LAMP: A Tool Suite for Families of FPGA-Based Application Accelerators," _Proc. Int'l Conf. Field Programmable Logic and Applications_, IEEE Press, 2005, pp. 612-617.
+- 5. E. Katchalski-Katzir et al., "Molecular Surface Recognition: Determination of Geometric Fit between Proteins and Their Ligands by Correlation Techniques," _Proc. Nat'l Academy of Sciences_, vol. 89, no. 6, 1992, pp. 2195-2199; www.pnas.org/ cgi/reprint/89/6/2195.
+- 6. A. DeHon et al., "Design Patterns for Reconfigurable Computing," _Proc. 12th Ann. IEEE Symp. Field-Programmable Custom Computing Machines_, IEEE CS Press, 2004, pp. 13-23.
+- 7. D. Gusfield, _Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology_, Cambridge Univ. Press, 1997.
 
-- 8. V. Kindratenko and D. Pointer, "A Case Study in Porting a Production Scientific Supercomputing Application to a Reconfigurable Computer," *Proc. 14th Ann. IEEE Symp. Field-Programmable Custom Computing Machines*, IEEE CS Press, 2006, pp. 13-22.
-r3herb.qxp 23/2/07 12:13 PM Page 57
+- 8. V. Kindratenko and D. Pointer, "A Case Study in Porting a Production Scientific Supercomputing Application to a Reconfigurable Computer," _Proc. 14th Ann. IEEE Symp. Field-Programmable Custom Computing Machines_, IEEE CS Press, 2006, pp. 13-22.
+     r3herb.qxp 23/2/07 12:13 PM Page 57
 
-- 9. T. Matthey et al., "ProtoMol, an Object-Oriented Framework for Prototyping Novel Algorithms for Molecular Dynamics," *ACM Trans. Mathematical Software*, Sept. 2004, pp. 237- 265.
-- 10. Y. Gu, T. VanCourt, and M.C. Herbordt, "Accelerating Molecular Dynamics Simulations with Configurable Circuits," *IEE Proc. Computers and Digital Technology*, May 2006, pp. 189-195.
-- 11. O. Mencer, "A Stream Compiler for Computing with FPGAs," *IEEE Trans. Computer-Aided Design of Integrated Circuits and Systems*, Sept. 2006, pp. 1603-1617.
-- 12. T. VanCourt and M.C. Herbordt, "Sizing of Processing Arrays for FPGA-Based Computation," *Proc. 16th Int'l Conf. Field Programmable Logic and Applications*, IEEE Press, 2006, pp. 755-760**.**
+- 9. T. Matthey et al., "ProtoMol, an Object-Oriented Framework for Prototyping Novel Algorithms for Molecular Dynamics," _ACM Trans. Mathematical Software_, Sept. 2004, pp. 237- 265.
+- 10. Y. Gu, T. VanCourt, and M.C. Herbordt, "Accelerating Molecular Dynamics Simulations with Configurable Circuits," _IEE Proc. Computers and Digital Technology_, May 2006, pp. 189-195.
+- 11. O. Mencer, "A Stream Compiler for Computing with FPGAs," _IEEE Trans. Computer-Aided Design of Integrated Circuits and Systems_, Sept. 2006, pp. 1603-1617.
+- 12. T. VanCourt and M.C. Herbordt, "Sizing of Processing Arrays for FPGA-Based Computation," _Proc. 16th Int'l Conf. Field Programmable Logic and Applications_, IEEE Press, 2006, pp. 755-760**.**
 
-*Martin C. Herbordt is an associate professor in the Department of Electrical and Computer Engineering at Boston University, where he directs the Computer Architecture and Automated Design Laboratory. His research interests include computer architecture, applying configurable logic to highperformance computing, and design automation. Herbordt received a PhD in computer science from the University of Massachusetts. He is a member of the IEEE, the IEEE Com-*
+_Martin C. Herbordt is an associate professor in the Department of Electrical and Computer Engineering at Boston University, where he directs the Computer Architecture and Automated Design Laboratory. His research interests include computer architecture, applying configurable logic to highperformance computing, and design automation. Herbordt received a PhD in computer science from the University of Massachusetts. He is a member of the IEEE, the IEEE Com-_
 
-*puter Society, and the ACM. Contact him at herbordt@bu.edu.*
+_puter Society, and the ACM. Contact him at herbordt@bu.edu._
 
-*Tom VanCourt is a senior member of the technical staff, software engineering, at Altera Corp. His research interests include applications and tools for reconfigurable computing. VanCourt received a PhD in computer systems engineering from Boston University. He is a member of the IEEE, the IEEE Computer Society, and the ACM. Contact him at tvancour@altera. com.*
+_Tom VanCourt is a senior member of the technical staff, software engineering, at Altera Corp. His research interests include applications and tools for reconfigurable computing. VanCourt received a PhD in computer systems engineering from Boston University. He is a member of the IEEE, the IEEE Computer Society, and the ACM. Contact him at tvancour@altera. com._
 
-*Yongfeng Gu is a PhD candidate in the Department of Electrical and Computer Engineering at Boston University. His research interests include reconfigurable computing, computer architecture, and hardware/software codesign. Gu received an MS in computer science from Fudan University. Contact him at maplegu@bu.edu.* 
+_Yongfeng Gu is a PhD candidate in the Department of Electrical and Computer Engineering at Boston University. His research interests include reconfigurable computing, computer architecture, and hardware/software codesign. Gu received an MS in computer science from Fudan University. Contact him at maplegu@bu.edu._
 
 ## Get access
 
@@ -276,16 +276,16 @@ r3herb.qxp 23/2/07 12:13 PM Page 57
 
 More than 100,000 articles and conference papers available!
 
-$9US per article for members 
+$9US per article for members
 
 $19US for nonmembers
 
 **www.computer.org/publications/dlib**
 
-*Bharat Sukhwani is a PhD candidate in the Department of Electrical and Computer Engineering at Boston University. His research interests include FPGA acceleration of scientific applications, high-level design environments for FPGAbased systems, and VLSI CAD tools for nanotechnology devices. Sukhwani received an MS in electrical and computer engineering from the University of Arizona. He is a student member of the IEEE. Contact him at bharats@ bu.edu.* 
+_Bharat Sukhwani is a PhD candidate in the Department of Electrical and Computer Engineering at Boston University. His research interests include FPGA acceleration of scientific applications, high-level design environments for FPGAbased systems, and VLSI CAD tools for nanotechnology devices. Sukhwani received an MS in electrical and computer engineering from the University of Arizona. He is a student member of the IEEE. Contact him at bharats@ bu.edu._
 
-*Al Conti is a digital design engineer at MITRE Corp. His research interests include using FPGAs and other hybrid architectures in high-performance image and signal processing applications. Conti received an MS in electrical and computer engineering from Northeastern University and a BS in computer systems engineering from Boston University. He is a member of the IEEE. Contact him at aconti@ mitre.org.*
+_Al Conti is a digital design engineer at MITRE Corp. His research interests include using FPGAs and other hybrid architectures in high-performance image and signal processing applications. Conti received an MS in electrical and computer engineering from Northeastern University and a BS in computer systems engineering from Boston University. He is a member of the IEEE. Contact him at aconti@ mitre.org._
 
-*Josh Model is a master's candidate in the Department of Electrical and Computer Engineering at Boston University and an associate technical staff member at MIT Lincoln Laboratory. His research interests include the use of FPGAs in scientific computing and hyperspectral image processing. Model received a BSE in electrical engineering from Princeton University. Contact him at jtmodel@bu.edu.*
+_Josh Model is a master's candidate in the Department of Electrical and Computer Engineering at Boston University and an associate technical staff member at MIT Lincoln Laboratory. His research interests include the use of FPGAs in scientific computing and hyperspectral image processing. Model received a BSE in electrical engineering from Princeton University. Contact him at jtmodel@bu.edu._
 
-*Doug DiSabello received an MS in computer systems engineering from Boston University. Contact him at douglasd@ bu.edu.*
+_Doug DiSabello received an MS in computer systems engineering from Boston University. Contact him at douglasd@ bu.edu._

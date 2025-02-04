@@ -8,7 +8,7 @@ Reconfigurable Computing Laboratory Iowa State University Ames, Iowa, USA
 
 <http://class.ece.iastate.edu/cpre583/>
 
- 1 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)
+1 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)
 
 ### **Overview**
 
@@ -26,7 +26,7 @@ Reconfigurable Computing Laboratory Iowa State University Ames, Iowa, USA
 
 # **Clocked vs. non-clock processes**
 
- 4 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)Non-clocked process (clock is NOT in the sensitivity list) Clocked process (clock is ONLY in the sensitivity list) process (sel, a, my_data) begin -- default all driven signals a_out <= x"00"; data_out <= x"00"; if (sel = '1') then a_out <= a; data_out <= my_data; end if; end process; process (clk) begin -- check for rising edge of the clk if(clk'event and clk = '1') then -- initialize all driven signals during reset if(reset = '1') then a_out <= x"00"; data_out <= x"00"; else if (sel = '1') then a_out <= a; data_out <= my_data; end if; end if; end if; end process;
+4 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)Non-clocked process (clock is NOT in the sensitivity list) Clocked process (clock is ONLY in the sensitivity list) process (sel, a, my_data) begin -- default all driven signals a_out <= x"00"; data_out <= x"00"; if (sel = '1') then a_out <= a; data_out <= my_data; end if; end process; process (clk) begin -- check for rising edge of the clk if(clk'event and clk = '1') then -- initialize all driven signals during reset if(reset = '1') then a_out <= x"00"; data_out <= x"00"; else if (sel = '1') then a_out <= a; data_out <= my_data; end if; end if; end if; end process;
 
 ### **State Machine Structure**
 
@@ -36,7 +36,7 @@ process (clk)
 begin
  -- check for rising edge of the clk
  if(clk'event and clk = '1') then
- -- initialize all driven signals during reset 
+ -- initialize all driven signals during reset
  if(reset = '1') then
  STATE <= S1;
  else
@@ -60,11 +60,12 @@ end process;
                                               Next_State <= S1;
                                               end if;
                                              end process;
-        Has memory 
+        Has memory
         (e.g. flip-flops)
                             No memory!!!!
 ```
-5 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)
+
+5 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)
 
 ## **Manage Registers/Counters**
 
@@ -73,7 +74,7 @@ end process;
 process (clk)
 begin
  if(clk'event and clk = '1') then
- -- initialize all driven signals during reset 
+ -- initialize all driven signals during reset
  if(reset = '1') then
  store_x_reg <= x"00";
  counter_1 <= x"00";
@@ -88,10 +89,11 @@ begin
  end if;
  end if;
 end process;
-                                            These are memory elements 
+                                            These are memory elements
                                                    (e.g. flip-flops)
 ```
-6 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)
+
+6 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)
 
 ## **Good papers on state machine design**
 
@@ -102,24 +104,23 @@ end process;
 
 – See Common VHDL mistakes pdf on course web
 
-9 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)
+9 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)
 
-- 
-- 
+-
+-
 
-11 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)
+11 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)
 
-- 
-- 
+-
+-
 
 - **Common Mistakes in more detail**
-13 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)
+  13 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)
 
-15 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)
+15 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)
 
-- 
-- 
- 20 *- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes* Iowa State University (Ames)
+-
+- 20 _- CPRE 583 (Reconfigurable Computing): VHDL overview 4: Common VHDL Mistakes_ Iowa State University (Ames)
 
 ### **Common Mistakes in more detail** Correct Example of a counter
 

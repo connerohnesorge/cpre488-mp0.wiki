@@ -2,7 +2,7 @@
 
 # **Vivado Design Suite User Guide**
 
-# *Embedded Processor Hardware Design*
+# _Embedded Processor Hardware Design_
 
 **UG898 (v2020.1) June 10, 2020**
 
@@ -14,10 +14,10 @@
 
 The following table shows the revision history for this document.
 
-| Section                               | Revision Summary                 |  |  |
-|---------------------------------------|----------------------------------|--|--|
-| 06/10/2020 Version Early Access Draft |                                  |  |  |
-| General Updates                       | Updated for 2020.1 tools release |  |  |
+| Section                               | Revision Summary                 |     |     |
+| ------------------------------------- | -------------------------------- | --- | --- |
+| 06/10/2020 Version Early Access Draft |                                  |     |     |
+| General Updates                       | Updated for 2020.1 tools release |     |     |
 
 ![_page_1_Picture_5](ug898-vivado-embedded-design-2020-1/_page_1_Picture_5.jpeg)
 
@@ -27,79 +27,79 @@ Revision History
 
 ## Table of Contents
 
-| Revision History2                                                       |  |
-|-------------------------------------------------------------------------|--|
-| Chapter 1: Introduction 5                                               |  |
-| Device Tools Flow Overview 5                                            |  |
-| General Steps for Creating an Embedded Processor Design 7               |  |
-| Completing Connections Using Designer Assistance9                       |  |
-| Making Manual Connections in a Design15                                 |  |
-| Manually Creating and Connecting to I/O Ports16                         |  |
-| Enhanced Designer Assistance17                                          |  |
-| Platform Board Flow in IP Integrator 18                                 |  |
-| Memory-Mapping in the Address Editor19                                  |  |
-| Adding RTL to Block Design 20                                           |  |
-| Running Design Rule Checks 24                                           |  |
-| Integrating a Block Design in the Top-Level Design24                    |  |
-| Vivado Pin Planner View of PS I/O26                                     |  |
-| Vivado IDE Generated Embedded Files  26                                 |  |
-| Using the Vitis software platform  27                                   |  |
-| Chapter 2: Using a Zynq UltraScale+ MPSoC Device in an                  |  |
-| Embedded Design 30                                                      |  |
-| Designing Zynq UltraScale+ MPSoC Devices 30                             |  |
-| Overview of Zynq UltraScale+ MPSoc Configurations 33                    |  |
-| Validation IP 56                                                        |  |
-| Finishing the Design 56                                                 |  |
-| Additional Resources for Zynq Ultrascale+ MPSoC Embedded Design flow 57 |  |
-| Chapter 3: Using a Zynq-7000 Processor in an Embedded Design 58         |  |
-| Designing with Zynq-7000 Processors58                                   |  |
+| Revision History2                                                       |     |
+| ----------------------------------------------------------------------- | --- |
+| Chapter 1: Introduction 5                                               |     |
+| Device Tools Flow Overview 5                                            |     |
+| General Steps for Creating an Embedded Processor Design 7               |     |
+| Completing Connections Using Designer Assistance9                       |     |
+| Making Manual Connections in a Design15                                 |     |
+| Manually Creating and Connecting to I/O Ports16                         |     |
+| Enhanced Designer Assistance17                                          |     |
+| Platform Board Flow in IP Integrator 18                                 |     |
+| Memory-Mapping in the Address Editor19                                  |     |
+| Adding RTL to Block Design 20                                           |     |
+| Running Design Rule Checks 24                                           |     |
+| Integrating a Block Design in the Top-Level Design24                    |     |
+| Vivado Pin Planner View of PS I/O26                                     |     |
+| Vivado IDE Generated Embedded Files 26                                  |     |
+| Using the Vitis software platform 27                                    |     |
+| Chapter 2: Using a Zynq UltraScale+ MPSoC Device in an                  |     |
+| Embedded Design 30                                                      |     |
+| Designing Zynq UltraScale+ MPSoC Devices 30                             |     |
+| Overview of Zynq UltraScale+ MPSoc Configurations 33                    |     |
+| Validation IP 56                                                        |     |
+| Finishing the Design 56                                                 |     |
+| Additional Resources for Zynq Ultrascale+ MPSoC Embedded Design flow 57 |     |
+| Chapter 3: Using a Zynq-7000 Processor in an Embedded Design 58         |     |
+| Designing with Zynq-7000 Processors58                                   |     |
 
-| Designing with Zynq-7000 Processors58                             |  |
-|-------------------------------------------------------------------|--|
-| Overview of the Zynq-7000 Block Design and Configuration Window62 |  |
-| Using the Programmable Logic (PL)80                               |  |
-| Additional Resources for Zynq-7000 SoC Embedded Design Flow 83    |  |
-|                                                                   |  |
+| Designing with Zynq-7000 Processors58                             |     |
+| ----------------------------------------------------------------- | --- |
+| Overview of the Zynq-7000 Block Design and Configuration Window62 |     |
+| Using the Programmable Logic (PL)80                               |     |
+| Additional Resources for Zynq-7000 SoC Embedded Design Flow 83    |     |
+|                                                                   |     |
 
 ![_page_3_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_3_Picture_0.jpeg)
 
-| Chapter 4: Using a MicroBlaze Processor in an Embedded Design 84           |  |
-|----------------------------------------------------------------------------|--|
-| Creating a MicroBlaze Processor Design 85                                  |  |
-| Using the MicroBlaze Configuration Window87                                |  |
-| Cross-Trigger Feature of MicroBlaze Processors 112                         |  |
-| Custom Logic 116                                                           |  |
-| Embedded IP Catalog 117                                                    |  |
-| Completing Connections118                                                  |  |
-| Multiple MicroBlaze Processor Designs 125                                  |  |
-| Chapter 5: Designing with the Memory IP Core133<br>Adding the Memory IP133 |  |
-| Chapter 6: Reset and Clock Topologies in IP Integrator144                  |  |
-| MicroBlaze Design without a Memory IP Core144                              |  |
-| MicroBlaze Design with a Memory IP Core148                                 |  |
-| Zynq Design without PL Logic 151                                           |  |
-| Zynq-7000 Design with PL Logic153                                          |  |
-| Zynq Design with a Memory IP Core in the PL 159                            |  |
-| Designs with Memory IP and the Clocking Wizard 161                         |  |
-| Chapter 7: Using UpdateMEM to Update BIT files with MMI and                |  |
-| ELF Data 162                                                               |  |
-| Using UpdateMEM 163                                                        |  |
+| Chapter 4: Using a MicroBlaze Processor in an Embedded Design 84           |     |
+| -------------------------------------------------------------------------- | --- |
+| Creating a MicroBlaze Processor Design 85                                  |     |
+| Using the MicroBlaze Configuration Window87                                |     |
+| Cross-Trigger Feature of MicroBlaze Processors 112                         |     |
+| Custom Logic 116                                                           |     |
+| Embedded IP Catalog 117                                                    |     |
+| Completing Connections118                                                  |     |
+| Multiple MicroBlaze Processor Designs 125                                  |     |
+| Chapter 5: Designing with the Memory IP Core133<br>Adding the Memory IP133 |     |
+| Chapter 6: Reset and Clock Topologies in IP Integrator144                  |     |
+| MicroBlaze Design without a Memory IP Core144                              |     |
+| MicroBlaze Design with a Memory IP Core148                                 |     |
+| Zynq Design without PL Logic 151                                           |     |
+| Zynq-7000 Design with PL Logic153                                          |     |
+| Zynq Design with a Memory IP Core in the PL 159                            |     |
+| Designs with Memory IP and the Clocking Wizard 161                         |     |
+| Chapter 7: Using UpdateMEM to Update BIT files with MMI and                |     |
+| ELF Data 162                                                               |     |
+| Using UpdateMEM 163                                                        |     |
 
-| Memory (MEM) Files 165                                 |  |
-|--------------------------------------------------------|--|
-| BRAM Memory Map Info (MMI) File 166                    |  |
-| Xilinx Parameterized Macros (XPM) Memories 174         |  |
-| Appendix A: Additional Resources and Legal Notices 180 |  |
-| Xilinx Resources180                                    |  |
-| Solution Centers 180                                   |  |
-| Documentation Navigator and Design Hubs 180            |  |
-| References181                                          |  |
-|                                                        |  |
+| Memory (MEM) Files 165                                 |     |
+| ------------------------------------------------------ | --- |
+| BRAM Memory Map Info (MMI) File 166                    |     |
+| Xilinx Parameterized Macros (XPM) Memories 174         |     |
+| Appendix A: Additional Resources and Legal Notices 180 |     |
+| Xilinx Resources180                                    |     |
+| Solution Centers 180                                   |     |
+| Documentation Navigator and Design Hubs 180            |     |
+| References181                                          |     |
+|                                                        |     |
 
 <span id="page-4-0"/>![_page_4_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_4_Picture_0.jpeg)
 
-## *Chapter 1*
+## _Chapter 1_
 
-*Chapter 1:* Introduction
+_Chapter 1:_ Introduction
 
 # Introduction
 
@@ -109,9 +109,9 @@ Embedded systems are complex. Hardware and software portions of an embedded desi
 
 To simplify the design process, Xilinx provides several sets of tools with which you need to become acquainted. The following describes a few of the basic tool names and acronyms for these tools.
 
-The Vivado Integrated Design Environment (IDE) includes the IP integrator tool, which you can use to *stitch* together a processor-based design. This tool, combined with the Xilinx Vitis™ software platform, provide an integrated environment to design and debug microprocessor-based systems and embedded software applications.
+The Vivado Integrated Design Environment (IDE) includes the IP integrator tool, which you can use to _stitch_ together a processor-based design. This tool, combined with the Xilinx Vitis™ software platform, provide an integrated environment to design and debug microprocessor-based systems and embedded software applications.
 
-For an example of working with embedded processors, hardware and software cross-triggering, and debugging designs, see the *Vivado Design Suite Tutorial: Embedded Processor Hardware Design* [(UG940](UG940)). In this tutorial, you use the Vivado IP integrator tool to build embedded processor designs, and then debug the design with the Vitis software development platform and the Vivado Integrated Logic Analyzer (ILA).
+For an example of working with embedded processors, hardware and software cross-triggering, and debugging designs, see the _Vivado Design Suite Tutorial: Embedded Processor Hardware Design_ [(UG940](UG940)). In this tutorial, you use the Vivado IP integrator tool to build embedded processor designs, and then debug the design with the Vitis software development platform and the Vivado Integrated Logic Analyzer (ILA).
 
 The following section provides an overview of the general hardware and software flow and the related information for generating an embedded design with a Xilinx processor. These sections apply to all Xilinx processor development.
 
@@ -131,15 +131,15 @@ You can use the Vivado IP integrator to capture hardware platform information in
 
 The Zynq UltraScale+ MPSoC solution includes the Arm®v8-based Cortex-A53, highperformance, energy-efficient, 64-bit application processor that contains the Arm Cortex-R5 MPCore real-time processor. Use [Chapter 2: Using a Zynq UltraScale+ MPSoC Device in an](#page-29-0) [Embedded Design](#page-29-0) to understand how to use IP integrator and other Xilinx tools to create an embedded Zynq MPSoC processor design. For hardware and software specifics, see the following:
 
-- *Zynq UltraScale+ Device Technical Reference Manual* [(UG1085](UG1085))
-- *Zynq UltraScale+ MPSoC: Software Developers Guide* [(UG1137](UG1137))
+- _Zynq UltraScale+ Device Technical Reference Manual_ [(UG1085](UG1085))
+- _Zynq UltraScale+ MPSoC: Software Developers Guide_ [(UG1137](UG1137))
 
 The Zynq®-7000 SoC solution reduces the complexity of an embedded design by offering an Arm Cortex-A9 dual core as an embedded block, along with programmable logic on a single SoC. Use [Chapter 3: Using a Zynq-7000 Processor in an Embedded Design](#page-57-0) to understand how to use IP integrator and other Xilinx tools to create an embedded Zynq-7000 processor design. For hardware and software specifics, see the following:
 
-- *Zynq-7000 SoC Technical Reference Manual* ([UG585)](https://www.xilinx.com/cgi-bin/docs/ndoc?t=user_guides;d=ug585-Zynq-7000-TRM.pdf)
-- *Zynq-7000 SoC Software Developers Guide* [(UG821](UG821))
+- _Zynq-7000 SoC Technical Reference Manual_ ([UG585)](https://www.xilinx.com/cgi-bin/docs/ndoc?t=user_guides;d=ug585-Zynq-7000-TRM.pdf)
+- _Zynq-7000 SoC Software Developers Guide_ [(UG821](UG821))
 
-The MicroBlaze™ embedded processor is a Reduced Instruction Set Computer (RISC) core, optimized for implementation in Xilinx field programmable gate arrays (FPGAs). Use [Chapter 4:](#page-83-0) [Using a MicroBlaze Processor in an Embedded Design](#page-83-0) to understand how to use IP integrator and other Xilinx tools to create an embedded MicroBlaze processor design. See the *MicroBlaze Processor Reference Guide* [(UG984](UG984)) for more processor information.
+The MicroBlaze™ embedded processor is a Reduced Instruction Set Computer (RISC) core, optimized for implementation in Xilinx field programmable gate arrays (FPGAs). Use [Chapter 4:](#page-83-0) [Using a MicroBlaze Processor in an Embedded Design](#page-83-0) to understand how to use IP integrator and other Xilinx tools to create an embedded MicroBlaze processor design. See the _MicroBlaze Processor Reference Guide_ [(UG984](UG984)) for more processor information.
 
 Xilinx provides design tools for developing and debugging software applications for Xilinx processors, including, but not limited to, the following:
 
@@ -153,11 +153,11 @@ These tools let you develop both bare-metal applications that do not require an 
 
 Third-party sources also provide software solutions that support Cortex processors, including, but not limited to: software IDEs, compiler tool-chains, debug and trace tools, embedded OS and software libraries, simulators, and modeling/virtual prototyping tools. Third-party tool solutions vary in the level of integration and direct support for Zynq-7000 devices.
 
-Xilinx provides integration between a hardware design and the software development with an integrated flow down to Vitis software platform: a standalone product that is available for download from the Xilinx website [www.xilinx.com.](https://www.xilinx.com) See the *Vitis Unified Software Platform Documentation* [(UG1416](UG1416)) for more information about how to use the tool.
+Xilinx provides integration between a hardware design and the software development with an integrated flow down to Vitis software platform: a standalone product that is available for download from the Xilinx website [www.xilinx.com.](https://www.xilinx.com) See the _Vitis Unified Software Platform Documentation_ [(UG1416](UG1416)) for more information about how to use the tool.
 
 The following figure illustrates the tools flow for the embedded hardware of a Zynq device:
 
-### *Figure 1:* **Hardware Design Tool Handoff to Software Tools**
+### _Figure 1:_ **Hardware Design Tool Handoff to Software Tools**
 
 ![_page_6_Figure_7](ug898-vivado-embedded-design-2020-1/_page_6_Figure_7.jpeg)
 
@@ -183,7 +183,7 @@ The Vivado Design Suite IP catalog is a unified repository that lets you search,
 
 After you add the third-party or customer IP to the Vivado Design Suite IP catalog, you can access the IP through the Vivado Design Suite flows. The following figure shows a portion of the Vivado IDE IP integrator IP catalog.
 
-### *Figure 2:* **IP Integrator IP Catalog**
+### _Figure 2:_ **IP Integrator IP Catalog**
 
 <span id="page-8-0"/>![_page_8_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_8_Picture_1.jpeg)
 
@@ -193,11 +193,11 @@ In Zynq processors, after you have configured the processor system (PS) for a Xi
 
 In the IP integrator diagram area, right-click and select **Add IP**.
 
-The Vivado IP integrator provides two built-in features to assist you in completing the rest of your IP subsystem design: *Block Automation* and *Connection Automation*. These features help you put together a basic microprocessor system in the IP integrator tool and connect ports to external I/O ports.
+The Vivado IP integrator provides two built-in features to assist you in completing the rest of your IP subsystem design: _Block Automation_ and _Connection Automation_. These features help you put together a basic microprocessor system in the IP integrator tool and connect ports to external I/O ports.
 
 ![_page_8_Picture_6](ug898-vivado-embedded-design-2020-1/_page_8_Picture_6.jpeg)
 
-**IMPORTANT!** *The following section uses a ZYNQ7 processor for illustration. The features are the same regardless of the processor you use.*
+**IMPORTANT!** _The following section uses a ZYNQ7 processor for illustration. The features are the same regardless of the processor you use._
 
 ## **Block Automation**
 
@@ -211,7 +211,7 @@ Click **Run Block Automation** to get assistance with putting together a simple 
 
 ![_page_9_Figure_2](ug898-vivado-embedded-design-2020-1/_page_9_Figure_2.jpeg)
 
-### *Figure 3:* **Run Block Automation Feature**
+### _Figure 3:_ **Run Block Automation Feature**
 
 The Run Block Automation dialog box in the following figure shows the options available for automation, as shown in the following figure. If you are working with a targeted reference board, you can enable the board presets by checking the Apply Board Preset check box.
 
@@ -219,17 +219,17 @@ The Run Block Automation dialog box in the following figure shows the options av
 
 <span id="page-10-0"/>![_page_10_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_10_Picture_1.jpeg)
 
-### *Figure 4:* **Run Block Automation for ZYNQ7 Dialog Box**
+### _Figure 4:_ **Run Block Automation for ZYNQ7 Dialog Box**
 
 When you click OK, the Block Automation feature creates the basic system, as shown in the following figure.
 
-### *Figure 5:* **IP Integrator Canvas after Running Block Automation**
+### _Figure 5:_ **IP Integrator Canvas after Running Block Automation**
 
 ![_page_11_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_11_Picture_1.jpeg)
 
 You can also enable the cross-trigger feature by selecting the appropriate function using the Cross Trigger In and Cross Trigger Out fields of the Block Automation dialog box.
 
-### *Figure 6:* **Using Run Block Automation Dialog Box to Enable Cross Trigger Feature**
+### _Figure 6:_ **Using Run Block Automation Dialog Box to Enable Cross Trigger Feature**
 
 The default value for the Cross Trigger In and Cross Trigger Out fields is Disable; however, you can use the cross-trigger by selecting the Enable and New ILA options.
 
@@ -239,11 +239,11 @@ Selecting Enable for Cross Trigger In and Cross Trigger Out exposes only one of 
 
 ![_page_12_Figure_2](ug898-vivado-embedded-design-2020-1/_page_12_Figure_2.jpeg)
 
-### *Figure 7:* **Cross Trigger Pins in ZYNQ7**
+### _Figure 7:_ **Cross Trigger Pins in ZYNQ7**
 
 When you select the New ILA option, it not only enables the cross-trigger pins, it also connects them to an Integrated Logic Analyzer (ILA) core.
 
-*Figure 8:* **Cross Trigger Pins Connected to an ILA Using Block Automation**
+_Figure 8:_ **Cross Trigger Pins Connected to an ILA Using Block Automation**
 
 ![_page_12_Figure_6](ug898-vivado-embedded-design-2020-1/_page_12_Figure_6.jpeg)
 
@@ -263,13 +263,13 @@ In the following figure, the AXI BRAM Controller and the Block Memory Generator 
 
 The IP integrator tool determines that a potential connection exists between the AXI BRAM Controller and the ZYNQ7 IP; consequently, Connection Automation is available, as shown in the following figure.
 
-*Figure 9:* **Using Run Connection Automation Feature to Complete Connectivity**
+_Figure 9:_ **Using Run Connection Automation Feature to Complete Connectivity**
 
 ![_page_13_Figure_8](ug898-vivado-embedded-design-2020-1/_page_13_Figure_8.jpeg)
 
 In this example, clicking **Run Connection Automation** instantiates an AXI Interconnect, a Block Memory Generator, and a Proc Sys Reset IP, connects the AXI BRAM Controller to the ZYNQ PS IP using AXI SmartConnect, and appropriately connects the Proc Sys Reset IP.
 
-See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=xInterConnectVsSmartConnect) to *Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator* [(UG994](UG994)) for a description of the differences between AXI Interconnect and AXI SmartConnect.
+See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=xInterConnectVsSmartConnect) to _Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator_ [(UG994](UG994)) for a description of the differences between AXI Interconnect and AXI SmartConnect.
 
 The following figure shows the final result.
 
@@ -277,7 +277,7 @@ The following figure shows the final result.
 
 ![_page_14_Figure_2](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_14_Figure_2.jpeg)
 
-*Figure 10:* **Block Design After Using Connection Automation**
+_Figure 10:_ **Block Design After Using Connection Automation**
 
 ## **Making Manual Connections in a Design**
 
@@ -291,7 +291,7 @@ The following figure illustrates the use of manual connections.
 
 ![_page_15_Figure_2](ug898-vivado-embedded-design-2020-1/_page_15_Figure_2.jpeg)
 
-### *Figure 11:* **Manually Connecting Ports**
+### _Figure 11:_ **Manually Connecting Ports**
 
 ## **Manually Creating and Connecting to I/O Ports**
 
@@ -311,11 +311,11 @@ The IP integrator tool offers enhanced designer assistance when an AXI4-Stream i
 
 ![_page_16_Figure_4](ug898-vivado-embedded-design-2020-1/_page_16_Figure_4.jpeg)
 
-*Figure 12:* **Connecting Streaming Interface to a Memory-Mapped Interface**
+_Figure 12:_ **Connecting Streaming Interface to a Memory-Mapped Interface**
 
 To use the enhanced designer assistance you must make a direct connection between the M_AXIS_DATA interface pin of the FIR Compiler and the S_AXI_ACP port of the ZYNQ7 processing system as shown in the following figure.
 
-### *Figure 13:* **Invoking Enhanced Designer Assistance**
+### _Figure 13:_ **Invoking Enhanced Designer Assistance**
 
 ![_page_16_Figure_8](ug898-vivado-embedded-design-2020-1/_page_16_Figure_8.jpeg)
 
@@ -323,11 +323,11 @@ The Make Connection dialog box, shown in the following figure, informs you that 
 
 <span id="page-17-0"/>![_page_17_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_17_Picture_1.jpeg)
 
-### *Figure 14:* **Make Connection Dialog Box for Enhanced Designer Assistance**
+### _Figure 14:_ **Make Connection Dialog Box for Enhanced Designer Assistance**
 
 The enhanced designer assistance instantiates a DMA core configured to do High/Medium frequency transfers and makes the appropriate connection when you choose to click OK after selecting the proper settings, as shown in the following figure.
 
-### *Figure 15:* **Connections Made after Using Enhanced Designer Assistance**
+### _Figure 15:_ **Connections Made after Using Enhanced Designer Assistance**
 
 ![_page_17_Figure_6](ug898-vivado-embedded-design-2020-1/_page_17_Figure_6.jpeg)
 
@@ -335,7 +335,7 @@ The enhanced designer assistance instantiates an AXI Subset Converter, an AXI Di
 
 ## **Platform Board Flow in IP Integrator**
 
-The Vivado® Design Suite is *board-aware*. The tools know the various components present on the target board and can customize an IP to be instantiated and configured to connect to the components of a particular board.
+The Vivado® Design Suite is _board-aware_. The tools know the various components present on the target board and can customize an IP to be instantiated and configured to connect to the components of a particular board.
 
 ![_page_17_Picture_11](ug898-vivado-embedded-design-2020-1/_page_17_Picture_11.jpeg)
 
@@ -345,7 +345,7 @@ The IP integrator shows all the components present on the board in a separate ta
 
 When you use this tab to select components and the designer assistance offered by IP integrator, you can easily connect your design to the components of your choice. I/O constraints are automatically generated as a part of using this flow.
 
-See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=UsingtheBoardFlowinIPIntegrator) in the *Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator* [(UG994](UG994)) for more information.
+See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=UsingtheBoardFlowinIPIntegrator) in the _Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator_ [(UG994](UG994)) for more information.
 
 ## **Memory-Mapping in the Address Editor**
 
@@ -354,11 +354,11 @@ While memory-mapping of the peripherals (slaves) instantiated in the block desig
 - 1. Click the Address Editor tab above the diagram.
 - 2. Click the **Auto Assign Address** button (bottom on the left side).
 
-You can manually set addresses by entering values in the Offset Address and Range columns. See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=xCreatingaMemoryMap) in the *Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator* ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf) for more information.
+You can manually set addresses by entering values in the Offset Address and Range columns. See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=xCreatingaMemoryMap) in the _Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator_ ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf) for more information.
 
 ![_page_18_Figure_10](ug898-vivado-embedded-design-2020-1/_page_18_Figure_10.jpeg)
 
-**TIP:** *The Address Editor tab only opens if the diagram contains an IP such as the Zynq-7000 SoC or Zynq UltraScale+ MPSoC device that functions as a bus master in the design.*
+**TIP:** _The Address Editor tab only opens if the diagram contains an IP such as the Zynq-7000 SoC or Zynq UltraScale+ MPSoC device that functions as a bus master in the design._
 
 <span id="page-19-0"/>![_page_19_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_19_Picture_1.jpeg)
 
@@ -369,7 +369,7 @@ The Module Reference feature of the Vivado IP integrator lets you quickly add a 
 - The Package IP flow is rigorous and time consuming, but it offers a well-defined IP that can managed through the IP catalog, used in multiple designs, and upgraded as new revisions become available.
 - The Module Reference flow is quick, but does not offer the benefits of working through the IP catalog.
 
-To add an RTL module, the source file must already be loaded into the project, as described at this link in the *Vivado Design Suite User Guide: System-Level Design Entry* ([UG895)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug895-vivado-system-level-design-entry.pdf). From within the BD select the Add Module command from the right-click or context menu of the design canvas. The Add Module dialog box displays a list of all valid modules defined in the RTL source files that you have previously added to the project. Select one from the list to instantiate it into the BD. The Vivado tools add the module to the BD, and you can make connections to it just as you would with any other IP in the design. The added RTL module displays in the BD with special markings that identify it as an RTL referenced module, as shown in the following figure.
+To add an RTL module, the source file must already be loaded into the project, as described at this link in the _Vivado Design Suite User Guide: System-Level Design Entry_ ([UG895)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug895-vivado-system-level-design-entry.pdf). From within the BD select the Add Module command from the right-click or context menu of the design canvas. The Add Module dialog box displays a list of all valid modules defined in the RTL source files that you have previously added to the project. Select one from the list to instantiate it into the BD. The Vivado tools add the module to the BD, and you can make connections to it just as you would with any other IP in the design. The added RTL module displays in the BD with special markings that identify it as an RTL referenced module, as shown in the following figure.
 
 ![_page_19_Figure_7](ug898-vivado-embedded-design-2020-1/_page_19_Figure_7.jpeg)
 
@@ -394,6 +394,7 @@ module myip_v1_0 #
  input wire s00_axis_tvalid
  );
 ```
+
 Because a standard naming convention is used in the snippet, the Vivado tools will properly infer the slave AXI4-Stream interface. When this module is instantiated on the block design canvas, it appears as follows.
 
 ![_page_20_Figure_5](ug898-vivado-embedded-design-2020-1/_page_20_Figure_5.jpeg)
@@ -409,7 +410,7 @@ use ieee.numeric_std.all;
 entity my_module is
  port (
  my_tdata : in std_logic_vector(31 downto 0); -- Transfer Data (optional)
- my_tstrb : in std_logic_vector(3 downto 0); -- Transfer Data Byte Strobes 
+ my_tstrb : in std_logic_vector(3 downto 0); -- Transfer Data Byte Strobes
 (optional
  my_tlast : in std_logic; -- Packet Boundary Indicator (optional)
  my_tvalid : in std_logic; -- Transfer valid (required)
@@ -420,28 +421,29 @@ entity my_module is
 end my_module;
 architecture arch_impl of my_module is
  ATTRIBUTE X_INTERFACE_INFO : STRING;
- ATTRIBUTE X_INTERFACE_INFO of my_tdata: SIGNAL is 
+ ATTRIBUTE X_INTERFACE_INFO of my_tdata: SIGNAL is
 "xilinx.com:interface:axis:1.0 my_s00_axis TDATA";
- ATTRIBUTE X_INTERFACE_INFO of my_tstrb: SIGNAL is 
+ ATTRIBUTE X_INTERFACE_INFO of my_tstrb: SIGNAL is
 "xilinx.com:interface:axis:1.0 my_s00_axis TSTRB";
- ATTRIBUTE X_INTERFACE_INFO of my_tlast: SIGNAL is 
+ ATTRIBUTE X_INTERFACE_INFO of my_tlast: SIGNAL is
 "xilinx.com:interface:axis:1.0 my_s00_axis TLAST";
- ATTRIBUTE X_INTERFACE_INFO of my_tvalid: SIGNAL is 
+ ATTRIBUTE X_INTERFACE_INFO of my_tvalid: SIGNAL is
 "xilinx.com:interface:axis:1.0 my_s00_axis TVALID";
- ATTRIBUTE X_INTERFACE_INFO of my_tready: SIGNAL is 
+ ATTRIBUTE X_INTERFACE_INFO of my_tready: SIGNAL is
 "xilinx.com:interface:axis:1.0 my_s00_axis TREADY";
 
  ATTRIBUTE X_INTERFACE_INFO : STRING;
- ATTRIBUTE X_INTERFACE_INFO of my_axis_aclk: SIGNAL is 
+ ATTRIBUTE X_INTERFACE_INFO of my_axis_aclk: SIGNAL is
 "xilinx.com:signal:clock:1.0 my_axis_aclk CLK";
  ATTRIBUTE X_INTERFACE_PARAMETER : STRING;
- ATTRIBUTE X_INTERFACE_PARAMETER of my_axis_aclk: SIGNAL is 
-"ASSOCIATED_BUSIF my_s00_axis, ASSOCIATED_RESET my_axis_areset_n, FREQ_HZ 
+ ATTRIBUTE X_INTERFACE_PARAMETER of my_axis_aclk: SIGNAL is
+"ASSOCIATED_BUSIF my_s00_axis, ASSOCIATED_RESET my_axis_areset_n, FREQ_HZ
 100000000";
 
 begin
 -- user logic here
 ```
+
 end arch_impl;
 
 When this RTL is instantiated on the block design, you will see that all interface signals are bundled properly in the interface and the clock and reset are associated properly to that interface.
@@ -458,7 +460,7 @@ In the Language Templates dialog box, navigate to the interface definition desir
 
 <span id="page-23-0"/>![_page_23_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_23_Picture_1.jpeg)
 
-RTL can also be packaged as a custom IP. For more information on this flow refer to *Vivado Design Suite User Guide: Creating and Packaging Custom IP* [(UG1118](UG1118)).
+RTL can also be packaged as a custom IP. For more information on this flow refer to _Vivado Design Suite User Guide: Creating and Packaging Custom IP_ [(UG1118](UG1118)).
 
 ## **Running Design Rule Checks**
 
@@ -488,7 +490,7 @@ To generate output products, do one of the following:
 - In the Block Design panel, expand the Design Sources hierarchy and select **Generate Output Products**.
 - In the Flow Navigator panel, under IP Integrator, click **Generate Block Design**.
 
-The Vivado Design Suite generates the HDL source files and the appropriate constraints for all the IP used in the block design. The source files are generated based upon the Target Language that you select during project creation, or in the Settings dialog box. See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=xGeneratingOutputProducts) to the *Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator* ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf), for more information on generating output products.
+The Vivado Design Suite generates the HDL source files and the appropriate constraints for all the IP used in the block design. The source files are generated based upon the Target Language that you select during project creation, or in the Settings dialog box. See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=xGeneratingOutputProducts) to the _Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator_ ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf), for more information on generating output products.
 
 ## **Creating an HDL Wrapper**
 
@@ -496,7 +498,7 @@ You can integrate an IP integrator block design into a higher-level design. To d
 
 To instantiate at a higher level, in the Design Sources hierarchy of the Block Design panel, rightclick the design and select **Create HDL Wrapper**, as shown in the following figure.
 
-### *Figure 17:* **Creating an HDL Wrapper**
+### _Figure 17:_ **Creating an HDL Wrapper**
 
 <span id="page-25-0"/>![_page_25_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_25_Picture_1.jpeg)
 
@@ -505,34 +507,34 @@ Vivado offers two choices for creating an HDL wrapper, as shown in the following
 - Let Vivado create and automatically update the wrapper, which is the default option.
 - Create a user-modifiable script, which you can edit and maintain. Choosing this option requires that you update the wrapper every time you make port-level changes in the block design.
 
-*Figure 18:* **Create HDL Wrapper Dialog Box**
+_Figure 18:_ **Create HDL Wrapper Dialog Box**
 
 This generates a top-level HDL file for the IP integrator subsystem. You can now take your design through the other design flows: elaboration, synthesis, and implementation.
 
 ## **Vivado Pin Planner View of PS I/O**
 
-See the *Zynq-7000 SoC PCB Design Guide* [(UG933](UG933)) for a detailed description of guidelines for PCB pin-planning and design for these devices.
+See the _Zynq-7000 SoC PCB Design Guide_ [(UG933](UG933)) for a detailed description of guidelines for PCB pin-planning and design for these devices.
 
 ## **Vivado IDE Generated Embedded Files**
 
 When you export a processor hardware design from the Vivado IP integrator tool to the Vitis software platform, the IP integrator generates a Xilinx Software Archive (XSA) file with a .xsa extension. The archive contains the files listed in the following table for ZYNQ7 designs.
 
-|  |  | Table 1: Files Generated by IP Integrator |
-|--|--|-------------------------------------------|
-|--|--|-------------------------------------------|
+|     |     | Table 1: Files Generated by IP Integrator   |
+| --- | --- | ------------------------------------------- |
+| --  | --  | ------------------------------------------- |
 
-| File                         | Description                                                                                                                                                                                                                                                                                                                                                                                           |  |
-|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|
-| ps<#>_init.c<br>ps<#>_init.h | These files contain the initialization code for the Zynq Processing System and initialization<br>settings for DDR, clocks, PLLs, and MIOs. The Vitis software platform uses these settings<br>when initializing the processing system so that applications can run on top of the<br>processing system. Some settings in the processing system are in a fixed state for the<br>ZC702 evaluation board. |  |
+| File                           | Description                                                                                                                                                                                                                                                                                                                                                                                           |     |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| ps<#>\_init.c<br>ps<#>\_init.h | These files contain the initialization code for the Zynq Processing System and initialization<br>settings for DDR, clocks, PLLs, and MIOs. The Vitis software platform uses these settings<br>when initializing the processing system so that applications can run on top of the<br>processing system. Some settings in the processing system are in a fixed state for the<br>ZC702 evaluation board. |     |
 
 <span id="page-26-0"/>![_page_26_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_26_Picture_1.jpeg)
 
-### *Table 1:* **Files Generated by IP Integrator** *(cont'd)*
+### _Table 1:_ **Files Generated by IP Integrator** _(cont'd)_
 
-| File            | Description                        |  |
-|-----------------|------------------------------------|--|
-| ps<#>_init.tcl  | The Tcl version of the INIT file.  |  |
-| ps<#>_init.html | Describes the initialization data. |  |
+| File             | Description                        |     |
+| ---------------- | ---------------------------------- | --- |
+| ps<#>\_init.tcl  | The Tcl version of the INIT file.  |     |
+| ps<#>\_init.html | Describes the initialization data. |     |
 
 See the relevant Software Developers User Guide for the processor in question to obtain more information about generated files.
 
@@ -567,13 +569,13 @@ Once a design has been implemented and the bitstream generated, you can export t
 To export your design, do the following:
 
 - 1. In the main Vivado IDE, select **File → Export → Export Hardware**.
-The Export Hardware dialog box opens, as shown in the following figure.
+     The Export Hardware dialog box opens, as shown in the following figure.
 
 - 2. In the Export Hardware dialog box, check the **Include bitstream** check box if the bitstream has already been generated.
-*Note***:** In a project-based flow, typically the **Export to** field is set to the local project directory, but it can be changed as required.
+     \*Note**\*:** In a project-based flow, typically the **Export to** field is set to the local project directory, but it can be changed as required.
 
 - 3. After the hardware definition has been exported, select **Tools → Launch Vitis** to launch the Vitis software platform from Vivado.
-The Eclipse Launcher dialog box opens, as shown in the following figure.
+     The Eclipse Launcher dialog box opens, as shown in the following figure.
 
 The Workspace field should be populated with the name of the directory where the software application project is to be created.
 
@@ -589,7 +591,7 @@ Alternatively, you can import the ELF file for the software back into the Vivado
 
 <span id="page-29-0"/>![_page_29_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_29_Picture_0.jpeg)
 
-*Chapter 2*
+_Chapter 2_
 
 # Using a Zynq UltraScale+ MPSoC Device in an Embedded Design
 
@@ -608,15 +610,15 @@ The software interface for the Xilinx Zynq UltraScale+ MPSoC processing system I
 From within a design project that targets the Zynq UltraScale+ MPSoC device, click the **Create Block Design** button to create an empty block design.
 
 - 1. Click the IP integrator **Create Block Design** option to open the Create Block Design dialog box, where you can enter the **Design Name**, as shown in the following figure.
-![_page_29_Picture_12](ug898-vivado-embedded-design-2020-1/_page_29_Picture_12.jpeg)
+     ![_page_29_Picture_12](ug898-vivado-embedded-design-2020-1/_page_29_Picture_12.jpeg)
 
 ![_page_30_Picture_0](ug898-vivado-embedded-design-2020-1/_page_30_Picture_0.jpeg)
 
 ![_page_30_Picture_2](ug898-vivado-embedded-design-2020-1/_page_30_Picture_2.jpeg)
 
 - 2. Use this dialog box for the additional entries:
-	- Create the Block Design as a part of a project, or in a different location that you can specify in the Directory field.
-	- Specify the source type by setting the field Specify source set from the pull-down menu.
+  - Create the Block Design as a part of a project, or in a different location that you can specify in the Directory field.
+  - Specify the source type by setting the field Specify source set from the pull-down menu.
 
 The Block Design window opens, as shown in the following figure.
 
@@ -635,9 +637,10 @@ When you select the Zynq UltraScale+ MPSoC IP, the Vivado IP integrator adds the
 The corresponding Tcl command is create_bd_cell; the syntax is, as follows:
 
 ```
-create_bd_cell -type ip -vlnv xilinx.com:ip:zynq_ultra_ps_e:2.0 
+create_bd_cell -type ip -vlnv xilinx.com:ip:zynq_ultra_ps_e:2.0
 zynq_ultra_ps_e_0
 ```
+
 - 4. Double-click the processing system graphic to invoke the Re-customize IP process, which displays the Re-customize IP for the Zynq UltraScale+ MPSoC dialog box as shown in the following figure.
 - 5. Review the contents of the block design. The green colored blocks in the Zynq UltraScale+ MPSoC are configurable items. You can click a green block to open the coordinating configuration options.
 
@@ -649,11 +652,11 @@ Alternatively, you can select the options from the Page Navigator on the left, a
 
 You can also enable the Advanced Configuration Mode by checking the Switch to Advanced Mode check box, shown in the following figure. When this option is enabled, the Advanced Configuration, PCIe Configuration, and Isolation Configuration options become available.
 
-*Figure 19:* **ZYNQ UltraScale+ Advanced Mode**
+_Figure 19:_ **ZYNQ UltraScale+ Advanced Mode**
 
 ## **Overview of Zynq UltraScale+ MPSoc Configurations**
 
-The *Zynq UltraScale+ Device Technical Reference Manual* [(UG1085](UG1085)) provides details on the options available in the Page Navigator of the Zynq UltraScale+ MPSoC Configuration dialog box. The *Zynq UltraScale+ MPSoC: Software Developers Guide* [(UG1137](UG1137)) describes programming the device.
+The _Zynq UltraScale+ Device Technical Reference Manual_ [(UG1085](UG1085)) provides details on the options available in the Page Navigator of the Zynq UltraScale+ MPSoC Configuration dialog box. The _Zynq UltraScale+ MPSoC: Software Developers Guide_ [(UG1137](UG1137)) describes programming the device.
 
 The following sections briefly describes these options.
 
@@ -663,7 +666,7 @@ The following figure shows the documentation options in the Re-customize IP wind
 
 ![_page_33_Picture_0](ug898-vivado-embedded-design-2020-1/_page_33_Picture_0.jpeg)
 
-### *Figure 20:* **Zynq UltraScale+ MPSoc Information**
+### _Figure 20:_ **Zynq UltraScale+ MPSoc Information**
 
 - **Documentation:** Opens the documentation menu and provides access to the Product Guide, Change Log for the IP, and access the Xilinx website where you can find documentation pertaining to Zynq UltraScale+ MPSoC.
 - **Presets:** Lets you view information about the available preset options. You can save the current configuration of PS8 to a file or apply a pre-existing configuration to configure the current instance of the processors. Presets can also be applied to a target board. The available options are Default, ZC702, ZC706, and Zedboard.
@@ -673,7 +676,7 @@ The following figure shows the documentation options in the Re-customize IP wind
 
 The ZYNQ UltraScale+ MPSoc has over 20 peripherals available that you can customize. You can route these peripherals directly to the dedicated Multiplexed I/Os (MIO), EMIOs, or GT Lanes as applicable. Peripherals are divided into two categories: Low Speed and High Speed Peripherals.
 
-### *Low Speed Peripherals: Memory Interfaces*
+### _Low Speed Peripherals: Memory Interfaces_
 
 ### **QSPI**
 
@@ -687,7 +690,7 @@ The following figure shows the Quad SPI Configuration options.
 
 ![_page_34_Picture_0](ug898-vivado-embedded-design-2020-1/_page_34_Picture_0.jpeg)
 
-### *Figure 21:* **Configuring QSPI I/O Pins**
+### _Figure 21:_ **Configuring QSPI I/O Pins**
 
 ### **NAND**
 
@@ -695,7 +698,7 @@ The NAND flash controller has an advanced eXtensible interface (AXI) interface, 
 
 The NAND flash controller handles all the command, address, and data sequences, manages all the hardware protocols, and allows the users to access NAND flash memory simply by reading or writing into the operational registers. All available options can be set through the Configuration wizard as shown in the following figure.
 
-*Figure 22:* **Configuring NAND I/O Pins**
+_Figure 22:_ **Configuring NAND I/O Pins**
 
 ![_page_35_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_35_Picture_1.jpeg)
 
@@ -705,9 +708,9 @@ The SD 3.0/SDIO 3.0 host controller with an AXI processor interface conforms to 
 
 In the programmed I/O method, the host processor transfers data using the buffer data port register. The DMA support for the host controller is determined by checking the DMA support in the capabilities register. DMA allows a peripheral to read or write memory without intervention from the CPU. The host controller system address register points to the first data address, and data is accessed sequentially from that address, as shown in the following figure.
 
-### *Figure 23:* **Configuring SD I/O Pins**
+### _Figure 23:_ **Configuring SD I/O Pins**
 
-## *I/O Peripherals*
+## _I/O Peripherals_
 
 ### **CAN**
 
@@ -732,7 +735,7 @@ There are two nearly identical CAN controllers in the PS that are independently 
 
 The following figure shows the CAN configuration options.
 
-### *Figure 24:* **Configuring CAN I/O Pins**
+### _Figure 24:_ **Configuring CAN I/O Pins**
 
 ### **I2C**
 
@@ -750,7 +753,7 @@ Select the appropriate MIO pins for the two I2C controllers from the drop-down m
 
 The following figure shows the I2C configuration page.
 
-### *Figure 25:* **Configuring I2C I/O Pins**
+### _Figure 25:_ **Configuring I2C I/O Pins**
 
 ### **PJTAG**
 
@@ -763,7 +766,7 @@ To use the PJTAG interface, the following conditions must be met:
 
 To prevent security holes, the PJTAG is multiplexed into the JTAG signaling before the security gate. The following figure shows the PJTAG configuration options.
 
-### *Figure 26:* **Configuring PJTAG I/O Pins**
+### _Figure 26:_ **Configuring PJTAG I/O Pins**
 
 ![_page_38_Picture_0](ug898-vivado-embedded-design-2020-1/_page_38_Picture_0.jpeg)
 
@@ -778,7 +781,7 @@ When the system is in the off mode, it becomes alive upon an indication from ext
 
 The PMU can obtain status information, and issue requests to other system elements without using the application processors, monitor system temperature sensors, and control system elements such as fans and power supplies.
 
-#### *Figure 27:* **Configuring PMU I/O Pins**
+#### _Figure 27:_ **Configuring PMU I/O Pins**
 
 ### **CSU**
 
@@ -792,7 +795,7 @@ The SPI bus controller enables communications with a variety of peripherals such
 
 The Zynq UltraScale+ MPSoC includes two instances of an SPI controller: SPI0 and SPI1. Both controllers are identical and independently controlled by software drivers. They can be operated simultaneously.
 
-*Figure 28:* **Configuring SD I/O Pins**
+_Figure 28:_ **Configuring SD I/O Pins**
 
 ### **UART**
 
@@ -806,7 +809,7 @@ The controller is structured with separate RX and TX data paths. Each path inclu
 
 When using the UART in a modem-like application, the modem control module detects and generates the modem handshake signals and also controls the receiver and transmitter paths according to the handshaking protocol. The following figure shows the UART configurations options.
 
-### *Figure 29:* **Configuring UART I/O Pins**
+### _Figure 29:_ **Configuring UART I/O Pins**
 
 ### **GPIO**
 
@@ -816,7 +819,7 @@ The GPIO is organized into six banks of registers that group related interface s
 
 ![_page_41_Picture_0](ug898-vivado-embedded-design-2020-1/_page_41_Picture_0.jpeg)
 
-### *Figure 30:* **Configuring GPIO Pins**
+### _Figure 30:_ **Configuring GPIO Pins**
 
 ### **Processing Unit**
 
@@ -835,11 +838,11 @@ The PU SWDT can be used to reset the APU or the FPD. The RPU SWDT can be used to
 
 ![_page_42_Picture_0](ug898-vivado-embedded-design-2020-1/_page_42_Picture_0.jpeg)
 
-### *Figure 31:* **Configuring Processing Unit SWDT Pins**
+### _Figure 31:_ **Configuring Processing Unit SWDT Pins**
 
 ### **Trace**
 
-The Cortex-A53 MPCore embedded trace macrocell (ETM) is a module that performs real-time instruction flow tracing for the Cortex-A53 MPCore, based on the program flow trace (PFT) architecture. The Cortex-A53 MPCore ETM generates information used by the trace tools to reconstruct the execution of all or part of a program. The PFT architecture assumes that the trace tools can access a copy of the code being traced. For this reason, the ETM generates traces only at certain points in program execution, called *waypoints*. This reduces the amount of trace data generated by the ETM. Waypoints are changes in the program flow or events, such as an exception. The trace tools use waypoints to follow the flow of program execution. To simplify implementation, each Cortex-A53 MPCore has one embedded ETM to capture its running trace in real time.
+The Cortex-A53 MPCore embedded trace macrocell (ETM) is a module that performs real-time instruction flow tracing for the Cortex-A53 MPCore, based on the program flow trace (PFT) architecture. The Cortex-A53 MPCore ETM generates information used by the trace tools to reconstruct the execution of all or part of a program. The PFT architecture assumes that the trace tools can access a copy of the code being traced. For this reason, the ETM generates traces only at certain points in program execution, called _waypoints_. This reduces the amount of trace data generated by the ETM. Waypoints are changes in the program flow or events, such as an exception. The trace tools use waypoints to follow the flow of program execution. To simplify implementation, each Cortex-A53 MPCore has one embedded ETM to capture its running trace in real time.
 
 ### **TTC**
 
@@ -849,11 +852,11 @@ When the TTC is in secure mode, applications running as user mode do not access 
 
 ![_page_43_Picture_0](ug898-vivado-embedded-design-2020-1/_page_43_Picture_0.jpeg)
 
-| Figure 32: Configuring Triple-timer Counter (TTC) Pins |  |  |  |
-|--------------------------------------------------------|--|--|--|
-|--------------------------------------------------------|--|--|--|
+| Figure 32: Configuring Triple-timer Counter (TTC) Pins   |     |     |     |
+| -------------------------------------------------------- | --- | --- | --- |
+| -------------------------------------------------------- | --  | --  | --  |
 
-### *High Speed Peripherals*
+### _High Speed Peripherals_
 
 ### **Gigabit Ethernet Controller (GEM)**
 
@@ -867,7 +870,7 @@ Registers are used to configure the features of the MAC, select different modes 
 
 The time stamp unit (TSU) can also be enabled by checking the GEM TSU check box in the configuration wizard as shown in the following figure. The TSU consists of a timer and registers to capture the time at which PTP event frames cross the message timestamp point. These are accessible through the APB interface. An interrupt is issued when a capture register is updated. The following figure shows the GEM configuration options.
 
-### *Figure 33:* **Configuring Gigabit Ethernet Controller Pins**
+### _Figure 33:_ **Configuring Gigabit Ethernet Controller Pins**
 
 ### **USB**
 
@@ -883,7 +886,7 @@ The AXI master port and the protocol Layers access the different RAMs through th
 
 ![_page_45_Picture_0](ug898-vivado-embedded-design-2020-1/_page_45_Picture_0.jpeg)
 
-### *Figure 34:* **Configuring USB Controller Pins**
+### _Figure 34:_ **Configuring USB Controller Pins**
 
 ### **PCIe**
 
@@ -896,7 +899,7 @@ The controller for PCIe supports both endpoint and root port modes of operations
 
 The block can be enabled by selecting the PCIe option in the Configuration wizard, as shown below.
 
-### *Figure 35:* **Configuring PCIe Controller Pins**
+### _Figure 35:_ **Configuring PCIe Controller Pins**
 
 ![_page_46_Picture_0](ug898-vivado-embedded-design-2020-1/_page_46_Picture_0.jpeg)
 
@@ -912,7 +915,7 @@ The Display Port controller has a configuration interface that is advanced perip
 
 The **Lane Selectio**n field can be set using the pull-down menu in the Configuration Wizard as shown in the following figure. The choices are: **Dual Higher**, **Dual Lower**, **Single Higher**, and **Single Lower**. Based on the selection either one lane or two lanes are enabled. The following figure shows the DisplayPort Controller options.
 
-### *Figure 36:* **Configuring DisplayPort Controller Pins**
+### _Figure 36:_ **Configuring DisplayPort Controller Pins**
 
 ### **SATA**
 
@@ -920,11 +923,11 @@ The serial ATA (SATA) protocol was designed to replace the old parallel ATA (or 
 
 ![_page_47_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_47_Picture_0.jpeg)
 
-### *Figure 37:* **Configuring SATA Controller Pins**
+### _Figure 37:_ **Configuring SATA Controller Pins**
 
 The SATA block of the processing system (PS) is a high-performance dual-port SATA host controller with an AHCI-compliant command layer which supports advanced features such as native command queuing and frame information structure (FIS) based switching for systems employing port multipliers.
 
-### *Reference Clocks*
+### _Reference Clocks_
 
 - **Video Reference Clock:** See the Clock Configuration section for details.
 - **PSS Alt Reference Clock:** See the Clock Configuration section for details.
@@ -944,16 +947,16 @@ The Zynq UltraScale+ MPSoC processor has five PLLs that generate various clocks 
 The PLLs are grouped based on the associated power domain.
 
 - Low power domain PLL:
-	- I/O PLL (IOPLL): Provides clocks for all low speed peripherals and part of the interconnect.
-	- RPU PLL (RPLL): Provides clocks for the Cortex-R5 CPU and part of the interconnect.
+  - I/O PLL (IOPLL): Provides clocks for all low speed peripherals and part of the interconnect.
+  - RPU PLL (RPLL): Provides clocks for the Cortex-R5 CPU and part of the interconnect.
 
 ![_page_48_Picture_0](ug898-vivado-embedded-design-2020-1/_page_48_Picture_0.jpeg)
 
 - Full-power domain PLL:
-	- APU PLL (APLL): Provides clocks for the Cortex-A53 CPU clock and part of the interconnect.
-	- Video PLL (VPLL): Provides clocks for the video I/O.
-	- DDR PLL (DPLL): Provides clocks for the DDR controller and part of the interconnect.
-	- DDR PHY: Provides its own PHY PLL (PPLL) to provide clocks for the DDR PHY.
+  - APU PLL (APLL): Provides clocks for the Cortex-A53 CPU clock and part of the interconnect.
+  - Video PLL (VPLL): Provides clocks for the video I/O.
+  - DDR PLL (DPLL): Provides clocks for the DDR controller and part of the interconnect.
+  - DDR PHY: Provides its own PHY PLL (PPLL) to provide clocks for the DDR PHY.
 
 You can configure clocks using one of the following methods:
 
@@ -962,7 +965,7 @@ You can configure clocks using one of the following methods:
 
 Input clocks can be configured by selecting the Input Clocks tab, as shown in the following figure.
 
-### *Figure 38:* **Clock Configuration Page - Input Clocks**
+### _Figure 38:_ **Clock Configuration Page - Input Clocks**
 
 Configure Output clocks by selecting the Output Clocks tab in the Clock Configuration page.
 
@@ -970,7 +973,7 @@ The following figure shows the Clock Configuration Output Clock options.
 
 ![_page_49_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_49_Picture_0.jpeg)
 
-*Figure 39:* **Clock Configuration Page - Output Clocks**
+_Figure 39:_ **Clock Configuration Page - Output Clocks**
 
 ## **DDR**
 
@@ -989,7 +992,7 @@ You can configure DDR using one of two methods:
 
 The following figure shows the DDR Configuration page.
 
-### *Figure 40:* **DDR Controller Configurations Page**
+### _Figure 40:_ **DDR Controller Configurations Page**
 
 ## **PS - PL Configuration**
 
@@ -999,13 +1002,13 @@ The following figure shows the PS-PL Configuration page.
 
 ![_page_51_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_51_Picture_0.jpeg)
 
-*Figure 41:* **PS-PL Configurations Page**
+_Figure 41:_ **PS-PL Configurations Page**
 
 The PS and PL can be tightly or loosely coupled using multiple interfaces and other signals. This enables the designer to effectively integrate user-created hardware accelerators and other functions in the PL logic that are accessible to the processors and can also access memory resources in the PS. Using a Zynq UltraScale+ MPSoC processor in your design allows endproduct differentiation through customized applications in the PL.
 
 The processors in the PS always boot first, allowing a software-centric approach for PL configuration. The PL can be configured as part of the boot process or configured at some point.
 
-Additionally, the PL can be completely reconfigured or used with dynamic partial reconfiguration. Partial reconfiguration (PR) allows configuration of a portion of the programmable logic. This enables optional design changes such as updating coefficients or time-multiplex the PL resources by swapping in new algorithms. This latter capability is analogous to the dynamic loading and unloading of software modules. The PL configuration data is referred to as a bitstream. See the *Vivado Design Suite User Guide: Dynamic Function eXchange* [(UG909](UG909)) for more information.
+Additionally, the PL can be completely reconfigured or used with dynamic partial reconfiguration. Partial reconfiguration (PR) allows configuration of a portion of the programmable logic. This enables optional design changes such as updating coefficients or time-multiplex the PL resources by swapping in new algorithms. This latter capability is analogous to the dynamic loading and unloading of software modules. The PL configuration data is referred to as a bitstream. See the _Vivado Design Suite User Guide: Dynamic Function eXchange_ [(UG909](UG909)) for more information.
 
 ![_page_52_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_52_Picture_1.jpeg)
 
@@ -1014,14 +1017,14 @@ The PL can be on a separate power domain from the PS. This allows your design to
 The PS communicates with the PL using general-purpose interconnect blocks. They support a variety of interfaces between the PL and PS and for data transfer between the PL and PS; interrupt, clock, and reset; while also connecting PS peripherals to the PL for routing to PL I/Os. Additionally, the debug cross-trigger and trace interface supports integrated hardware and software code debugging.
 
 - AXI interfaces provide:
-	- High-performance AXI4 interface with FIFO support in the PS.
-		- Variable native PL data bus width support (32/64/128).
-		- Support for independent read and write clocks.
-		- Path through the system memory management unit (SMMU) for address translation (that is, the PL can work with virtual addresses).
-		- Three interfaces support I/O coherency through the cache-coherent interconnect (CCI).
-	- Dedicated low-latency path between the low-power domain (LPD) and PL.
-	- Accelerator coherency port (ACP) interface for coherency and direct allocation into the L2 cache of the APU.
-	- AXI coherency extensions (ACE) interface for full coherency. Usable as ACE-Lite for I/O coherency.
+  - High-performance AXI4 interface with FIFO support in the PS.
+    - Variable native PL data bus width support (32/64/128).
+    - Support for independent read and write clocks.
+    - Path through the system memory management unit (SMMU) for address translation (that is, the PL can work with virtual addresses).
+    - Three interfaces support I/O coherency through the cache-coherent interconnect (CCI).
+  - Dedicated low-latency path between the low-power domain (LPD) and PL.
+  - Accelerator coherency port (ACP) interface for coherency and direct allocation into the L2 cache of the APU.
+  - AXI coherency extensions (ACE) interface for full coherency. Usable as ACE-Lite for I/O coherency.
 - 32 bits for general-purpose input and 32 bits for output from the platform management unit (PMU) for communication with the PL.
 - 16 shared interrupts and four inter-processor interrupts.
 - Dedicated interfaces from the gigabit Ethernet controller (GEM) and the DisplayPort protocol.
@@ -1032,7 +1035,7 @@ The Advanced Configuration page, shown in the following figure, is only availabl
 
 ![_page_53_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_53_Picture_0.jpeg)
 
-*Figure 42:* **Advanced Configurations Page**
+_Figure 42:_ **Advanced Configurations Page**
 
 Various advanced options can be enabled from this page.
 
@@ -1040,9 +1043,9 @@ Various advanced options can be enabled from this page.
 
 In the Advanced Configuration Mode, the PCIe Configuration option is available in the Page Navigator. When the PCIe interface is enabled under **I/O Configuration → High Speed → PCIe**, then advanced parameters for the PCIe interface can be entered in this page, shown in the following figure.
 
-*Figure 43:* **PCIe Configurations Page**
+_Figure 43:_ **PCIe Configurations Page**
 
-*Chapter 2:* Using a Zynq UltraScale+ MPSoC Device in an Embedded Design
+_Chapter 2:_ Using a Zynq UltraScale+ MPSoC Device in an Embedded Design
 
 ![_page_54_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_54_Picture_1.jpeg)
 
@@ -1054,9 +1057,9 @@ The Isolation Configuration tab of PCW focuses on letting you define these subsy
 
 The following figure shows the Isolation Configuration page.
 
-### *Figure 44:* **Isolation Configurations Page**
+### _Figure 44:_ **Isolation Configurations Page**
 
-*Note***:** More details about Isolation methods and using Isolation Configuration are available in *Isolation Methods in Zynq UltraScalee+ MPSoCs Application Note* ([XAPP1320)](https://www.xilinx.com/support/documentation/application_notes/xapp1320-isolation-methods.pdf).
+\*Note**\*:** More details about Isolation methods and using Isolation Configuration are available in _Isolation Methods in Zynq UltraScalee+ MPSoCs Application Note_ ([XAPP1320)](https://www.xilinx.com/support/documentation/application_notes/xapp1320-isolation-methods.pdf).
 
 ![_page_55_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_55_Picture_0.jpeg)
 
@@ -1066,7 +1069,7 @@ The following figure shows the Isolation Configuration page.
 
 The Zynq UltraScale+ MPSoC Verification Intellectual Property (VIP) supports the functional simulation of Zynq UltraScale+ MPSoC based applications. It is targeted to enable the functional verification of Programmable Logic (PL) by mimicking the Processor System (PS)-PL interfaces and OCM/DDR memories of PS logic. This VIP is delivered as a package of System Verilog modules.
 
-VIP operation is controlled by using a sequence of System Verilog tasks contained in a System Verilog-syntax file. The following is a brief list of features. See *Zynq-7000 SoC Verification IP Data Sheet* [(DS941](DS941)) for more detail.
+VIP operation is controlled by using a sequence of System Verilog tasks contained in a System Verilog-syntax file. The following is a brief list of features. See _Zynq-7000 SoC Verification IP Data Sheet_ [(DS941](DS941)) for more detail.
 
 ## **Features**
 
@@ -1101,15 +1104,15 @@ Review the following topics in [Chapter 1: Introduction,](#page-4-0) for informa
 
 ## **Additional Resources for Zynq Ultrascale+ MPSoC Embedded Design flow**
 
-The *Zynq UltraScale+ MPSoC: Embedded Design Tutorial* ([UG1209)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1209-embedded-design-tutorial.pdf) provides additional information on using the Vivado® Design Suite flow for Zynq UltraScale+ MPSoC devices. The examples are targeted for the Xilinx ZCU102 Rev 1.0 and Rev 1.1 evaluation boards. The tool used is the Vitis™ unified software platform.
+The _Zynq UltraScale+ MPSoC: Embedded Design Tutorial_ ([UG1209)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1209-embedded-design-tutorial.pdf) provides additional information on using the Vivado® Design Suite flow for Zynq UltraScale+ MPSoC devices. The examples are targeted for the Xilinx ZCU102 Rev 1.0 and Rev 1.1 evaluation boards. The tool used is the Vitis™ unified software platform.
 
-The *Zynq UltraScale+ MPSoC: Embedded Design Tutorial* ([UG1209)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1209-embedded-design-tutorial.pdf) describes the creation of a hardware and software platform for Zynq UltraScale+ MPSoCs using Vivado, Vitis and Petalinux Tools. The tutorial also describes the steps to debug software using the debug features of the Vitis unified software platform IDE and provides information on creating boot images for Zynq UltraScale+ MPSoC systems.
+The _Zynq UltraScale+ MPSoC: Embedded Design Tutorial_ ([UG1209)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1209-embedded-design-tutorial.pdf) describes the creation of a hardware and software platform for Zynq UltraScale+ MPSoCs using Vivado, Vitis and Petalinux Tools. The tutorial also describes the steps to debug software using the debug features of the Vitis unified software platform IDE and provides information on creating boot images for Zynq UltraScale+ MPSoC systems.
 
 ![_page_56_Picture_11](ug898-vivado-embedded-design-2020-1/_page_56_Picture_11.jpeg)
 
 ![_page_57_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_57_Picture_0.jpeg)
 
-*Chapter 3:* Using a Zynq-7000 Processor in an Embedded Design
+_Chapter 3:_ Using a Zynq-7000 Processor in an Embedded Design
 
 # <span id="page-57-0"/>Using a Zynq-7000 Processor in an Embedded Design
 
@@ -1119,31 +1122,31 @@ The examples target the Xilinx ZC702 Rev 1.0 evaluation board and the tool versi
 
 ![_page_57_Picture_5](ug898-vivado-embedded-design-2020-1/_page_57_Picture_5.jpeg)
 
-**IMPORTANT!** *The Vivado IP integrator is the replacement for Xilinx Platform Studio (XPS) for embedded processor designs, including designs targeting Zynq devices and MicroBlaze processors. XPS only supports designs targeting MicroBlaze processors. Both IP integrator and XPS are available from the Vivado integrated design environment (IDE).*
+**IMPORTANT!** _The Vivado IP integrator is the replacement for Xilinx Platform Studio (XPS) for embedded processor designs, including designs targeting Zynq devices and MicroBlaze processors. XPS only supports designs targeting MicroBlaze processors. Both IP integrator and XPS are available from the Vivado integrated design environment (IDE)._
 
 ## **Designing with Zynq-7000 Processors**
 
 The Vivado IDE uses the IP integrator tool for embedded development. The IP integrator is a GUI-based interface that lets you stitch together complex IP subsystems.
 
-A variety of IP are available in the Vivado IDE IP catalog to accommodate complex designs. You can also add custom IP to the IP catalog. See the *Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator* [(UG994](UG994)) for more information.
+A variety of IP are available in the Vivado IDE IP catalog to accommodate complex designs. You can also add custom IP to the IP catalog. See the _Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator_ [(UG994](UG994)) for more information.
 
-Additionally, you can *package* IP using the Vivado IP packager tool. See *Vivado Design Suite User Guide: Creating and Packaging Custom IP* [(UG1118](UG1118)).
+Additionally, you can _package_ IP using the Vivado IP packager tool. See _Vivado Design Suite User Guide: Creating and Packaging Custom IP_ [(UG1118](UG1118)).
 
 ## **Creating an IP Integrator Design with the Zynq-7000 Processor**
 
 To create an IP integrator design with the Zynq-7000 processor, do the following steps:
 
 - 1. Click the IP integrator **Create Block Design** option to open the Create Block Design dialog box, where you can enter the **Design Name**, as shown in the following figure.
-![_page_58_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_58_Picture_0.jpeg)
+     ![_page_58_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_58_Picture_0.jpeg)
 
 - 2. Use this dialog box for the additional entries:
-	- Create the Block Design as a part of a project, or in a different location that you can specify in the **Directory** field.
-	- Specify the source type by setting the field **Specify source set** from the pull-down menu.
+  - Create the Block Design as a part of a project, or in a different location that you can specify in the **Directory** field.
+  - Specify the source type by setting the field **Specify source set** from the pull-down menu.
 
 The Block Design window opens, as shown in the following figure.
 
 - 3. In the empty block design canvas, you are prompted to Add IP from the IP catalog.
-You can also right-click in the canvas and select **Add IP**, as shown below.
+     You can also right-click in the canvas and select **Add IP**, as shown below.
 
 ![_page_58_Figure_10](ug898-vivado-embedded-design-2020-1/_page_58_Figure_10.jpeg)
 
@@ -1156,11 +1159,12 @@ When you select the Zynq IP, the Vivado IP integrator adds the IP to the design,
 The corresponding Tcl command is [create_bd_cell](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug835-vivado-tcl-commands.pdf;a=xcreate_bd_cell); the syntax is, as follows:
 
 ```
-create_bd_cell -type ip -vlnv xilinx.com:ip:processing_system7:5.5 
+create_bd_cell -type ip -vlnv xilinx.com:ip:processing_system7:5.5
 processing_system7_0
 ```
+
 - 5. Double-click the processing system graphic to invoke the Re-customize IP process, which displays the Re-customize IP for the ZYNQ7 Processing System dialog box as shown in the following figure.
-![_page_60_Picture_0](ug898-vivado-embedded-design-2020-1/_page_60_Picture_0.jpeg)
+     ![_page_60_Picture_0](ug898-vivado-embedded-design-2020-1/_page_60_Picture_0.jpeg)
 
 - 6. Review the contents of the block design.
 - 7. The green colored blocks in the ZYNQ7 processing system (PS) are configurable items. You can click a green block to open the coordinating configuration options. Alternatively, you can select the options from the Page Navigator on the left, as shown in the previous figure.
@@ -1174,12 +1178,13 @@ Note the four buttons at the top of the dialog box shown in [Processing System (
 <span id="page-61-0"/>![_page_61_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_61_Picture_1.jpeg)
 
 - **IP Location**: Lets you create IP either locally to the project or at a remote location.
-![_page_61_Picture_4](ug898-vivado-embedded-design-2020-1/_page_61_Picture_4.jpeg)
+  ![_page_61_Picture_4](ug898-vivado-embedded-design-2020-1/_page_61_Picture_4.jpeg)
 
 - **Import XPS Settings**: If you have an XML file describing the configuration of a Zynq processor from a XPS-based project, you can use this button to import that settings file to configure the Zynq processor.
+
 ## **Overview of the Zynq-7000 Block Design and Configuration Window**
 
-The *Zynq-7000 SoC Technical Reference Manual* [(UG585](UG585)) provides details on the default options available in the Page Navigator. The following subsections describe in brief the Page Navigator selection options.
+The _Zynq-7000 SoC Technical Reference Manual_ [(UG585](UG585)) provides details on the default options available in the Page Navigator. The following subsections describe in brief the Page Navigator selection options.
 
 ## **Processing System (PS)-Programmable Logic (PL) Configuration Options**
 
@@ -1187,7 +1192,7 @@ The PS-PL Configuration option tree displays with the collapsed options as shown
 
 ![_page_62_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_62_Picture_0.jpeg)
 
-*Figure 45:* **PL-PS Configuration Pane**
+_Figure 45:_ **PL-PS Configuration Pane**
 
 ## **General Options**
 
@@ -1197,7 +1202,7 @@ When you expand General Options, the selections, shown in the following figure a
 
 ![_page_63_Picture_0](ug898-vivado-embedded-design-2020-1/_page_63_Picture_0.jpeg)
 
-*Figure 46:* **General Options (First Tier)**
+_Figure 46:_ **General Options (First Tier)**
 
 ## **MIO and EMIO Configuration**
 
@@ -1205,7 +1210,7 @@ From the Page Navigator, you can view and configure I/O pins by either clicking 
 
 ![_page_64_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_64_Picture_0.jpeg)
 
-### *Figure 47:* **Configuring Peripheral I/O Pins Using Peripheral I/O Pins Menu**
+### _Figure 47:_ **Configuring Peripheral I/O Pins Using Peripheral I/O Pins Menu**
 
 The Zynq-7000 device PS has over 20 peripherals available. You can route these peripherals directly to the dedicated Multiplexed I/Os (MIO) on the device, or through the extended multiplexed I/Os (EMIOs) routing to the fabric.
 
@@ -1215,9 +1220,9 @@ From the MIO Configuration option, you can do the same as shown in the following
 
 ![_page_65_Picture_0](ug898-vivado-embedded-design-2020-1/_page_65_Picture_0.jpeg)
 
-*Figure 48:* **Configuring Peripheral I/O Pins Using MIO Configuration Menu**
+_Figure 48:_ **Configuring Peripheral I/O Pins Using MIO Configuration Menu**
 
-Chapter 2, "Signals, Interfaces, and Pins" of the *Zynq-7000 SoC Technical Reference Manual* [(UG585](UG585)) describes the MIOs and EMIOs for the 7z010 CLG225 device.
+Chapter 2, "Signals, Interfaces, and Pins" of the _Zynq-7000 SoC Technical Reference Manual_ [(UG585](UG585)) describes the MIOs and EMIOs for the 7z010 CLG225 device.
 
 ## **Pin Limitations**
 
@@ -1235,15 +1240,15 @@ After you select peripherals, the individual I/O signals for the peripheral appe
 There are two I/O voltage banks:
 
 - Bank 0 consists of pins 0:15
-![_page_66_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_66_Picture_0.jpeg)
+  ![_page_66_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_66_Picture_0.jpeg)
 
 - Bank 1 consists of pins 16:53
-Each MIO pin is individually programmed for voltage signaling:
+  Each MIO pin is individually programmed for voltage signaling:
 
 - 1.8 and 2.5/3.3 volts
 - CMOS single-ended or HSTL differential receiver mode
 
-**IMPORTANT!** *The entire bank must have the same voltage, but the pins can have different I/O standards.*
+**IMPORTANT!** _The entire bank must have the same voltage, but the pins can have different I/O standards._
 
 When you configure MIOs in the MIO Configuration dialog box on the Zynq tab, you can view a read-only image of the peripheral and respective MIO selections. The left side of the window lists the available peripherals. A check mark on the peripheral indicates that a peripheral is selected.
 
@@ -1255,11 +1260,11 @@ Select one of the following in the configuration wizard:
 - [SRAM/NOR Flash](#page-67-0)
 - [NAND Flash](#page-68-0)
 
-### *Quad-SPI Flash*
+### _Quad-SPI Flash_
 
 The following figure shows the available options for Quad SPI Flash.
 
-### *Figure 49:* **Quad SPI Flash Options**
+### _Figure 49:_ **Quad SPI Flash Options**
 
 Key features of the linear Quad-SPI Flash controller are:
 
@@ -1289,11 +1294,11 @@ Additionally, the linear address mapping mode features include:
 - Automatically converts normal memory read operation to SPI protocol, and vice versa
 - Serial, Dual, and Quad-SPI modes
 
-### *SRAM/NOR Flash*
+### _SRAM/NOR Flash_
 
 The following figure shows the options for SRAM/NOR flash devices.
 
-### *Figure 50:* **SRAM/NOR Flash Configuration Options**
+### _Figure 50:_ **SRAM/NOR Flash Configuration Options**
 
 <span id="page-68-0"/>![_page_68_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_68_Picture_1.jpeg)
 
@@ -1307,11 +1312,11 @@ The SRAM/NOR controller has the following features:
 - Programmable I/O cycle timing on a per-chip select basis
 - Asynchronous memory operating mode
 
-### *NAND Flash*
+### _NAND Flash_
 
 The following figure shows the NAND flash options.
 
-### *Figure 51:* **NAND Controller Options**
+### _Figure 51:_ **NAND Controller Options**
 
 The NAND controller has the following features:
 
@@ -1328,7 +1333,7 @@ The NAND controller has the following features:
 
 ## **Clock Configuration**
 
-### *Figure 52:* **Clock Configuration**
+### _Figure 52:_ **Clock Configuration**
 
 ![_page_69_Picture_7](ug898-vivado-embedded-design-2020-1/_page_69_Picture_7.jpeg)
 
@@ -1339,23 +1344,23 @@ You can configure clocks in the Zynq-7000 device using one of the following meth
 
 The following figure shows a collapsed view of the Clock Configuration page.
 
-### *Figure 53:* **Clock Configuration Page (Collapsed)**
+### _Figure 53:_ **Clock Configuration Page (Collapsed)**
 
 The following figure shows an expanded view of the Clock Configuration page.
 
 ![_page_70_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_70_Picture_1.jpeg)
 
-*Figure 54:* **Processor and Memory Clock Configurations Page (Expanded)**
+_Figure 54:_ **Processor and Memory Clock Configurations Page (Expanded)**
 
-The *Zynq-7000 SoC Technical Reference Manual* [(UG585](UG585)) describes the clocking of the PS in detail. The Zynq clocking dialog box lets you set the peripheral clocks. The peripherals on the PS typically allow clock source selection from internal PLLs or from an external clock source. Most of the clocks can select the PLL to generate the clock.
+The _Zynq-7000 SoC Technical Reference Manual_ [(UG585](UG585)) describes the clocking of the PS in detail. The Zynq clocking dialog box lets you set the peripheral clocks. The peripherals on the PS typically allow clock source selection from internal PLLs or from an external clock source. Most of the clocks can select the PLL to generate the clock.
 
 Because the same PLL generates multiple frequencies, it might not be possible to get the exact frequency entered in the Requested Frequency (MHz) column. The achievable frequency is in the Actual Frequency (MHz) column.
 
-*Note***:** The frequency for a specific peripheral depends on many factors, such as input frequency, frequency for other peripherals driven from the same PLL, and restrictions from the architecture. Details of the M & D values chosen by the tool are available in the log file.
+\*Note**\*:** The frequency for a specific peripheral depends on many factors, such as input frequency, frequency for other peripherals driven from the same PLL, and restrictions from the architecture. Details of the M & D values chosen by the tool are available in the log file.
 
 ## **DDR Configuration**
 
-### *Figure 55:* **DDR Controller**
+### _Figure 55:_ **DDR Controller**
 
 To configure DDR, in the Zynq-7000 block design, click the **DDR2/3, LPDDR2 Controller** block.
 
@@ -1379,15 +1384,15 @@ The arbitration is based on a combination of how long the request has been waiti
 
 The DDRC receives requests from the DDRI through a single interface for both read and write flows. Read requests include a tag field that the DDR returns with the data. The DDR controller PHY (DDRP) drives the DDR transactions.
 
-*Note***:** 8-bit interfaces are not supported; however, 8-bit parts can be used to create 16/32-bit interfaces.
+\*Note**\*:** 8-bit interfaces are not supported; however, 8-bit parts can be used to create 16/32-bit interfaces.
 
 The following figure shows the DDR controller Configurations page.
 
 ![_page_72_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_72_Picture_0.jpeg)
 
-|  |  |  | Figure 56: DDR Controller Configurations Page |  |
-|--|--|--|-----------------------------------------------|--|
-|--|--|--|-----------------------------------------------|--|
+|     |     |     | Figure 56: DDR Controller Configurations Page   |     |
+| --- | --- | --- | ----------------------------------------------- | --- |
+| --  | --  | --  | ----------------------------------------------- | --  |
 
 ## **GIC - Interrupt Controller**
 
@@ -1396,7 +1401,7 @@ You can configure the Generic Interrupt Controller (GIC) in one of two methods:
 - In the Page Navigator, click **Interrupts**.
 - In the Zynq block design, click the GIC block, shown in the following figure.
 
-### *Figure 57:* **Generic Interrupt Controller**
+### _Figure 57:_ **Generic Interrupt Controller**
 
 ![_page_72_Picture_9](ug898-vivado-embedded-design-2020-1/_page_72_Picture_9.jpeg)
 
@@ -1404,7 +1409,7 @@ The following figure shows the Interrupt Port Configuration page.
 
 ![_page_73_Picture_0](ug898-vivado-embedded-design-2020-1/_page_73_Picture_0.jpeg)
 
-### *Figure 58:* **GIC Interrupts**
+### _Figure 58:_ **GIC Interrupts**
 
 GIC is a centralized resource for managing interrupts sent to the CPUs from the PS and PL. The controller enables, disables, masks, and prioritizes the interrupt sources and sends them to the selected CPU (or CPUs) in a programmed manner as the CPU interface accepts the next interrupt. In addition, the controller supports security extension for implementing a securityaware system.
 
@@ -1416,17 +1421,17 @@ The GIC ensures that, when you target an interrupt to several CPUs, only one CPU
 
 ![_page_74_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_74_Picture_1.jpeg)
 
-Both the *Zynq-7000 SoC Technical Reference Manual* [(UG585](UG585)) and the *Zynq-7000 SoC Software Developers Guide* [(UG821](UG821)) contain information regarding the logic blocks in the Zynq-7000 device.
+Both the _Zynq-7000 SoC Technical Reference Manual_ [(UG585](UG585)) and the _Zynq-7000 SoC Software Developers Guide_ [(UG821](UG821)) contain information regarding the logic blocks in the Zynq-7000 device.
 
 ## **Interconnect between PS and PL**
 
-### *AXI_HP Interfaces*
+### _AXI_HP Interfaces_
 
-*Figure 59:* **AXI_HP Interfaces**
+_Figure 59:_ **AXI_HP Interfaces**
 
 The four AXI_HP interfaces provide PL bus masters with high-bandwidth data paths to the DDR and OCM memories. Each interface includes two FIFO buffers for read and write traffic. The PL to the memory Interconnect routes the high-speed AXI_HP ports either to two DDR memory ports or to the OCM. The AXI_HP interfaces are also referenced as AXI FIFO interfaces (AFI), to emphasize their buffering capabilities.
 
-**IMPORTANT!** *You must enable the PL level shifters using LVL_SHFTR_EN before PL logic communication can occur.*
+**IMPORTANT!** _You must enable the PL level shifters using LVL_SHFTR_EN before PL logic communication can occur._
 
 Enable these interfaces by selecting **PS-PL Configuration** from the Page Navigator and expanding the **HP Slave AXI Interface** option as shown in the following figure.
 
@@ -1434,7 +1439,7 @@ Enable these interfaces by selecting **PS-PL Configuration** from the Page Navig
 
 ![_page_75_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_75_Picture_0.jpeg)
 
-*Figure 60:* **Enabling AXI HP Interfaces**
+_Figure 60:_ **Enabling AXI HP Interfaces**
 
 The interfaces provide a high-throughput data path between PL masters and PS memories including the DDR and on-chip RAM. The main features include:
 
@@ -1453,6 +1458,7 @@ The interfaces provide a high-throughput data path between PL masters and PS mem
 ![_page_76_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_76_Picture_1.jpeg)
 
 - Large slave interface write acceptance capability in the range of 8 to 32 commands (burst length dependent)
+
 ## **AXI ACP Interface**
 
 The Accelerator Coherency Port (ACP) provides low-latency access to programmable logic masters, with optional coherency and L1 and L2 cache.
@@ -1461,19 +1467,19 @@ From a system perspective, the ACP interface has similar connectivity as the APU
 
 ![_page_76_Picture_6](ug898-vivado-embedded-design-2020-1/_page_76_Picture_6.jpeg)
 
-**IMPORTANT!** *You must enable the PL level shifters using LVL_SHFTR_EN before PL logic communication can occur.*
+**IMPORTANT!** _You must enable the PL level shifters using LVL_SHFTR_EN before PL logic communication can occur._
 
 In the ZYNQ7 block design, click the **64b AXI ACP Slave Ports** block to configure the AXI_ACP.
 
 ![_page_76_Picture_9](ug898-vivado-embedded-design-2020-1/_page_76_Picture_9.jpeg)
 
-*Figure 61:* **AXI ACP Configuration**
+_Figure 61:_ **AXI ACP Configuration**
 
 Alternatively, select the **PS-PL Configuration** and expand **ACP Slave AXI Interface**.
 
 The following figure shows the ACP AXI Slave Configuration page.
 
-### *Figure 62:* **ACP Slave AXI Interface Page**
+### _Figure 62:_ **ACP Slave AXI Interface Page**
 
 ![_page_77_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_77_Picture_1.jpeg)
 
@@ -1490,11 +1496,11 @@ AXI_GP features include:
 
 These interfaces are connected directly to the ports of the master interconnect and the slave interconnect without additional FIFO buffering, unlike the AXI_HP interfaces, which have elaborate FIFO buffering to increase performance and throughput. Therefore, the performance is constrained by the ports of the master interconnect and the slave interconnect. These interfaces are for general-purpose use only; they are not intended to achieve high performance.
 
-**IMPORTANT!** *You must enable the PL level shifters using LVL_SHFTR_EN before PL logic communication can occur.*
+**IMPORTANT!** _You must enable the PL level shifters using LVL_SHFTR_EN before PL logic communication can occur._
 
 In the ZYNQ7 block design, click the following block to configure the AXI_GP interface.
 
-### *Figure 63:* **AXI GP Configuration**
+### _Figure 63:_ **AXI GP Configuration**
 
 Alternatively, in the Page Navigator, select the **PS-PL Configuration** and expand the **GP Master AXI Interface** and **GP Slave AXI Interface** options.
 
@@ -1502,7 +1508,7 @@ The following figure shows the GP AXI Master and Slave Configuration page.
 
 ![_page_78_Picture_0](ug898-vivado-embedded-design-2020-1/_page_78_Picture_0.jpeg)
 
-### *Figure 64:* **GP Master and Slave AXI Interfaces**
+### _Figure 64:_ **GP Master and Slave AXI Interfaces**
 
 ## **PS-PL Cross Trigger Interface**
 
@@ -1518,58 +1524,58 @@ ECT is configured with:
 - Four broadcast channels
 - Four CTIs
 
-*Note***:** Power-down is not supported.
+\*Note**\*:** Power-down is not supported.
 
 <span id="page-79-0"/>![_page_79_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_79_Picture_1.jpeg)
 
 You can enable cross-triggering by selecting the PS-PL Cross Trigger Interface in the ZYNQ7 Processing System configuration dialog box, shown in the following figure.
 
-### *Figure 65:* **PS-PL Cross Trigger Interface**
+### _Figure 65:_ **PS-PL Cross Trigger Interface**
 
 ## **Using the Programmable Logic (PL)**
 
 The PL provides a rich architecture of user-configurable capabilities, as follows:
 
 - Configurable logic blocks (CLB)
-	- 6-input look-up tables (LUTs) with memory capability within the LUT
-	- Register and shift register functionality
-	- Adders that can be cascaded
+  - 6-input look-up tables (LUTs) with memory capability within the LUT
+  - Register and shift register functionality
+  - Adders that can be cascaded
 - 36 Kb block RAM
 - Dual ports, up to 72 bits wide
 - Configurable as dual 18 Kb
 - Programmable FIFO logic
 - Built-in error correction circuitry
 - Digital signal processing DSP48E1 Slice
-	- 25 × 18 two's complement multiplier/accumulator high-resolution (48 bit) signal processor
+  - 25 × 18 two's complement multiplier/accumulator high-resolution (48 bit) signal processor
 
 ![_page_80_Picture_0](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_80_Picture_0.jpeg)
 
 - Power-saving 25-bit pre-adder to optimize symmetrical filter applications
 - Advanced features: optional pipelining, optional ALU, and dedicated buses for cascading
 - Clock management:
-	- UHigh-speed buffers and routing for low-skew clock distribution
-	- Frequency synthesis and phase shifting
-	- Low-jitter clock generation and jitter filtering
+  - UHigh-speed buffers and routing for low-skew clock distribution
+  - Frequency synthesis and phase shifting
+  - Low-jitter clock generation and jitter filtering
 - Configurable I/Os
-	- High-performance SelectIO technology
-	- High-frequency decoupling capacitors within the package for enhanced signal integrity
-	- Digitally controlled impedance that can be tri-state for lowest power, high-speed I/O operation
-	- High range (HR) I/Os support 1.2 V to 3.3 V
-	- High performance (HP) I/Os support 1.2 V to 1.8 V (7z030, 7z045, and 7z100 devices)
+  - High-performance SelectIO technology
+  - High-frequency decoupling capacitors within the package for enhanced signal integrity
+  - Digitally controlled impedance that can be tri-state for lowest power, high-speed I/O operation
+  - High range (HR) I/Os support 1.2 V to 3.3 V
+  - High performance (HP) I/Os support 1.2 V to 1.8 V (7z030, 7z045, and 7z100 devices)
 - Low-power gigabit transceivers
-	- (7z030, 7z045, and 7z100 devices)
-	- High-performance transceivers capable of up to 12.5 Gb/s (GTX)
-	- Low-power mode optimized for chip-to-chip interfaces
-	- Advanced transmit pre- and post-emphasis, and receiver linear (CTLE) and decision feedback equalization (DFE), including adaptive equalization for additional margin
+  - (7z030, 7z045, and 7z100 devices)
+  - High-performance transceivers capable of up to 12.5 Gb/s (GTX)
+  - Low-power mode optimized for chip-to-chip interfaces
+  - Advanced transmit pre- and post-emphasis, and receiver linear (CTLE) and decision feedback equalization (DFE), including adaptive equalization for additional margin
 - Analog-to-digital converter (XADC)
-	- Dual 12-bit 1 MSPS analog-to-digital converters (ADCs)
-	- Up to 17 flexible and user-configurable analog inputs
-	- On-chip or external reference option
-	- On-chip temperature (±4°C max error) and power supply (±1% max error) sensors
-	- Continuous JTAG access to ADC measurements
+  - Dual 12-bit 1 MSPS analog-to-digital converters (ADCs)
+  - Up to 17 flexible and user-configurable analog inputs
+  - On-chip or external reference option
+  - On-chip temperature (±4°C max error) and power supply (±1% max error) sensors
+  - Continuous JTAG access to ADC measurements
 - Integrated interface blocks for PCI Express designs (7z030, 7z045, and 7z100 devices)
-	- Compatible to the PCI Express base specification 2.1 with Endpoint and Root Port capability
-	- Supports Gen1 (2.5 Gb/s) and Gen2 (5.0 Gb/s) speeds
+  - Compatible to the PCI Express base specification 2.1 with Endpoint and Root Port capability
+  - Supports Gen1 (2.5 Gb/s) and Gen2 (5.0 Gb/s) speeds
 - Advanced configuration options, advanced error reporting (AER), end-to-end CRC (ECRC)
 
 ![_page_81_Picture_1](Tools%20And%20Documentation/ug898-vivado-embedded-design-2020-1/_page_81_Picture_1.jpeg)
@@ -1582,19 +1588,19 @@ When IP developers use the Vivado Design Suite IP packaging flow, the IP user ha
 
 IP developers can use the IP packager feature to package IP files and associated data into a ZIP file. The IP user receives this generated ZIP file and installs the IP into the Vivado Design Suite IP catalog. The IP user then customizes the IP through parameter selections and generates an instance of the IP.
 
-See the *Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator* ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf) and the *Vivado Design Suite Tutorial: Designing IP Subsystems Using IP Integrator* ([UG995)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug995-vivado-ip-subsystems-tutorial.pdf) for more information.
+See the _Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator_ ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf) and the _Vivado Design Suite Tutorial: Designing IP Subsystems Using IP Integrator_ ([UG995)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug995-vivado-ip-subsystems-tutorial.pdf) for more information.
 
 To verify the proper packaging of the IP before handing it off to the IP user, Xilinx recommends that the IP developer run each IP module completely through the IP user flow to validate that the IP is ready for use.
 
 ## **Zynq-7000 Processing System Verification**
 
-The Zynq7000 SoC Verification IP (VIP) is developed for customers designing Zynq-based applications. It enables the functional verification of PL logic by mimicking the PS-PL interfaces in PS logic. This VIP is delivered as a package of encrypted Verilog modules. VIP operation is controlled by using a sequence of Verilog tasks contained in a Verilog-syntax file. For more information on the Zynq VIP, see the *Zynq UltraScale+ MPSoC Verification IP Data Sheet* ([DS940)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=processing_system7_vip;v=latest;d=ds940-zynq-vip.pdf).
+The Zynq7000 SoC Verification IP (VIP) is developed for customers designing Zynq-based applications. It enables the functional verification of PL logic by mimicking the PS-PL interfaces in PS logic. This VIP is delivered as a package of encrypted Verilog modules. VIP operation is controlled by using a sequence of Verilog tasks contained in a Verilog-syntax file. For more information on the Zynq VIP, see the _Zynq UltraScale+ MPSoC Verification IP Data Sheet_ ([DS940)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=processing_system7_vip;v=latest;d=ds940-zynq-vip.pdf).
 
-### *Features*
+### _Features_
 
 - Pin compatible and Verilog-based simulation model
 - Supports all AXI interfaces
-	- AXI 3.0 compliant
+  - AXI 3.0 compliant
 - 32/64–bit data-width for AXI_HP, 32-bit for AXI_GP and 64-bit for AXI_ACP
 - Sparse memory model (for DDR) and a RAM model (for OCM)
 - SystemVerilog task-based API
@@ -1612,7 +1618,7 @@ The Zynq7000 SoC Verification IP (VIP) is developed for customers designing Zynq
 - Read/Write request capabilities
 - System address decode for OCM/DDR transactions
 
-### *Additional Features*
+### _Additional Features_
 
 - System address decode for register map read transactions (only default value of the registers can be read)
 - Support for static remap of AXI_GP0 and AXI_GP1
@@ -1629,15 +1635,15 @@ The Zynq7000 SoC Verification IP (VIP) is developed for customers designing Zynq
 
 ## **Additional Resources for Zynq-7000 SoC Embedded Design Flow**
 
-The *Zynq-7000 SoC: Embedded Design Tutorial* [(UG1165](UG1165)) provides additional information on using Zynq-7000 SoC devices. The examples are targeted for the Xilinx ZC702 Rev 1.0 evaluation board and the tools used are the Vivado® Design Suite and the Vitis™ unified software platform.
+The _Zynq-7000 SoC: Embedded Design Tutorial_ [(UG1165](UG1165)) provides additional information on using Zynq-7000 SoC devices. The examples are targeted for the Xilinx ZC702 Rev 1.0 evaluation board and the tools used are the Vivado® Design Suite and the Vitis™ unified software platform.
 
-The *Zynq-7000 SoC: Embedded Design Tutorial* ([UG1165)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug1165-zynq-embedded-design-tutorial.pdf) describes the creation of a hardware and software platform for Zynq-7000 SoCs using Vivado, Vitis software development platform, and Petalinux Tools. The tutorial also describes the steps to debug software using the debug features of the Vitis software platform IDE and provides information on creating boot images for Zynq-7000 SoC systems.
+The _Zynq-7000 SoC: Embedded Design Tutorial_ ([UG1165)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug1165-zynq-embedded-design-tutorial.pdf) describes the creation of a hardware and software platform for Zynq-7000 SoCs using Vivado, Vitis software development platform, and Petalinux Tools. The tutorial also describes the steps to debug software using the debug features of the Vitis software platform IDE and provides information on creating boot images for Zynq-7000 SoC systems.
 
 <span id="page-83-0"/>![_page_83_Picture_0](ug898-vivado-embedded-design-2020-1/_page_83_Picture_0.jpeg)
 
-## *Chapter 4*
+## _Chapter 4_
 
-*Chapter 4:* Using a MicroBlaze Processor in an Embedded Design
+_Chapter 4:_ Using a MicroBlaze Processor in an Embedded Design
 
 ## Using a MicroBlaze Processor in an Embedded Design
 
@@ -1649,12 +1655,12 @@ The following figure shows a functional block design of the MicroBlaze core.
 
 ![_page_83_Figure_6](ug898-vivado-embedded-design-2020-1/_page_83_Figure_6.jpeg)
 
-*Figure 66:* **Block Design of MicroBlaze Core**
+_Figure 66:_ **Block Design of MicroBlaze Core**
 
 The MicroBlaze processor is highly configurable: you can select a specific set of features required by your design. The fixed feature set of the processor includes:
 
 - Thirty-two 32-bit or 64-bit general purpose registers
-<span id="page-84-0"/>![_page_84_Picture_1](ug898-vivado-embedded-design-2020-1/_page_84_Picture_1.jpeg)
+  <span id="page-84-0"/>![_page_84_Picture_1](ug898-vivado-embedded-design-2020-1/_page_84_Picture_1.jpeg)
 
 - 32-bit instruction word with three operands and two addressing modes
 - 32-bit address bus, extensible to 64-bits
@@ -1662,13 +1668,13 @@ The MicroBlaze processor is highly configurable: you can select a specific set o
 
 In addition to these fixed features, the MicroBlaze processor has parameterized values that allow selective enabling of additional functionality.
 
-**RECOMMENDED:** *Older (deprecated) versions of MicroBlaze support a subset of the optional features described in this manual. Only the latest (preferred) version of MicroBlaze (v11.0) supports all options. Xilinx recommends that new designs use the latest preferred version of the MicroBlaze processor.*
+**RECOMMENDED:** _Older (deprecated) versions of MicroBlaze support a subset of the optional features described in this manual. Only the latest (preferred) version of MicroBlaze (v11.0) supports all options. Xilinx recommends that new designs use the latest preferred version of the MicroBlaze processor._
 
-See the *MicroBlaze Processor Reference Guide* ([UG984)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug984-vivado-microblaze-ref.pdf) for more information.
+See the _MicroBlaze Processor Reference Guide_ ([UG984)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug984-vivado-microblaze-ref.pdf) for more information.
 
 MicroBlaze can be implemented either as a 32-bit processor or a 64-bit processor, depending on user requirements. In general, Xilinx recommends that you select the 32-bit processor implementation unless specific requirements cannot be met. The 64-bit processor extends general-purpose registers to 64 bits, provides additional instructions to handle 64-bit data, and can transparently address instructions and data using up to a 64-bit address. In addition, the floating point unit (FPU) is extended to support double precision.
 
-Another useful document reference is the *Triple Modular Redundancy (TMR) LogiCORE IP Product Guide* [(PG268](PG268)), which provides soft error detection, correction and recovery for Xilinx devices. The guide describes the IP cores that are part of the solution, and explains typical use cases.
+Another useful document reference is the _Triple Modular Redundancy (TMR) LogiCORE IP Product Guide_ [(PG268](PG268)), which provides soft error detection, correction and recovery for Xilinx devices. The guide describes the IP cores that are part of the solution, and explains typical use cases.
 
 ## **Creating a MicroBlaze Processor Design**
 
@@ -1690,7 +1696,7 @@ A variety of IP are available in the Vivado IDE IP catalog to meet the needs of 
 The Block Design window opens, as shown in the following figure.
 
 - 3. Within the empty design, use either the **Add IP** button on the design canvas, or rightclick in the canvas, and select **Add IP**.
-A Search box opens to let you search for and select the MicroBlaze processor, as shown in the following figure.
+     A Search box opens to let you search for and select the MicroBlaze processor, as shown in the following figure.
 
 <span id="page-86-0"/>![_page_86_Picture_0](ug898-vivado-embedded-design-2020-1/_page_86_Picture_0.jpeg)
 
@@ -1698,11 +1704,12 @@ When you select the MicroBlaze IP, the Vivado IP integrator adds the IP to the d
 
 ![_page_86_Figure_4](ug898-vivado-embedded-design-2020-1/_page_86_Figure_4.jpeg)
 
-*Note***:** The Tcl command is as follows:
+\*Note**\*:** The Tcl command is as follows:
 
 create_bd_cell -type ip -vlnv xilinx.com:ip:microblaze:11.0 microblaze_0
 
 - 4. Double-click the MicroBlaze IP in the canvas to invoke the Re-customize IP process, which displays the Re-customize IP configuration page for the MicroBlaze processor, shown in the following figure.
+
 ## **Using the MicroBlaze Configuration Window**
 
 The following figure shows the Welcome page of the MicroBlaze configuration wizard.
@@ -1721,7 +1728,7 @@ The MicroBlaze Configuration wizard provides the following:
 - Tool tips for all configuration options to understand the effect of each option.
 - An **Advanced** button that provides a tabbed interface for direct access to all of the configuration options, see [MicroBlaze Configuration Wizard: Advanced Mode.](#page-107-0)
 
-**IMPORTANT!** *Interrupt & Reset and PVR options are only accessible through the Advanced mode.*
+**IMPORTANT!** _Interrupt & Reset and PVR options are only accessible through the Advanced mode._
 
 The MicroBlaze Configuration wizard includes the following pages which are shown depending on the options selected on the Welcome page:
 
@@ -1738,13 +1745,13 @@ The MicroBlaze Configuration wizard includes the following pages which are shown
 The left portion of the dialog box shows the relative values of the frequency, area, and performance for the current settings, BRAM, and DSP numbers:
 
 - **Frequency**: Estimated frequency percentage relative to the maximum achievable frequency with this architecture and speed grade, which gives an indication of the relative frequency that can be achieved with the current settings.
-*Note***:** This is an estimate based on a set of predefined benchmarks, which can deviate up to 30% from the actual value. Do not take this estimation as a guarantee that the system can reach a corresponding frequency.
+  \*Note**\*:** This is an estimate based on a set of predefined benchmarks, which can deviate up to 30% from the actual value. Do not take this estimation as a guarantee that the system can reach a corresponding frequency.
 
 - **Area**: Estimated area percentage in LUTs relative to the maximum area using this architecture, which gives an indication of the relative MicroBlaze area achievable with the current settings.
-*Note***:** This is an estimate, which can deviate up to 5% from the actual value. Do not take this estimation as a guarantee that the implemented area matches this value.
+  \*Note**\*:** This is an estimate, which can deviate up to 5% from the actual value. Do not take this estimation as a guarantee that the implemented area matches this value.
 
 - **Performance**: Indicates the relative MicroBlaze processor performance achievable with the current settings, relative to the maximum possible performance.
-*Note***:** This is an estimate based on a set of benchmarks, and actual performance can vary significantly depending on the user application.
+  \*Note**\*:** This is an estimate based on a set of benchmarks, and actual performance can vary significantly depending on the user application.
 
 - **BRAMs**: Total number of block RAMs used by the MicroBlaze processor. The instruction and data caches, and the branch target cache use block RAMs, as well as the memory management unit (MMU), which uses one block RAM in virtual or protected mode with 32-bit mode, and two with 64-bit mode.
 - **DSP48**: Total number of DSP48 used by the MicroBlaze processor. The integer multiplier, and the floating point unit (FPU) use this total value to implement float multiplication.
@@ -1777,9 +1784,9 @@ The following figure shows the **Predefined Configurations** in the Configuratio
 
 ![_page_90_Picture_0](ug898-vivado-embedded-design-2020-1/_page_90_Picture_0.jpeg)
 
-### *Figure 68:* **MicroBlaze Predefined Configuration Settings**
+### _Figure 68:_ **MicroBlaze Predefined Configuration Settings**
 
-### *Select Processor Implementation*
+### _Select Processor Implementation_
 
 Select 32-bit or 64-bit processor implementation. The 64-bit processor extends all registers to 64 bits, provides additional instructions to handle 64-bit data, and can address up to 4 EB instructions and data using up to a 64-bit address. The extended addressing is selected on the General tab.
 
@@ -1787,23 +1794,23 @@ The compiler automatically generates a 64-bit executable when 64-bit mode is sel
 
 ![_page_91_Picture_1](ug898-vivado-embedded-design-2020-1/_page_91_Picture_1.jpeg)
 
-### *General Settings*
+### _General Settings_
 
 If a pre-defined template is not used, you can select the options from the pages, which are available for fine-tuning the MicroBlaze processor, based on your design needs. As you position the mouse over these different options, a tooltip informs you what the particular option means. The following bullets detail these options.
 
 - **Select implementation optimization**: When set to:
-	- **PERFORMANCE**: Implementation is selected to optimize computational performance, using a five-stage pipeline.
-	- **AREA**: Implementation is selected to optimize area, using a three-stage pipeline with lower instruction throughput.
-	- **FREQUENCY**: Implementation is selected to optimize MicroBlaze frequency, using an eight-stage pipeline.
-- **RECOMMENDED:** *It is recommended to select AREA optimization on architectures with limited resources such as Artix 7 or Spartan 7 devices. Selecting FREQUENCY optimization is recommended in order to reach system frequency targets, particularly with cache-based external memory, MMU, and/or large LMB memory. However, if performance is critical, AREA or FREQUENCY optimization should not be selected, because some instructions require additional clock cycles to execute.*
+  - **PERFORMANCE**: Implementation is selected to optimize computational performance, using a five-stage pipeline.
+  - **AREA**: Implementation is selected to optimize area, using a three-stage pipeline with lower instruction throughput.
+  - **FREQUENCY**: Implementation is selected to optimize MicroBlaze frequency, using an eight-stage pipeline.
+- **RECOMMENDED:** _It is recommended to select AREA optimization on architectures with limited resources such as Artix 7 or Spartan 7 devices. Selecting FREQUENCY optimization is recommended in order to reach system frequency targets, particularly with cache-based external memory, MMU, and/or large LMB memory. However, if performance is critical, AREA or FREQUENCY optimization should not be selected, because some instructions require additional clock cycles to execute._
 
-*Note***:** You cannot use the Memory Management Unit (MMU), Branch Target Cache, Instruction Cache Streams, Instruction Cache Victims, Data Cache Victims, and AXI Coherency Extension (ACE) with area optimization.
+\*Note**\*:** You cannot use the Memory Management Unit (MMU), Branch Target Cache, Instruction Cache Streams, Instruction Cache Victims, Data Cache Victims, and AXI Coherency Extension (ACE) with area optimization.
 
 - **Enable MicroBlaze Debug Module Interface**: Enable debug to be able to download and debug programs using Xilinx System Debugger (XSDB).
-**RECOMMENDED:** *Unless area resources are very critical, it is recommended that debugging be always enabled.*
+  **RECOMMENDED:** _Unless area resources are very critical, it is recommended that debugging be always enabled._
 
 - **Use Instruction and Data Caches**: You can use MicroBlaze with an optional instruction cache for improved performance when executing code that resides outside the LMB address range.
-The instruction cache has the following features:
+  The instruction cache has the following features:
 
 - Direct mapped (1-way associative)
 - User selectable cacheable memory address range
@@ -1825,15 +1832,15 @@ Activating caches significantly improves performance when using external memory,
 - **Enable Exceptions**: Enables exceptions when using an operating system with exception support, or when explicitly adding exception handlers in a standalone program.
 - **Use Memory Management**: Enables Memory Management if planning to use an operating system - such as Linux -with support for virtual memory of memory protection.
 
-*Note***:** When you enable area optimized MicroBlaze or stack protection, the Memory Management Unit is not available.
+\*Note**\*:** When you enable area optimized MicroBlaze or stack protection, the Memory Management Unit is not available.
 
 - **Enable Discrete Ports**: Enables discrete ports on the MicroBlaze instance, which is useful for:
-	- Generating software breaks (Ext_BRK, Ext_NM_BRK)
-	- Managing processor sleep and wakeup (Sleep, Hibernate, Suspend, Wakeup, Dbg_Wakeup)
-	- Handling debug events (Debug_Stop, MB_Halted)
-	- Signaling error when using fault tolerance (MB_Error)
-	- Pausing the processor (Pause, Pause_Ack, Dbg_Continue)
-	- Setting reset mode (Reset_Mode)
+  - Generating software breaks (Ext_BRK, Ext_NM_BRK)
+  - Managing processor sleep and wakeup (Sleep, Hibernate, Suspend, Wakeup, Dbg_Wakeup)
+  - Handling debug events (Debug_Stop, MB_Halted)
+  - Signaling error when using fault tolerance (MB_Error)
+  - Pausing the processor (Pause, Pause_Ack, Dbg_Continue)
+  - Setting reset mode (Reset_Mode)
 
 ## **MicroBlaze Configuration Wizard: General Page**
 
@@ -1841,9 +1848,9 @@ The following figure shows the General page of the MicroBlaze Configuration wiza
 
 ![_page_93_Picture_0](ug898-vivado-embedded-design-2020-1/_page_93_Picture_0.jpeg)
 
-### *Figure 69:* **General Page of the MicroBlaze Configuration Wizard**
+### _Figure 69:_ **General Page of the MicroBlaze Configuration Wizard**
 
-### *Instructions*
+### _Instructions_
 
 - **Enable Barrel Shifter**: Enables a hardware barrel shifter in MicroBlaze. This parameter enables the instructions bsrl, bsra, bsll, bsrli, bsrai, bslli, bsifi, and bsefi. With the 64 bit processor implementation the corresponding long instructions are also enabled. Enabling the barrel shifter can dramatically improve the performance of an application, but increases the size of the processor. The compiler uses the barrel shift instructions automatically if this parameter is enabled.
 - **Enable Floating Point Unit**: Enables a floating point unit (FPU) based on the IEEE-754 standard. Single-precision is available with the 32-bit processor implementation, and doubleprecision is added with the 64-bit implementation. Using the FPU significantly improves the floating point performance of the application and significantly increases the size of MicroBlaze.
@@ -1851,7 +1858,7 @@ The following figure shows the General page of the MicroBlaze Configuration wiza
 Setting this parameter to BASIC enables add, subtract, multiply, divide and compare instructions. Setting it to EXTENDED also enables convert and square-root instructions. The compiler automatically uses the FPU instructions corresponding to setting of this parameter.
 
 - **Enable Integer Multiplier**: Enables a hardware integer multiplier in MicroBlaze. This parameter enables the instructions mul and muli when set to MUL32.
-![_page_94_Picture_1](ug898-vivado-embedded-design-2020-1/_page_94_Picture_1.jpeg)
+  ![_page_94_Picture_1](ug898-vivado-embedded-design-2020-1/_page_94_Picture_1.jpeg)
 
 When set to MUL64, this enables the additional instructions: mulh, mulhu, and mulhsu for 64-bit multiplication. This parameter can be set to NONE to free up DSP48 primitives in the device for other uses. Setting this parameter to NONE has a minor effect on the area of the MicroBlaze processor. When this parameter is enabled, the compiler uses the mul instructions automatically.
 
@@ -1876,47 +1883,48 @@ The instructions are also extended with variants that provide:
 ![_page_95_Picture_1](ug898-vivado-embedded-design-2020-1/_page_95_Picture_1.jpeg)
 
 - get and getd instructions that generate a stream exception if the control bit is not set
-![_page_95_Picture_3](ug898-vivado-embedded-design-2020-1/_page_95_Picture_3.jpeg)
+  ![_page_95_Picture_3](ug898-vivado-embedded-design-2020-1/_page_95_Picture_3.jpeg)
 
-**IMPORTANT!** *The extended stream instructions must be enabled to use these additional instructions, and at least one stream link must be selected. The stream exception must be enabled to use instructions that generate stream exceptions.*
+**IMPORTANT!** _The extended stream instructions must be enabled to use these additional instructions, and at least one stream link must be selected. The stream exception must be enabled to use instructions that generate stream exceptions._
 
 - **Select Extended Addressing**: Set the memory addressing capability. With the 32-bit processor implementation, this enables additional load/store instructions to be able to access a larger address space than 4GB (32-bit address). With the 64-bit processor implementation, the extended address is handled by normal load/store instructions. The data side LMB and AXI bus addresses are extended to the number of address bits corresponding to the selected memory size. The available choices are:
-	- **NONE** (32-bit address, no additional instructions)
-	- **64GB** (36-bit address)
-	- **1TB** (40-bit address)
-	- **16TB** (44-bit address)
-	- **256TB** (48-bit address)
-	- **16EB** (64-bit address)
-	- **4PB** (52-bit address)
+  - **NONE** (32-bit address, no additional instructions)
+  - **64GB** (36-bit address)
+  - **1TB** (40-bit address)
+  - **16TB** (44-bit address)
+  - **256TB** (48-bit address)
+  - **16EB** (64-bit address)
+  - **4PB** (52-bit address)
 
-For more information, including software usage and limitations, see the *MicroBlaze Processor Reference Guide* [(UG984](UG984)).
+For more information, including software usage and limitations, see the _MicroBlaze Processor Reference Guide_ [(UG984](UG984)).
 
-### *Optimization*
+### _Optimization_
 
 - **Select implementation optimization**: This option is the same as in the General Settings options.
 - **Enable Branch Target Cache**: When set, implements the branch target, which improves branch performance by predicting conditional branches and caching branch targets.
 
-**TIP:** *The Enable Branch Target Cache option is not enabled when Select implementation optimization is set to AREA on the [MicroBlaze Configuration Wizard: Welcome Page .](#page-89-0) Conversely, enabling Branch Target Cache disables the Area option in Select implementation optimization.*
+**TIP:** _The Enable Branch Target Cache option is not enabled when Select implementation optimization is set to AREA on the [MicroBlaze Configuration Wizard: Welcome Page .](#page-89-0) Conversely, enabling Branch Target Cache disables the Area option in Select implementation optimization._
 
 - **Branch Target Cache Size**: Specify the size of the cache for branch targets.
-### *Fault Tolerance*
+
+### _Fault Tolerance_
 
 - **Auto/Manual**: Determines if the Vivado tool will automatically enable fault tolerance, or if you will specify it manually.
-<span id="page-96-0"/>![_page_96_Picture_1](ug898-vivado-embedded-design-2020-1/_page_96_Picture_1.jpeg)
+  <span id="page-96-0"/>![_page_96_Picture_1](ug898-vivado-embedded-design-2020-1/_page_96_Picture_1.jpeg)
 
 - **Enable Fault Tolerance Support**: When enabled, MicroBlaze protects internal block RAM with parity, and supports error correcting codes (ECC) in LMB block RAM, including exception handling of ECC errors. This prevents a bit flip in block RAM from affecting the processor function.
-	- If this value is auto-computed (by not overriding it), fault tolerance is automatically enabled in MicroBlaze when ECC is enabled in connected LMB BRAM controllers.
-	- If fault tolerance is explicitly enabled, the IP integrator tool enables ECC automatically in connected LMB BRAM Controllers.
-	- If fault tolerance is explicitly disabled, ECC in connected LMB BRAM controllers is not affected.
+  - If this value is auto-computed (by not overriding it), fault tolerance is automatically enabled in MicroBlaze when ECC is enabled in connected LMB BRAM controllers.
+  - If fault tolerance is explicitly enabled, the IP integrator tool enables ECC automatically in connected LMB BRAM Controllers.
+  - If fault tolerance is explicitly disabled, ECC in connected LMB BRAM controllers is not affected.
 
 ## **MicroBlaze Configuration Wizard: Cache Page**
 
 The following figure shows the Cache options page for the MicroBlaze configuration.
 
-### *Figure 70:* **Cache Options Page of the MicroBlaze Configuration Wizard**
+### _Figure 70:_ **Cache Options Page of the MicroBlaze Configuration Wizard**
 
 - **Enable Instruction Cache**: Uses this cache only when it is also enabled in software by setting the instruction cache enable (ICE) bit in the machine status register (MSR).
-The Instruction Cache configurable options are:
+  The Instruction Cache configurable options are:
 
 - **Size in Bytes**: Specifies the size of the instruction cache if C_USE_ICACHE is enabled. Not all architectures permit all sizes.
 - **Line Length**: Select between 4, 8, or 16 word cache line length for cache miss-transfers from external instruction memory.
@@ -1943,17 +1951,17 @@ The two wide settings require that the cache size is at least 8 KB, 16KB, or 32K
 This setting is not available with area optimization, AXI Coherency Extension (ACE), or when you enable fault tolerance.
 
 - **Number of Streams**: Specifies the number of stream buffers used by the instruction cache. A stream buffer is used to speculatively pre-fetch instructions, before the processor requests them. This often improves performance, because the processor spends less time waiting for instruction to be fetched from memory.
-To be able to use instruction cache streams, do not enable area optimization or AXI Coherency Extension (ACE).
+  To be able to use instruction cache streams, do not enable area optimization or AXI Coherency Extension (ACE).
 
 ![_page_98_Picture_1](ug898-vivado-embedded-design-2020-1/_page_98_Picture_1.jpeg)
 
 - **Number of Victims**: Specifies the number of instruction cache victims to save. A victim is a cache line that is evicted from the cache. If no victims are saved, all evicted lines must be read from memory again, when they are needed. By saving the most recent lines, they can be fetched much faster, thus improving performance.
-**RECOMMENDED:** *It is possible to save 2, 4, or 8 cache lines. The more cache lines that are saved, the better performance becomes. The recommended value is 8 lines.*
+  **RECOMMENDED:** _It is possible to save 2, 4, or 8 cache lines. The more cache lines that are saved, the better performance becomes. The recommended value is 8 lines._
 
-> *Note***:** To be able to use instruction cache victims, do not enable area optimization or AXI Coherency Extension (ACE).
+> \*Note**\*:** To be able to use instruction cache victims, do not enable area optimization or AXI Coherency Extension (ACE).
 
 - **Enable Data Cache**: Uses this cache only when it is also enabled in software by setting the data cache enable (DCE) bit in the machine status register (MSR).
-Data Cache Features:
+  Data Cache Features:
 
 - **Size in Bytes**: Specifies the size of the data cache if **C_USE_DCACHE** is enabled. Not all architectures permit all sizes.
 - **Line Length**: Select between **4**, **8**, or **16** word cache line length for cache miss-transfers from external memory.
@@ -1968,26 +1976,26 @@ When enabled, an external memory controller must provide only a cache interface 
 
 - **Use Distributed RAM for Tags**: Uses the data cache tags to hold the address and a valid bit for each cache line. When enabled, the data cache tags are stored in Distributed RAM instead of block RAM. This saves block RAM, and can increase the maximum frequency.
 - **Data Width**: Specifies the data cache bus width when using AXI Interconnect. The width can be set to:
-	- **32-bit**: Bursts are used to transfer cache lines for 32-bit words depending on the cache line length
-	- **Full Cache line**: A single transfer is performed for each cache line, with data width 128, 256, or 512 bits depending on cache line length
+  - **32-bit**: Bursts are used to transfer cache lines for 32-bit words depending on the cache line length
+  - **Full Cache line**: A single transfer is performed for each cache line, with data width 128, 256, or 512 bits depending on cache line length
 
 <span id="page-99-0"/>![_page_99_Picture_1](ug898-vivado-embedded-design-2020-1/_page_99_Picture_1.jpeg)
 
 - **512-bit**: Performs a single transfer, but uses only 128 or 256 bits, with 4 or 8 word cache line lengths
-The two wide settings require that the cache size is at least 8 KB, 16KB, or 32KB depending upon cache line length. To reduce the AXI Interconnect size, this setting must match the interconnect data width. In most cases, you can obtain the best performance with the wide settings.
+  The two wide settings require that the cache size is at least 8 KB, 16KB, or 32KB depending upon cache line length. To reduce the AXI Interconnect size, this setting must match the interconnect data width. In most cases, you can obtain the best performance with the wide settings.
 
-*Note***:** This setting is not available with area optimization, AXI Coherency Extension (ACE), or when you enable fault tolerance.
+\*Note**\*:** This setting is not available with area optimization, AXI Coherency Extension (ACE), or when you enable fault tolerance.
 
 - **Number of Streams**: Specifies the number of stream buffers used by the instruction cache. A stream buffer is used to speculatively pre-fetch instructions, before the processor requests them. This often improves performance, because the processor spends less time waiting for instuctions to be fetched from memory.
-To be able to use instruction cache streams, do not enable area optimization for AXI Coherency Extension (ACE).
+  To be able to use instruction cache streams, do not enable area optimization for AXI Coherency Extension (ACE).
 
 - **Enable Write-back Storage Policy**: This parameter enables use of a write-back data storage policy. When this policy is in effect, the data cache only writes data to memory when necessary, which improves performance in most cases. With write-back enabled, data is stored by writing an entire cache line. Using write-back also requires that the cache is flushed by software when appropriate, to ensure that data is available in memory; for example, when using direct memory access (DMA). When not enabled, a write-through policy is used, which always writes data to memory immediately.
-**TIP:** *When the MMU is enabled, setting this parameter allows individual selection of storage policy for each TLB entry.*
+  **TIP:** _When the MMU is enabled, setting this parameter allows individual selection of storage policy for each TLB entry._
 
 - **Number of Victims**: Specifies the number of data cache victims to save. A victim is a cache line that is evicted from the cache. If no victims are saved, all evicted lines must be read from memory again, when they are needed. By saving the most recent lines, they can be fetched much faster, thus improving performance.
-- **RECOMMENDED:** *It is possible to save 2, 4, or 8 cache lines. The more cache lines that are saved, the better performance becomes. The recommended value is 8 lines.*
+- **RECOMMENDED:** _It is possible to save 2, 4, or 8 cache lines. The more cache lines that are saved, the better performance becomes. The recommended value is 8 lines._
 
-*Note***:** To be able to use data cache victims, do not enable area optimization or AXI Coherency Extension (ACE).
+\*Note**\*:** To be able to use data cache victims, do not enable area optimization or AXI Coherency Extension (ACE).
 
 ## **MicroBlaze Configuration Wizard: MMU Page**
 
@@ -1997,9 +2005,9 @@ The following figure shows the MMU page of the MicroBlaze Configuration.
 
 ![_page_100_Picture_0](ug898-vivado-embedded-design-2020-1/_page_100_Picture_0.jpeg)
 
-### *Figure 71:* **MicroBlaze Configuration Wizard MMU Page**
+### _Figure 71:_ **MicroBlaze Configuration Wizard MMU Page**
 
-### *Memory Management*
+### _Memory Management_
 
 The Memory Management field specifies the implementation of the memory management unit (MMU).
 
@@ -2014,31 +2022,31 @@ When USERMODE is set, it enables the Privileged Instruction exception. When PROT
 - **Data Shadow Translation Look-Aside Buffer Size**: Defines the size of the instruction shadow translation look-aside buffer (TLB). This TLB caches data address translation information, to improve performance of the translation. The selection is a trade-off between smaller size and better performance: the default value is 4.
 - **Instruction Shadow Translation Look-Aside Buffer Size**: Defines the size of the instruction shadow translation look-aside buffer (TLB). This TLB caches instruction address translation information to improve performance of the translation. The selection is a trade-off between smaller size and better performance: the default value is 2.
 - **Enable Access to Memory Management Special Registers**: Enables access to the memory management special register using the MFS and MTS instructions:
-	- Minimal (0) only allows writing TLBLO, TLBHI, and TLBX.
-	- Read (1) adds reading to TLBLO, TLBHI, TLBX, PID, and ZPR.
-	- Write (2) allows writing all registers, and reading TLBX.
+  - Minimal (0) only allows writing TLBLO, TLBHI, and TLBX.
+  - Read (1) adds reading to TLBLO, TLBHI, TLBX, PID, and ZPR.
+  - Write (2) allows writing all registers, and reading TLBX.
 
 <span id="page-101-0"/>![_page_101_Picture_1](ug898-vivado-embedded-design-2020-1/_page_101_Picture_1.jpeg)
 
 - Full (3) adds reading of TLBLO, TLBHI, TLBX, PID, and ZPR.
-In many cases, it is not necessary for the software to have full read access. For example, this is the case for Linux memory management code. It is then safe to set access to **Write**, to save area. When using static memory protection, access can be set to **Minimal**, because the software then has no need to use TLBSX, PID, and ZPR.
+  In many cases, it is not necessary for the software to have full read access. For example, this is the case for Linux memory management code. It is then safe to set access to **Write**, to save area. When using static memory protection, access can be set to **Minimal**, because the software then has no need to use TLBSX, PID, and ZPR.
 
 - **Number of Memory Protection Zones**: Specifies the number of memory protection zones to implement. In many cases memory management software does not use all available zones. For example, the Linux memory management code only uses two zones. In this case, it is safe to reduce the number of implemented zones, to save area.
 - **Privileged Instructions**: Specifies which instructions to allow in **User Mode**.
-	- **Full Protection** (0): Ensures full protection between processes.
-	- **Allow Stream Instructions** (1): Makes it possible to use AXI4-Stream instructions in **User Mode**.
-	- **Allow Extended Address Instruction** (2): Makes it possible to use extended load/store instructions when available.
-	- **Allow Both** (3): Allows both types of instructions.
+  - **Full Protection** (0): Ensures full protection between processes.
+  - **Allow Stream Instructions** (1): Makes it possible to use AXI4-Stream instructions in **User Mode**.
+  - **Allow Extended Address Instruction** (2): Makes it possible to use extended load/store instructions when available.
+  - **Allow Both** (3): Allows both types of instructions.
 
-**CAUTION!** *It is strongly discouraged to change this setting from Full Protection, unless it is necessary for performance reasons.*
+**CAUTION!** _It is strongly discouraged to change this setting from Full Protection, unless it is necessary for performance reasons._
 
 ## **MicroBlaze Configuration Wizard: Debug Page**
 
-### *Figure 72:* **MicroBlaze Configuration Wizard Debug Page**
+### _Figure 72:_ **MicroBlaze Configuration Wizard Debug Page**
 
 ![_page_102_Picture_1](ug898-vivado-embedded-design-2020-1/_page_102_Picture_1.jpeg)
 
-### *Debug Options*
+### _Debug Options_
 
 ### **MicroBlaze Debug Module Interface**
 
@@ -2048,7 +2056,7 @@ In many cases, it is not necessary for the software to have full read access. Fo
 
 ### **Hardware Breakpoints**
 
-**IMPORTANT!** *The following options are only applied if C_DEBUG_ENABLED is on. The MicroBlaze processor takes a noticeable frequency hit as the numbers are increased.*
+**IMPORTANT!** _The following options are only applied if C_DEBUG_ENABLED is on. The MicroBlaze processor takes a noticeable frequency hit as the numbers are increased._
 
 - **Number of PC Breakpoints:** Specifies the number of program counter (PC) hardware breakpoints Xilinx System Debugger (XSDB) can set.
 - **Number of Write Address Watchpoints:** Specifies the number of write address watchpoints XSDB can set.
@@ -2056,19 +2064,20 @@ In many cases, it is not necessary for the software to have full read access. Fo
 
 **Number of PC BreakpointsNumber of Read Address Watchpoints**
 
-- **RECOMMENDED:** *It is recommended that these two options be set to 0 if you are not using watchpoints for debugging.*
+- **RECOMMENDED:** _It is recommended that these two options be set to 0 if you are not using watchpoints for debugging._
+
 ### **Interface**
 
 This option is only available when using Advanced Mode.
 
 - **MicroBlaze Debug Connection**: Select the type of interface for connecting the MicroBlaze Debug Module (MDM).
-	- **SERIAL** is the default JTAG interface, which is generally recommended and uses the least amount of resources.
-	- **PARALLEL** provides synchronous parallel access to MicroBlaze debug registers, with better performance and timing.
-	- **AXI** is a subset of PARALLEL, providing an AXI4-Lite interface that can be connected through AXI register slices or AXI clock converters to further improve timing.
+  - **SERIAL** is the default JTAG interface, which is generally recommended and uses the least amount of resources.
+  - **PARALLEL** provides synchronous parallel access to MicroBlaze debug registers, with better performance and timing.
+  - **AXI** is a subset of PARALLEL, providing an AXI4-Lite interface that can be connected through AXI register slices or AXI clock converters to further improve timing.
 
 <span id="page-103-0"/>![_page_103_Picture_1](ug898-vivado-embedded-design-2020-1/_page_103_Picture_1.jpeg)
 
-### *Performance Monitoring*
+### _Performance Monitoring_
 
 With extended debugging, MicroBlaze provides the following performance monitoring counters to count various events and to measure latency during program execution:
 
@@ -2078,13 +2087,13 @@ With extended debugging, MicroBlaze provides the following performance monitorin
 
 With the default configuration, the counter width is set to 32 bits and there are five event counters and one latency counter.
 
-### *Trace and Profiling*
+### _Trace and Profiling_
 
 With extended debugging, MicroBlaze provides program trace, storing information in the embedded trace buffer (ETB) to enable program execution tracing. Users can also toggle the **Auto** switch and select the **External Trace** check box, if desired.
 
 Use the parameter C_DEBUG_TRACE_SIZE to configure the size of the embedded trace buffer from 8KB to 128KB, or the external trace buffer from 32B to 8 KB.
 
-**RECOMMENDED:** *It is recommended to always keep the external trace buffer set to 8KB, to avoid buffer overflow.*
+**RECOMMENDED:** _It is recommended to always keep the external trace buffer set to 8KB, to avoid buffer overflow._
 
 By setting C_DEBUG_TRACE_SIZE to 0 (None), program trace is disabled.
 
@@ -2094,29 +2103,31 @@ Use the parameter C_DEBUG_PROFILE_SIZE to configure the size of the profiling bu
 
 ## **MicroBlaze Configuration Wizard: Buses Page**
 
-### *Local Memory Bus Interfaces*
+### _Local Memory Bus Interfaces_
 
 - **Enable Local Memory Bus Instruction Interface**: Enables LMB instruction interface. When this instruction is set as shown in [Other Interfaces,](#page-104-0) the Local Memory Bus (LMB) instruction interface is available.
-A typical MicroBlaze system uses this interface to provide fast local memory for instructions. Normally, it connects to an LMB bus using an LMB Bus Interface Controller to access a common block RAM.
+  A typical MicroBlaze system uses this interface to provide fast local memory for instructions. Normally, it connects to an LMB bus using an LMB Bus Interface Controller to access a common block RAM.
 
 <span id="page-104-0"/>![_page_104_Picture_1](ug898-vivado-embedded-design-2020-1/_page_104_Picture_1.jpeg)
 
 - **Enable Local Memory Bus Data Interface**: Enables LMB data interface. When this parameter is set, the local memory bus (LMB) data interface is available. A typical MicroBlaze system uses this interface to provide fast local memory for data and vectors. Normally, it connects to an LMB bus using an LMB Bus Interface Controller to access a common block RAM.
-## *AXI and ACE Interfaces*
+
+## _AXI and ACE Interfaces_
 
 - **Select Bus Interface**: When this parameter is set to **AXI**, then AXI is selected for both peripheral and cache access. When this parameter is set to **ACE**, then AXI is selected for peripheral access and ACE is selected for cache access, providing cache coherency support.
-*Note***:** To be able to use ACE, area optimization, write-back data cache, instruction cache streams, or victims cache data widths other than 32-bit must not be set. You must set **Use Cache for All Memory Accesses** for both caches.
+  \*Note**\*:** To be able to use ACE, area optimization, write-back data cache, instruction cache streams, or victims cache data widths other than 32-bit must not be set. You must set **Use Cache for All Memory Accesses** for both caches.
 
 - **Enable Peripheral AXI Interface Instruction Interface**: When this parameter is set, the peripheral AXI4-Lite instruction interface is available. In many cases, this interface is not needed, in particular if the Instruction Cache is enabled and C_ICACHE_ALWAYS_USED is set.
 - **Enable Peripheral AXI Data Interface**: When this parameter is set, the peripheral AXI data interface is available. This interface usually connects to peripheral I/O using AXI4-Lite, but it can be connected to memory also. If you enable exclusive access, the AXI4 protocol is used.
 
-## *Stream Interfaces*
+## _Stream Interfaces_
 
 - **Number of Stream Links**: Specifies the number of pairs of AXI4-Stream link interfaces. Each pair contains a master and a slave interface. The interface provides a unidirectional, point-topoint communication channel between MicroBlaze and a hardware accelerator or coprocessor. This is a low-latency interface, which provides access between the MicroBlaze register file and the FPGA fabric.
-### *Other Interfaces*
+
+### _Other Interfaces_
 
 - **Enable Trace Bus Interface**: When this parameter is set, the Trace bus interface is available. This interface is useful for debugging, execution statistics and performance analysis. In particular, connecting interface to a ChipScope Logic Analyzer (ILA) allows tracing program execution with clock cycle accuracy.
-The MicroBlaze Trace interface can be used to view the processor software execution in simulation and in hardware. It is sufficient to enable the interface without actually connecting it, to get access to the signals in simulation, and to add them to an ILA in hardware.
+  The MicroBlaze Trace interface can be used to view the processor software execution in simulation and in hardware. It is sufficient to enable the interface without actually connecting it, to get access to the signals in simulation, and to add them to an ILA in hardware.
 
 The waveform can be related to the assembler and source code by looking at the executable object dump. In the Vitis software platform this can be viewed by double-clicking on the generated ELF file. It is also possible to generate an object dump from the ELF file with interspersed source code using the mb-objdump command. The Trace_PC and Trace_Instruction signals correspond to the address and instruction in the object dump. Note that these, and most other signals, are only valid when Trace_Valid_Instr is set.
 
@@ -2126,23 +2137,23 @@ Memory access addresses are shown using the Trace_Data_Address signal, which is 
 
 The Trace_Exception_Kind signal, valid when Trace_Exception_Taken is set, indicates interrupts, breaks and exceptions. This can be useful to find error conditions or interrupt related issues.
 
-For a complete description of all the Trace bus interface signals, see Chapter 3, "Trace Interface Description" in *MicroBlaze Processor Reference Guide* [(UG984](UG984)).
+For a complete description of all the Trace bus interface signals, see Chapter 3, "Trace Interface Description" in _MicroBlaze Processor Reference Guide_ [(UG984](UG984)).
 
 - **Lockstep Interface**: When you enable lockstep support, two MicroBlaze cores run the same program in lockstep, and you can compare their outputs to detect errors.
-	- When set to NONE, no lockstep interfaces are enabled.
-	- When set to LOCKSTEP_MASTER, it enables the Lockstep_Master_Out and Lockstep_Out output ports.
-	- When set to LOCKSTEP_SLAVE, it does the following:
-		- Enables the Lockstep_Slave_In input port and Lockstep_Out output ports.
-		- Sets the C_LOCSTEP_SLAVE parameter to 1.
+  - When set to NONE, no lockstep interfaces are enabled.
+  - When set to LOCKSTEP_MASTER, it enables the Lockstep_Master_Out and Lockstep_Out output ports.
+  - When set to LOCKSTEP_SLAVE, it does the following:
+    - Enables the Lockstep_Slave_In input port and Lockstep_Out output ports.
+    - Sets the C_LOCSTEP_SLAVE parameter to 1.
 
 The slave processor is visible as a CPU, and can have private LMB memory.
 
-- **LOCKSTEP_HIDDEN_SLAVE** behaves the same way as LOCKSTEP_SLAVE, except that the slave processor is not visible as a CPU. This setting is recommended, *except* when using private LMB memory. When this option is enabled, additional options become available under the Local Memory Bus Interfaces and AXI and ACE Interfaces section as shown in [Other](#page-104-0) [Interfaces.](#page-104-0) These options are explained below.
-![_page_105_Picture_14](ug898-vivado-embedded-design-2020-1/_page_105_Picture_14.jpeg)
+- **LOCKSTEP_HIDDEN_SLAVE** behaves the same way as LOCKSTEP*SLAVE, except that the slave processor is not visible as a CPU. This setting is recommended, \_except* when using private LMB memory. When this option is enabled, additional options become available under the Local Memory Bus Interfaces and AXI and ACE Interfaces section as shown in [Other](#page-104-0) [Interfaces.](#page-104-0) These options are explained below.
+  ![_page_105_Picture_14](ug898-vivado-embedded-design-2020-1/_page_105_Picture_14.jpeg)
 
 ![_page_106_Picture_0](ug898-vivado-embedded-design-2020-1/_page_106_Picture_0.jpeg)
 
-### *Figure 73:* **MicroBlaze Configuration Wizard Buses Page**
+### _Figure 73:_ **MicroBlaze Configuration Wizard Buses Page**
 
 - **Use Monitor Interface for Local Memory Bus Instruction Interface**: Select Monitor Interface for LMB instruction interface. This can be used to simplify connection of LMB for a lockstep slave processor when private LMB memory is not used.
 - **Use Monitor Interface for Local Memory Bus Data Interface**: Select Monitor Interface for LMB data interface. This can be used to simplify connection of LMB for a lockstep slave processor when private LMB memory is not used.
@@ -2154,7 +2165,7 @@ The slave processor is visible as a CPU, and can have private LMB memory.
 There is also a monitor option for interrupt on the **Interrupt & Reset** tab:
 
 - **Use Monitor Interface for Interrupt:** Select Monitor Interface for the interrupt interface. This can be used to simplify connection of interrupt for a lockstep slave processor when a common interrupt source is used.
-<span id="page-107-0"/>![_page_107_Picture_1](ug898-vivado-embedded-design-2020-1/_page_107_Picture_1.jpeg)
+  <span id="page-107-0"/>![_page_107_Picture_1](ug898-vivado-embedded-design-2020-1/_page_107_Picture_1.jpeg)
 
 ## **MicroBlaze Configuration Wizard: Advanced Mode**
 
@@ -2172,30 +2183,30 @@ The tabbed interface of the Advanced mode provides access to each of the pages o
 
 In addition, the **Exception**, **Interrupt & Reset** and **PVR** tabs are only available through the Advanced mode interface.
 
-### *MicroBlaze Advanced Mode Exception Tab*
+### _MicroBlaze Advanced Mode Exception Tab_
 
 The following figure shows the MicroBlaze Exception options page.
 
 ![_page_108_Picture_0](ug898-vivado-embedded-design-2020-1/_page_108_Picture_0.jpeg)
 
-*Figure 75:* **Exception Options in the MicroBlaze Configuration Wizard**
+_Figure 75:_ **Exception Options in the MicroBlaze Configuration Wizard**
 
-**IMPORTANT!** *You must provide your own exception handler.*
+**IMPORTANT!** _You must provide your own exception handler._
 
-### *Math Exceptions*
+### _Math Exceptions_
 
 - **Enable Floating Point Unit Exceptions**: Enables exceptions generated by the floating point unit (FPU). The FPU throws exceptions for all of the IEEE standard conditions: underflow, overflow, divide-by-zero, and illegal operations. In addition, the MicroBlaze FPU throws a denormalized operand exception.
 - **Enable Integer Divide Exception**: Causes an exception if the divisor (rA) provided to the idiv or idivu instruction is zero, or if an overflow occurs for idiv.
 
-### *Bus Exceptions*
+### _Bus Exceptions_
 
 - **Enable Instruction-side AXI Exception**: Causes an exception if there is an error on the instruction-side AXI bus.
 - **Enable Data-side AXI Exception**: Causes an exception if there is an error on the data-side AXI bus.
 
-### *Other Exceptions*
+### _Other Exceptions_
 
 - **Enable Illegal Instruction Exception**: Causes an exception if the major opcode is invalid.
-![_page_109_Picture_1](ug898-vivado-embedded-design-2020-1/_page_109_Picture_1.jpeg)
+  ![_page_109_Picture_1](ug898-vivado-embedded-design-2020-1/_page_109_Picture_1.jpeg)
 
 - **Enable Unaligned Data Exception**: When enabled, the tools automatically insert software to handle unaligned accesses.
 - **Generated Illegal Instruction Exception for NULL Instructions**: MicroBlaze compiler does not generate, nor do Vitis libraries use the NULL instruction code (0x00000000). This code can only exist legally if it is hand-assembled. Executing a NULL instruction normally means that the processor has jumped outside the initialized instruction memory.
@@ -2203,20 +2214,21 @@ The following figure shows the MicroBlaze Exception options page.
 If C_OPCODE_0x0_ILLEGAL is set, MicroBlaze traps this condition; otherwise, it treats the command as a NOP. This setting is only available if you have enabled Illegal Instruction Exception.
 
 - **Enable Stream Exception**: Enables stream exception handling for Advanced eXtensible Interface (AXI) read accesses.
-![_page_109_Picture_6](ug898-vivado-embedded-design-2020-1/_page_109_Picture_6.jpeg)
+  ![_page_109_Picture_6](ug898-vivado-embedded-design-2020-1/_page_109_Picture_6.jpeg)
 
-**IMPORTANT!** *You must enable additional stream instructions to use stream exception handling.*
+**IMPORTANT!** _You must enable additional stream instructions to use stream exception handling._
 
 - **Enable Stack Protection**: Ensures that memory accesses using the stack pointer (R1) to ensure they are within the limits set by the stack low register (SLR) and stack high register (SHR). If the check fails with exceptions enabled, a stack protection violation exception occurs. The Xilinx System Debugger (XSDB) also reports if the check fails.
-### *MicroBlaze Advanced Mode Interrupt & Reset Tab*
+
+### _MicroBlaze Advanced Mode Interrupt & Reset Tab_
 
 [MicroBlaze Configuration Wizard: Advanced Mode](#page-107-0) shows the Interrupt & Reset tab of the MicroBlaze Configuration wizard.
 
 ### **Interrupt**
 
 - **Sense Interrupt on Edge vs. Level (Auto)**: Specifies whether the MicroBlaze processor senses interrupts on edge or level.
-	- If this parameter is enabled, then MicroBlaze only detects an interrupt on the edge specified by C_EDGE_IS_POSITIVE.
-	- If this parameter is disabled, whenever the interrupt is high an interrupt will be triggered.
+  - If this parameter is enabled, then MicroBlaze only detects an interrupt on the edge specified by C_EDGE_IS_POSITIVE.
+  - If this parameter is disabled, whenever the interrupt is high an interrupt will be triggered.
 
 If an interrupt is generated and handled while the interrupt input remains high, another interrupt will be generated.
 
@@ -2226,7 +2238,7 @@ If an interrupt is generated and handled while the interrupt input remains high,
 ### **Reset**
 
 - **Specify MSR Reset Value**: Specify reset value for select MSR bits.
-	- Setting ICE (=0x0020) enables instruction cache at reset.
+  - Setting ICE (=0x0020) enables instruction cache at reset.
 
 ![_page_110_Picture_0](ug898-vivado-embedded-design-2020-1/_page_110_Picture_0.jpeg)
 
@@ -2236,23 +2248,24 @@ If an interrupt is generated and handled while the interrupt input remains high,
 - Setting BIP (=0x0008) sets break in progress at reset.
 - Setting IE (=0x0002) enables interrupts at reset.
 
-**TIP:** *Enabling caches at reset will allow execution to start immediately from external memory and can thus be used to reduce or eliminate the need for LMB memory.*
+**TIP:** _Enabling caches at reset will allow execution to start immediately from external memory and can thus be used to reduce or eliminate the need for LMB memory._
 
 #### **Vectors**
 
-- **Vector Base Address**: Change the base address used for MicroBlaze vectors. This affects the vectors for Reset, User Vector, Interrupt, Break, and Hardware Exception. See the *MicroBlaze Processor Reference Guide* [(UG984](UG984)) for more information. Normally the base address is 0x00000000 in Local Memory, but if this address is used for other purposes, this parameter allows the vectors to be moved to another address. The 7 least significant bits (LSBs) in the address must be zero.
-### *MicroBlaze Advanced Mode PVR Tab*
+- **Vector Base Address**: Change the base address used for MicroBlaze vectors. This affects the vectors for Reset, User Vector, Interrupt, Break, and Hardware Exception. See the _MicroBlaze Processor Reference Guide_ [(UG984](UG984)) for more information. Normally the base address is 0x00000000 in Local Memory, but if this address is used for other purposes, this parameter allows the vectors to be moved to another address. The 7 least significant bits (LSBs) in the address must be zero.
 
-The following figure shows the PVR tab of the MicroBlaze Configuration wizard. See the *MicroBlaze Processor Reference Guide* ([UG984)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug984-vivado-microblaze-ref.pdf) for more information on Processor Version Register (PVR).
+### _MicroBlaze Advanced Mode PVR Tab_
 
-*Figure 76:* **MicroBlaze Configuration Wizard PVR Page**
+The following figure shows the PVR tab of the MicroBlaze Configuration wizard. See the _MicroBlaze Processor Reference Guide_ ([UG984)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug984-vivado-microblaze-ref.pdf) for more information on Processor Version Register (PVR).
+
+_Figure 76:_ **MicroBlaze Configuration Wizard PVR Page**
 
 ### **Processor Version Registers**
 
 - **Specifies Processor Version Register**: PVR options are, as follows:
-	- **None** (0): The default, disables the PVR.
-	- **Basic** (1): Enables only the first PVR.
-	- **Full** (2): Enables all PVRs.
+  - **None** (0): The default, disables the PVR.
+  - **Basic** (1): Enables only the first PVR.
+  - **Full** (2): Enables all PVRs.
 
 <span id="page-111-0"/>![_page_111_Picture_1](ug898-vivado-embedded-design-2020-1/_page_111_Picture_1.jpeg)
 
@@ -2268,37 +2281,37 @@ With basic debugging, cross trigger support is provided by two signals: DBG_STOP
 
 The output is cleared when MicroBlaze execution is resumed by an XSDB command.
 
-**IMPORTANT!** *The* DBG_STOP *and* MB_Halted *pins are hidden. To see those pins, you must enable the Enable Discrete Ports option on the Welcome page of the MicroBlaze Configuration dialog box, as shown in the following figure.*
+**IMPORTANT!** _The_ DBG*STOP \_and* MB*Halted \_pins are hidden. To see those pins, you must enable the Enable Discrete Ports option on the Welcome page of the MicroBlaze Configuration dialog box, as shown in the following figure.*
 
 You can use the MB_Halted signal to trigger an Integrated Logic Analyzer (ILA), or halt other MicroBlaze cores in a multiprocessor system by connecting the signal to their DBG_STOP inputs. The following figure shows the discrete port and the Enable Discrete Ports check box.
 
 ![_page_112_Picture_0](ug898-vivado-embedded-design-2020-1/_page_112_Picture_0.jpeg)
 
-*Figure 77:* **Enable Discrete Ports Option**
+_Figure 77:_ **Enable Discrete Ports Option**
 
-With extended debugging, cross trigger support is available in conjunction with the MDM. The MDM provides programmable cross triggering between all connected processors, as well as external trigger inputs and outputs. For details, see the *MicroBlaze Debug Module (MDM) LogiCORE IP Product Guide* [(PG115](PG115)).
+With extended debugging, cross trigger support is available in conjunction with the MDM. The MDM provides programmable cross triggering between all connected processors, as well as external trigger inputs and outputs. For details, see the _MicroBlaze Debug Module (MDM) LogiCORE IP Product Guide_ [(PG115](PG115)).
 
 To enable extended debug, set the MicroBlaze Debug Module Interface to EXTENDED in the Debug Page of the MicroBlaze Configuration Wizard as shown in the following figure.
 
 MicroBlaze can handle up to eight cross trigger actions. Cross trigger actions are generated by the corresponding MDM cross trigger outputs, connected using the Debug bus, shown in the following figure.
 
-*Figure 78:* **Enable EXTENDED Debug for MicroBlaze**
+_Figure 78:_ **Enable EXTENDED Debug for MicroBlaze**
 
 ![_page_113_Picture_0](ug898-vivado-embedded-design-2020-1/_page_113_Picture_0.jpeg)
 
 You can also set the Extended Debug option when running Block Automation for the MicroBlaze processor, as shown in the following figure.
 
-#### *Figure 79:* **Extended Debug Option**
+#### _Figure 79:_ **Extended Debug Option**
 
 Next, in the MicroBlaze Debug Module (MDM) configuration dialog box, the Enable Cross Trigger check box is enabled, as highlighted in the following figure.
 
 ![_page_114_Picture_0](ug898-vivado-embedded-design-2020-1/_page_114_Picture_0.jpeg)
 
-### *Figure 80:* **Enable Cross Trigger Check Box in MDM**
+### _Figure 80:_ **Enable Cross Trigger Check Box in MDM**
 
 You can also select up to four external trigger inputs and external trigger outputs. When enabled, the block design updates to show the MDM details, as shown in the following figure.
 
-### *Figure 81:* **MDM in Block Design After Enabling Cross Trigger**
+### _Figure 81:_ **MDM in Block Design After Enabling Cross Trigger**
 
 ![_page_114_Figure_6](ug898-vivado-embedded-design-2020-1/_page_114_Figure_6.jpeg)
 
@@ -2306,7 +2319,7 @@ Next, run Connection Automation, shown in the following figure, to connect the c
 
 <span id="page-115-0"/>![_page_115_Picture_1](ug898-vivado-embedded-design-2020-1/_page_115_Picture_1.jpeg)
 
-*Figure 82:* **Connecting the TRIG_IN_0 Interface Pin to an ILA**
+_Figure 82:_ **Connecting the TRIG_IN_0 Interface Pin to an ILA**
 
 Leaving the settings of **Auto**, as shown in the following figure, on both TRIG_IN_0/ TRIG_OUT_0 in the Run Connection Automation dialog box, instantiates a new ILA and connects the TRIG_IN_0/TRIG_OUT_0 signal of the MDM to the corresponding pin of the System ILA.
 
@@ -2326,15 +2339,15 @@ The Vivado IP packager lets you and third party IP developers use the Vivado IDE
 
 When IP developers use the Vivado® Design Suite IP packaging flow, the IP user has a consistent experience whether using Xilinx IP, third-party IP, or customer-developed IP within the Vivado Design Suite.
 
-IP developers can use the IP packager feature to package IP files and associated data into a ZIP file. The IP user receives this generated ZIP file, installs the IP into the Vivado Design Suite IP catalog. The IP user then customizes the IP through parameter selections and generates an instance of the IP. See *Vivado Design Suite User Guide: Creating and Packaging Custom IP* ([UG1118)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1118-vivado-creating-packaging-custom-ip.pdf) for more information.
+IP developers can use the IP packager feature to package IP files and associated data into a ZIP file. The IP user receives this generated ZIP file, installs the IP into the Vivado Design Suite IP catalog. The IP user then customizes the IP through parameter selections and generates an instance of the IP. See _Vivado Design Suite User Guide: Creating and Packaging Custom IP_ ([UG1118)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1118-vivado-creating-packaging-custom-ip.pdf) for more information.
 
-**RECOMMENDED:** *To verify the proper packaging of the IP before handing it off to the IP user, Xilinx recommends that the IP developer run each IP module completely through the IP user flow to verify that the IP is ready for use.*
+**RECOMMENDED:** _To verify the proper packaging of the IP before handing it off to the IP user, Xilinx recommends that the IP developer run each IP module completely through the IP user flow to verify that the IP is ready for use._
 
 ## **Embedded IP Catalog**
 
 The Vivado IDE IP catalog is a unified repository that lets you search, review detailed information, and view associated documentation for the IP. After you add the third-party or customer IP to the Vivado Design Suite IP catalog, you can access the IP through the Vivado Design Suite flows. The following figure shows a portion of the Vivado IDE IP catalog.
 
-### *Figure 85:* **IP Catalog**
+### _Figure 85:_ **IP Catalog**
 
 <span id="page-117-0"/>![_page_117_Picture_1](ug898-vivado-embedded-design-2020-1/_page_117_Picture_1.jpeg)
 
@@ -2348,7 +2361,7 @@ In the IP integrator canvas, right-click and select **Add IP**. You can use two 
 
 The Block Automation feature is available when you instantiate a microprocessor in the block design of the IP integrator tool.
 
-*Note***:** The block design must specify a part or board that uses a specific processor to make that processor accessible through the IP catalog.
+\*Note**\*:** The block design must specify a part or board that uses a specific processor to make that processor accessible through the IP catalog.
 
 - 1. Click **Run Block Automation** to get assistance with putting together a simple MicroBlaze System.
 
@@ -2361,7 +2374,7 @@ The Run Block Automation dialog box lets you provide input about basic features 
 The MicroBlaze Preset option provides a convenient way of configuring the processor settings according to the particular use case: microcontroller, real-time, or application. If necessary, further configuration can be done in the MicroBlaze Configuration wizard.
 
 - 2. Select the required options and click **OK**.
-The Run Block Automation creates the following MicroBlaze system.
+     The Run Block Automation creates the following MicroBlaze system.
 
 ![_page_118_Figure_6](ug898-vivado-embedded-design-2020-1/_page_118_Figure_6.jpeg)
 
@@ -2375,7 +2388,7 @@ In the following figure, two IP, the GPIO and the UARTLite, are instantiated alo
 
 ![_page_119_Figure_5](ug898-vivado-embedded-design-2020-1/_page_119_Figure_5.jpeg)
 
-*Figure 86:* **Using Connection Automation Feature of IP Integrator**
+_Figure 86:_ **Using Connection Automation Feature of IP Integrator**
 
 When you click the **Run Connection Automation** link, the following dialog box, shown in the following figure, opens.
 
@@ -2398,7 +2411,7 @@ When you run connection automation on each of those available options, the block
 
 ![_page_121_Picture_1](ug898-vivado-embedded-design-2020-1/_page_121_Picture_1.jpeg)
 
-*Figure 88:* **Running Connection Automation for a Sample MicroBlaze Design**
+_Figure 88:_ **Running Connection Automation for a Sample MicroBlaze Design**
 
 ![_page_121_Figure_3](ug898-vivado-embedded-design-2020-1/_page_121_Figure_3.jpeg)
 
@@ -2424,9 +2437,9 @@ A constraint set is a set of XDC files that contain design constraints, which yo
 
 ![_page_122_Picture_1](ug898-vivado-embedded-design-2020-1/_page_122_Picture_1.jpeg)
 
-*Note***:** Without timing constraints, Vivado implementation makes no effort to assess or improve the performance of the design.
+\*Note**\*:** Without timing constraints, Vivado implementation makes no effort to assess or improve the performance of the design.
 
-**IMPORTANT!** *The Vivado Design Suite does not support UCF format. For information on migrating UCF constraints to XDC commands see the ISE to Vivado Design Suite Migration Guide [(UG911)](UG911)) for more information.*
+**IMPORTANT!** _The Vivado Design Suite does not support UCF format. For information on migrating UCF constraints to XDC commands see the ISE to Vivado Design Suite Migration Guide [(UG911)](UG911)) for more information._
 
 The options on how to use constraint sets, are, as follows:
 
@@ -2444,11 +2457,9 @@ Organizing design constraints into multiple constraint sets can help you do the 
 - Target different Xilinx FPGAs for the same project. Different physical and timing constraints could be necessary for different target parts.
 - Perform "what-if" design exploration. Using constraint sets to explore different scenarios for floorplanning and over-constraining the design.
 - Manage constraint changes. Override master constraints with local changes in a separate constraint file.
-- 
+- **TIP:** _A good way to validate the timing constraints is to run the_ report*timing_summary \_command on the synthesized design. Problematic constraints must be addressed before implementation.*
 
-**TIP:** *A good way to validate the timing constraints is to run the* report_timing_summary *command on the synthesized design. Problematic constraints must be addressed before implementation.*
-
-For more information on defining and working with constraints that affect placement and routing, see the *Vivado Design Suite User Guide: Using Constraints* ([UG903)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug903-vivado-using-constraints.pdf).
+For more information on defining and working with constraints that affect placement and routing, see the _Vivado Design Suite User Guide: Using Constraints_ ([UG903)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug903-vivado-using-constraints.pdf).
 
 ## **Taking the Design through Synthesis, Implementation, and Bitstream Generation**
 
@@ -2462,14 +2473,14 @@ See [Using the Vitis](#page-26-0) software platform for more information. In gen
 
 This action exports the necessary files needed for the Vitis software platform to understand the IP used in the design and also the memory mapping from the perspective of the processor. After a bitstream is generated and the design is exported, you can then download the device and run the software on the processor.
 
-**TIP:** *If you want to start software development before a bitstream is created, you can export the hardware definition after generating the design.*
+**TIP:** _If you want to start software development before a bitstream is created, you can export the hardware definition after generating the design._
 
 ### 1. Select **File → Export → Export Hardware**.
 
 This launches the Export Hardware dialog box, where you can choose the available export options, as shown in the following figure.
 
 - 2. After the hardware is exported, select **Tools → Launch Vitis** to launch the Vitis software platform.
-After you export the hardware definition and launch the Vitis software platform, you can start writing your software application. You can also perform debugging .
+     After you export the hardware definition and launch the Vitis software platform, you can start writing your software application. You can also perform debugging .
 
 Alternatively, you can import the software ELF file back into a Vivado IDE project, and integrate that file with an FPGA bitstream for further download and testing.
 
@@ -2483,7 +2494,7 @@ Multiple MicroBlaze processors can be included in a block design. The configurat
 
 Create a block design and instantiate two instances of MicroBlaze IP as shown. Note that the Run Block Automation link becomes active in the banner.
 
-### *Figure 89:* **Multiple MicroBlaze Instances in a Block Design**
+### _Figure 89:_ **Multiple MicroBlaze Instances in a Block Design**
 
 Click the **Run Block Automation** link to run block automation on both the MicroBlaze instances. Again, the options here varies on the design requirements.
 
@@ -2496,7 +2507,7 @@ This topology shows two independent Clocking Wizard IP for each MicroBlaze proce
 
 ![_page_125_Picture_0](ug898-vivado-embedded-design-2020-1/_page_125_Picture_0.jpeg)
 
-### *Figure 90:* **Block Automation Dialog Box for Dual MicroBlaze Design**
+### _Figure 90:_ **Block Automation Dialog Box for Dual MicroBlaze Design**
 
 The block design looks as shown in the following figure:
 
@@ -2506,9 +2517,9 @@ The block design looks as shown in the following figure:
 
 ![_page_126_Figure_2](ug898-vivado-embedded-design-2020-1/_page_126_Figure_2.jpeg)
 
-*Figure 91:* **Block Design After Running Block Automation**
+_Figure 91:_ **Block Design After Running Block Automation**
 
-*Note***:** Both the MicroBlaze processors share the same MicroBlaze Debug Module that is automatically configured to support two debug interfaces.
+\*Note**\*:** Both the MicroBlaze processors share the same MicroBlaze Debug Module that is automatically configured to support two debug interfaces.
 
 At this point you can add peripherals to your design as needed. In this case, two instances of Uartlite, one GPIO and a AXI BRAM Controller were added.
 
@@ -2519,20 +2530,20 @@ At this point you can add peripherals to your design as needed. In this case, tw
 
 ## **Run Connection Automation**
 
-*Note***:** The Run Connection Automation link is active at the top of the block design banner. Click **Run Connection Automation**. Check the **All Automation** check-box (15 out of 15 selected), as shown in the following figure.
+\*Note**\*:** The Run Connection Automation link is active at the top of the block design banner. Click **Run Connection Automation**. Check the **All Automation** check-box (15 out of 15 selected), as shown in the following figure.
 
 ![_page_127_Picture_0](ug898-vivado-embedded-design-2020-1/_page_127_Picture_0.jpeg)
 
-*Figure 92:* **Connection Automation Dialog Box**
+_Figure 92:_ **Connection Automation Dialog Box**
 
 Make the selections listed in the following table for each automation.
 
-|  |  | Table 2: Connection Automation Options |  |
-|--|--|----------------------------------------|--|
-|--|--|----------------------------------------|--|
+|     |     | Table 2: Connection Automation Options   |     |
+| --- | --- | ---------------------------------------- | --- |
+| --  | --  | ---------------------------------------- | --  |
 
 | Connection                         | More Information                                                                                                                                                    | Setting                                                       |
-|------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
 | axi_bram_ctrl_0<br>•<br>BRAM_PORTA | The only option for this automation is to<br>instantiate a new Block Memory<br>Generator as shown under options.                                                    | Leave the Blk_Mme_Gen to its default option<br>of Auto.       |
 | axi_bram_ctrl_0                    | The Run Connection Automation dialog<br>box gives you two choices:                                                                                                  | Leave the Blk_Mem_Gen option to its default<br>value of Auto. |
 | •<br>BRAM_PORTB                    | Instantiate a new BMG and connect the<br>PORTB of the AXI BRAM Controller to the<br>BMG IP.                                                                         |                                                               |
@@ -2542,35 +2553,35 @@ Make the selections listed in the following table for each automation.
 
 ![_page_128_Picture_0](ug898-vivado-embedded-design-2020-1/_page_128_Picture_0.jpeg)
 
-### *Table 2:* **Connection Automation Options** *(cont'd)*
+### _Table 2:_ **Connection Automation Options** _(cont'd)_
 
-| Connection                      | More Information                                                                     | Setting                                                                                       |  |  |  |  |
-|---------------------------------|--------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|--|--|--|--|
-| axi_gpio_0<br>•<br>GPIO         | The GPIO interface can be tied to several<br>on-board interfaces.                    | Set the Selected Board Part Interface to<br>led_8bits (LED).                                  |  |  |  |  |
-|                                 |                                                                                      |                                                                                               |  |  |  |  |
-| axi_gpio_0                      | The Master field is set to its default value<br>of /microblaze_0 (Periph).           | Keep the default settings.                                                                    |  |  |  |  |
-| •<br>S_AXI                      | All other fields is set to its default value of<br>Auto.                             |                                                                                               |  |  |  |  |
-| axi_uartlite_0                  | The Master field is set to its default value<br>of /microblaze_0 (Periph).           | Keep the default settings.                                                                    |  |  |  |  |
-| •<br>S_AXI                      | All other fields is set to its default value of<br>Auto.                             |                                                                                               |  |  |  |  |
-| axi_uartlite_0                  | Set the Select Board Part Interface to the<br>rs232_uart interface present on-board  | Keep the default setting of rs232_uart<br>(UART).                                             |  |  |  |  |
-| •<br>UART                       | or tie it to a custom interface.                                                     |                                                                                               |  |  |  |  |
-| axi_uartlite_1                  | The Master field is set to its default value<br>of /microblaze_1 (Periph).           | Keep the default settings.                                                                    |  |  |  |  |
-| •<br>S_AXI                      | All other fields is set to its default value of<br>Auto.                             |                                                                                               |  |  |  |  |
-| axi_uartlite_0                  | The Select Board Part Interface can be set<br>to the rs232_uart interface present on | Because you already used the rs232_uart<br>(UART) interface on the board to connect to        |  |  |  |  |
-| •                               | board or can be tied to a custom                                                     | the /uartlite_0 instance, set the Select                                                      |  |  |  |  |
-| UART                            | interface.                                                                           | Board Part Interface option to Custom.                                                        |  |  |  |  |
-| clk_wiz_1                       | The input clock source of the Clocking<br>Wizard can be tied to the several on       | Leave the Select Board Part Interface field to<br>sys_diff_clock (System differential clock). |  |  |  |  |
-| •<br>CLK_IN1_D                  | board clock sources or it can be tied to a<br>Custom input clock.                    |                                                                                               |  |  |  |  |
-| clk_wiz_1                       | The reset pin of the Clocking Wizard can<br>be tied to either the on-board reset     | Leave the Select Board Part Interface to its<br>default value of reset (FPGA Reset).          |  |  |  |  |
-| •<br>reset                      | source or to a custom input pin.                                                     |                                                                                               |  |  |  |  |
-| microblaze_1_clk_wiz_1          | The input clock source of the Clocking<br>Wizard can be tied to the several on       | Leave the Select Board Part Interface field to<br>New External Port (100 MHz).                |  |  |  |  |
-| •<br>CLK_IN1_D                  | board clock sources or it can be tied to a<br>Custom input clock.                    |                                                                                               |  |  |  |  |
-| microblaze_1_clk_wiz_1          | The reset pin of the Clocking Wizard can<br>be tied to either the on-board reset     | Leave the Select Board Part Interface to its<br>default value of reset (FPGA Reset).          |  |  |  |  |
-| •<br>reset                      | source or to a custom input pin.                                                     |                                                                                               |  |  |  |  |
-| rst_clk_wiz_1_100M              | The reset pin of the Processor System<br>Reset IP can be tied to either the on       | Leave the Select Board Part Interface to its<br>default value of reset (FPGA Reset).          |  |  |  |  |
-| •<br>ext_reset_in               | board reset source or to a custom input<br>pin.                                      |                                                                                               |  |  |  |  |
-| rst_microblaze_1_clk_wiz_1_100M | The reset pin of the Processor System<br>Reset IP can be tied to either the on       | Leave the Select Board Part Interface to its<br>default value of reset (FPGA Reset).          |  |  |  |  |
-| •<br>ext_reset_in               | board reset source or to a custom input<br>pin.                                      |                                                                                               |  |  |  |  |
+| Connection                      | More Information                                                                     | Setting                                                                                       |     |     |     |     |
+| ------------------------------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- | --- | --- | --- | --- |
+| axi_gpio_0<br>•<br>GPIO         | The GPIO interface can be tied to several<br>on-board interfaces.                    | Set the Selected Board Part Interface to<br>led_8bits (LED).                                  |     |     |     |     |
+|                                 |                                                                                      |                                                                                               |     |     |     |     |
+| axi_gpio_0                      | The Master field is set to its default value<br>of /microblaze_0 (Periph).           | Keep the default settings.                                                                    |     |     |     |     |
+| •<br>S_AXI                      | All other fields is set to its default value of<br>Auto.                             |                                                                                               |     |     |     |     |
+| axi_uartlite_0                  | The Master field is set to its default value<br>of /microblaze_0 (Periph).           | Keep the default settings.                                                                    |     |     |     |     |
+| •<br>S_AXI                      | All other fields is set to its default value of<br>Auto.                             |                                                                                               |     |     |     |     |
+| axi_uartlite_0                  | Set the Select Board Part Interface to the<br>rs232_uart interface present on-board  | Keep the default setting of rs232_uart<br>(UART).                                             |     |     |     |     |
+| •<br>UART                       | or tie it to a custom interface.                                                     |                                                                                               |     |     |     |     |
+| axi_uartlite_1                  | The Master field is set to its default value<br>of /microblaze_1 (Periph).           | Keep the default settings.                                                                    |     |     |     |     |
+| •<br>S_AXI                      | All other fields is set to its default value of<br>Auto.                             |                                                                                               |     |     |     |     |
+| axi_uartlite_0                  | The Select Board Part Interface can be set<br>to the rs232_uart interface present on | Because you already used the rs232_uart<br>(UART) interface on the board to connect to        |     |     |     |     |
+| •                               | board or can be tied to a custom                                                     | the /uartlite_0 instance, set the Select                                                      |     |     |     |     |
+| UART                            | interface.                                                                           | Board Part Interface option to Custom.                                                        |     |     |     |     |
+| clk_wiz_1                       | The input clock source of the Clocking<br>Wizard can be tied to the several on       | Leave the Select Board Part Interface field to<br>sys_diff_clock (System differential clock). |     |     |     |     |
+| •<br>CLK_IN1_D                  | board clock sources or it can be tied to a<br>Custom input clock.                    |                                                                                               |     |     |     |     |
+| clk_wiz_1                       | The reset pin of the Clocking Wizard can<br>be tied to either the on-board reset     | Leave the Select Board Part Interface to its<br>default value of reset (FPGA Reset).          |     |     |     |     |
+| •<br>reset                      | source or to a custom input pin.                                                     |                                                                                               |     |     |     |     |
+| microblaze_1_clk_wiz_1          | The input clock source of the Clocking<br>Wizard can be tied to the several on       | Leave the Select Board Part Interface field to<br>New External Port (100 MHz).                |     |     |     |     |
+| •<br>CLK_IN1_D                  | board clock sources or it can be tied to a<br>Custom input clock.                    |                                                                                               |     |     |     |     |
+| microblaze_1_clk_wiz_1          | The reset pin of the Clocking Wizard can<br>be tied to either the on-board reset     | Leave the Select Board Part Interface to its<br>default value of reset (FPGA Reset).          |     |     |     |     |
+| •<br>reset                      | source or to a custom input pin.                                                     |                                                                                               |     |     |     |     |
+| rst_clk_wiz_1_100M              | The reset pin of the Processor System<br>Reset IP can be tied to either the on       | Leave the Select Board Part Interface to its<br>default value of reset (FPGA Reset).          |     |     |     |     |
+| •<br>ext_reset_in               | board reset source or to a custom input<br>pin.                                      |                                                                                               |     |     |     |     |
+| rst_microblaze_1_clk_wiz_1_100M | The reset pin of the Processor System<br>Reset IP can be tied to either the on       | Leave the Select Board Part Interface to its<br>default value of reset (FPGA Reset).          |     |     |     |     |
+| •<br>ext_reset_in               | board reset source or to a custom input<br>pin.                                      |                                                                                               |     |     |     |     |
 
 ![_page_129_Picture_1](ug898-vivado-embedded-design-2020-1/_page_129_Picture_1.jpeg)
 
@@ -2581,7 +2592,7 @@ After running connection automation, one instance of the Microblaze (microblaze_
 If you want the microblaze_1 instance of MicroBlaze to access the AXI BRAM Controller (axi_bram_ctrl_0), then the two interconnects instances must be reconfigured.
 
 - 1. Double-click the AXI Interconnect (microblaze_1_axi_periph).
-The Re-customize IP dialog box opens.
+     The Re-customize IP dialog box opens.
 
 - 2. From the drop-down menu, set the **Number of Master Interfaces** field to **2**, as shown in the following figure.
 
@@ -2600,10 +2611,10 @@ By doing this, you made the microblaze_1 access all the slaves accessible by mic
 
 If you want to access the AXI BRAM Controller from microblaze_1, you can exclude the other slaves from the microblaze_1 memory space. This can be done in the address editor. As can be seen in the following figure, the microblaze_1 memory space has three unmapped slaves.
 
-*Figure 93:* **microblaze_1 Memory Map**
+_Figure 93:_ **microblaze_1 Memory Map**
 
 - 1. First, assign addresses to all the unmapped slaves by selecting them, right-clicking, and selecting **Assign Address** from the context menu.
-![_page_131_Picture_0](ug898-vivado-embedded-design-2020-1/_page_131_Picture_0.jpeg)
+     ![_page_131_Picture_0](ug898-vivado-embedded-design-2020-1/_page_131_Picture_0.jpeg)
 
 - 2. Next, "exclude" the unwanted slaves from the memory map of microblaze_1 by selecting them in the address editor, right-clicking, and selecting **Exclude Segment**, as shown in the following figure.
 
@@ -2613,9 +2624,9 @@ After you complete the design in this way, the rest of the design flow is the sa
 
 <span id="page-132-0"/>![_page_132_Picture_0](ug898-vivado-embedded-design-2020-1/_page_132_Picture_0.jpeg)
 
-## *Chapter 5*
+## _Chapter 5_
 
-*Chapter 5:* Designing with the Memory IP Core
+_Chapter 5:_ Designing with the Memory IP Core
 
 # Designing with the Memory IP Core
 
@@ -2623,12 +2634,12 @@ The Xilinx® memory IP is a combined pre-engineered controller and physical laye
 
 For more information, see the following:
 
-- *UltraScale Architecture-Based FPGAs Memory IP LogiCORE IP Product Guide* [(PG150](PG150))
-- *Zynq-7000 SoC and 7 series Devices Memory Interface Solutions* [(UG586](UG586))
+- _UltraScale Architecture-Based FPGAs Memory IP LogiCORE IP Product Guide_ [(PG150](PG150))
+- _Zynq-7000 SoC and 7 series Devices Memory Interface Solutions_ [(UG586](UG586))
 
 This chapter provides information about using, customizing, and simulating a LogiCORE IP DDR4, DDR3, or DDR2 SDRAM memory interface core in the Vivado IP integrator tool. This chapter describes the core architecture and provides details on customizing and interfacing to the core.
 
-**TIP:** *Although the information in this chapter is tailored for the KC705, Kintex®-7 board, the differences for UltraScale devices, and the KCU105 board, are highlighted throughout this text. These guidelines can also be applied to Xilinx devices on custom boards.*
+**TIP:** _Although the information in this chapter is tailored for the KC705, Kintex®-7 board, the differences for UltraScale devices, and the KCU105 board, are highlighted throughout this text. These guidelines can also be applied to Xilinx devices on custom boards._
 
 ## **Adding the Memory IP**
 
@@ -2640,12 +2651,12 @@ Double-click to select the Memory Interface Generator IP and add it to your bloc
 
 ![_page_133_Picture_1](ug898-vivado-embedded-design-2020-1/_page_133_Picture_1.jpeg)
 
-### *Figure 94:* **Add the Memory IP by Searching in the IP Catalog**
+### _Figure 94:_ **Add the Memory IP by Searching in the IP Catalog**
 
 This places the Memory IP core into the IP integrator block design.
 
 - 1. To make changes to the Memory IP configuration, right-click the block to open the menu, and click **Customize Block**. You can also double-click the Memory IP block to open the Xilinx Memory Interface Generator dialog box.
-The following figure shows both the Memory IP and the 7 series IP core in the upper-left, and the DDR4 Memory IP core for UltraScale devices in the lower-right. The Memory IP that is available in the IP catalog depends on the target part or platform board selected for your project. There are separate IP cores to support DDR3 and DDR4 memory controllers for UltraScale devices.
+     The following figure shows both the Memory IP and the 7 series IP core in the upper-left, and the DDR4 Memory IP core for UltraScale devices in the lower-right. The Memory IP that is available in the IP catalog depends on the target part or platform board selected for your project. There are separate IP cores to support DDR3 and DDR4 memory controllers for UltraScale devices.
 
 ![_page_133_Figure_7](ug898-vivado-embedded-design-2020-1/_page_133_Figure_7.jpeg)
 
@@ -2654,7 +2665,7 @@ The following figure shows both the Memory IP and the 7 series IP core in the up
 This example targets the KC705 board for the project. As shown in the following figure, the Board tab of the platform board flow is available to let you select components to interface to your design.
 
 - 2. From the Board tab, drag and drop the DDR3 SDRAM component into the block design canvas.
-*Note***:** In the case of the UltraScale KCU105 board, you can also use the DDR4 SDRAM component.
+     \*Note**\*:** In the case of the UltraScale KCU105 board, you can also use the DDR4 SDRAM component.
 
 ![_page_134_Picture_5](ug898-vivado-embedded-design-2020-1/_page_134_Picture_5.jpeg)
 
@@ -2662,19 +2673,19 @@ To connect the memory controller to the memory components on the target platform
 
 ![_page_134_Figure_7](ug898-vivado-embedded-design-2020-1/_page_134_Figure_7.jpeg)
 
-**TIP:** *You can also begin by simply dragging and dropping the DDR SDRAM component from the Board tab into an empty block design. In this case, the Vivado IP integrator instantiates the Memory IP onto the canvas and connects the SYS_CLK and DDR interfaces of the Memory IP to the components on the platform board.*
+**TIP:** _You can also begin by simply dragging and dropping the DDR SDRAM component from the Board tab into an empty block design. In this case, the Vivado IP integrator instantiates the Memory IP onto the canvas and connects the SYS_CLK and DDR interfaces of the Memory IP to the components on the platform board._
 
 - 3. Select the **Run Connection Automation** link at the top of the design canvas, as seen in the following figure. This connects the Memory IP to the system FPGA reset on the platform board.
-![_page_135_Picture_1](ug898-vivado-embedded-design-2020-1/_page_135_Picture_1.jpeg)
+     ![_page_135_Picture_1](ug898-vivado-embedded-design-2020-1/_page_135_Picture_1.jpeg)
 
-*Note***:** For the KCU105 board, the Run Connection Automation dialog box includes both the CO_SYS_CLK and the sys_rst interfaces for the Memory IP.
+\*Note**\*:** For the KCU105 board, the Run Connection Automation dialog box includes both the CO_SYS_CLK and the sys_rst interfaces for the Memory IP.
 
 ## **Making Connections with Block Automation**
 
 As an alternative to dragging and dropping the DDR SDRAM component from the Board tab, you could use the Block Automation feature of IP integrator to configure the Memory IP and tie its SYS_CLK and DDR3 interfaces to the board interfaces.
 
 - 1. Because the Memory IP core provides the clocking for the entire KC705 board, you should **Run Block Automation**, shown in the following figure, for the Memory IP core prior to adding a clock controller.
-![_page_135_Picture_7](ug898-vivado-embedded-design-2020-1/_page_135_Picture_7.jpeg)
+     ![_page_135_Picture_7](ug898-vivado-embedded-design-2020-1/_page_135_Picture_7.jpeg)
 
 This opens the Run Block Automation dialog box as shown in the following figure.
 
@@ -2683,7 +2694,7 @@ This opens the Run Block Automation dialog box as shown in the following figure.
 The Run Block Automation dialog box shows the available IP. In this case, the block design only has the Memory IP you previously added.
 
 - 2. Ensure the Memory IP is selected, and click **OK**.
-The SYS_CLK and DDR interfaces of the Memory IP are connected to the DDR memory components on the platform board. The Memory IP core is configured for 400 MHz operation with the correct pins selected to interface to the KC705 board. The following figure shows the Memory IP core after running Block Automation.
+     The SYS_CLK and DDR interfaces of the Memory IP are connected to the DDR memory components on the platform board. The Memory IP core is configured for 400 MHz operation with the correct pins selected to interface to the KC705 board. The following figure shows the Memory IP core after running Block Automation.
 
 ![_page_136_Figure_6](ug898-vivado-embedded-design-2020-1/_page_136_Figure_6.jpeg)
 
@@ -2692,17 +2703,17 @@ The SYS_CLK and DDR interfaces of the Memory IP are connected to the DDR memory 
 If the design requires clocking in addition to the clock generated by the Memory IP core, you need to add a Clocking wizard IP into the block design.
 
 - 1. Select the **Add IP** command, type **Clock** into the search field, and select the **Clocking Wizard** IP. The following figure shows a Clock Wizard IP with a Memory IP core within a design.
-![_page_137_Picture_1](ug898-vivado-embedded-design-2020-1/_page_137_Picture_1.jpeg)
+     ![_page_137_Picture_1](ug898-vivado-embedded-design-2020-1/_page_137_Picture_1.jpeg)
 
 ![_page_137_Figure_2](ug898-vivado-embedded-design-2020-1/_page_137_Figure_2.jpeg)
 
 Follow these steps to connect the Clocking Wizard to the Memory IP core:
 
 - 2. Connect the ui_clk or ui_addn_clk_0 output of the Memory IP, as well as any other clocks generated, to the clk_in1 input of the Clocking wizard, as shown in the following figure.
-![_page_137_Picture_5](ug898-vivado-embedded-design-2020-1/_page_137_Picture_5.jpeg)
+     ![_page_137_Picture_5](ug898-vivado-embedded-design-2020-1/_page_137_Picture_5.jpeg)
 
 - 3. For the UltraScale Memory IP, connect the c0_ddr4_ui_clk pin to the Clocking Wizard, as shown in the following figure.
-![_page_137_Figure_7](ug898-vivado-embedded-design-2020-1/_page_137_Figure_7.jpeg)
+     ![_page_137_Figure_7](ug898-vivado-embedded-design-2020-1/_page_137_Figure_7.jpeg)
 
 - 4. Connect the ui_clk_sync_rst pin of the Memory IP core to the reset pin of the Clocking wizard, as shown below.
 - 5. For the UltraScale Memory IP, connect the c0_ddr4_ui_clk_sync_rst pin to the Clocking wizard, shown in the following figure.
@@ -2712,35 +2723,36 @@ Follow these steps to connect the Clocking Wizard to the Memory IP core:
 ![_page_138_Figure_2](ug898-vivado-embedded-design-2020-1/_page_138_Figure_2.jpeg)
 
 - 6. Configure the Clocking wizard to generate any required clocks for the design, by doubleclicking the IP.
+
 ## **Adding an AXI Master**
 
 To complete the Memory IP design, an AXI master such as a Zynq processor or a MicroBlaze embedded processor, or an external processor is required. The following procedure lists the steps to instantiate a MicroBlaze processor into the block design.
 
 - 1. Select the **Add IP** command, type Micro into the search field, and select the MicroBlaze processor to add it to the design.
 - 2. Click **Run Block Automation** to construct a basic MicroBlaze system, and configure the settings in the dialog box as follows:
-	- **Preset: None (or the one that is desired)**
-	- **Local Memory**: Select the required amount of local memory from pull-down menu.
-	- **Local Memory ECC**: Turn on ECC if desired.
-	- **Cache Configuration**: Select the required amount of Cache memory.
-	- **Debug Module**: Specify the type of debug module from the pull-down menu.
-	- **Peripheral AXI Interconnect**: This option must be enabled.
-	- **Interrupt Controller**: Optional.
-	- **Clock Connection**: Select the clock source from the pull-down menu.
+  - **Preset: None (or the one that is desired)**
+  - **Local Memory**: Select the required amount of local memory from pull-down menu.
+  - **Local Memory ECC**: Turn on ECC if desired.
+  - **Cache Configuration**: Select the required amount of Cache memory.
+  - **Debug Module**: Specify the type of debug module from the pull-down menu.
+  - **Peripheral AXI Interconnect**: This option must be enabled.
+  - **Interrupt Controller**: Optional.
+  - **Clock Connection**: Select the clock source from the pull-down menu.
 
 The following figure shows the Run Block Automation page.
 
 ![_page_139_Picture_0](ug898-vivado-embedded-design-2020-1/_page_139_Picture_0.jpeg)
 
 - 3. Click **OK**.
-The Run Block Automation adds and connects IP needed to support the MicroBlaze processor into the block design. The block design should look similar to the following figure; however, notice that the Memory IP core is not yet connected to the MicroBlaze processor.
+     The Run Block Automation adds and connects IP needed to support the MicroBlaze processor into the block design. The block design should look similar to the following figure; however, notice that the Memory IP core is not yet connected to the MicroBlaze processor.
 
 ![_page_139_Figure_5](ug898-vivado-embedded-design-2020-1/_page_139_Figure_5.jpeg)
 
 - 4. At the top of the design canvas, click **Run Connection Automation** to connect the Memory IP core to the MicroBlaze processor. The Run Connection Automation dialog box opens, as shown in the following figure.
-![_page_140_Picture_1](ug898-vivado-embedded-design-2020-1/_page_140_Picture_1.jpeg)
+     ![_page_140_Picture_1](ug898-vivado-embedded-design-2020-1/_page_140_Picture_1.jpeg)
 
 - 5. Select the S_AXI interface of the mig_7series_0.
-*Note***:** For the UltraScale Memory IP, select the C0_DDR4_S_AXI interface of the mig_0.
+     \*Note**\*:** For the UltraScale Memory IP, select the C0_DDR4_S_AXI interface of the mig_0.
 
 The /microblaze_0 (Cached) option should be selected by default.
 
@@ -2756,13 +2768,13 @@ From here you can complete any remaining connections to the design, such as conn
 
 ## **Creating a Memory Map**
 
-To generate the address map for this design, click the Address Editor tab above the diagram. The memory map is automatically created as IP, and added to the design. You can set the addresses manually by entering values in the Offset Address and Range columns. See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=xCreatingaMemoryMap) in the *Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator* ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf) for more information. The following figure shows the Address Editor.
+To generate the address map for this design, click the Address Editor tab above the diagram. The memory map is automatically created as IP, and added to the design. You can set the addresses manually by entering values in the Offset Address and Range columns. See this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug994-vivado-ip-subsystems.pdf;a=xCreatingaMemoryMap) in the _Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator_ ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf) for more information. The following figure shows the Address Editor.
 
-| Figure 95: Address Editor |  |  |
-|---------------------------|--|--|
-|---------------------------|--|--|
+| Figure 95: Address Editor   |     |     |
+| --------------------------- | --- | --- |
+| --------------------------- | --  | --  |
 
-**TIP:** *The Address Editor tab only appears if the diagram contains an IP block that functions as a bus master, such as the MicroBlaze processor in the following diagram.*
+**TIP:** _The Address Editor tab only appears if the diagram contains an IP block that functions as a bus master, such as the MicroBlaze processor in the following diagram._
 
 ![_page_142_Picture_1](ug898-vivado-embedded-design-2020-1/_page_142_Picture_1.jpeg)
 
@@ -2784,7 +2796,7 @@ Now you can implement the design, generate the bitstream, and create the softwar
 
 ![_page_143_Picture_0](ug898-vivado-embedded-design-2020-1/_page_143_Picture_0.jpeg)
 
-*Chapter 6:* Reset and Clock Topologies in IP Integrator
+_Chapter 6:_ Reset and Clock Topologies in IP Integrator
 
 # <span id="page-143-0"/>Reset and Clock Topologies in IP Integrator
 
@@ -2807,7 +2819,7 @@ For any design that uses a MicroBlaze processor without a Memory IP core, you ca
 ![_page_144_Picture_1](ug898-vivado-embedded-design-2020-1/_page_144_Picture_1.jpeg)
 
 - 1. After instantiating a MicroBlaze processor in the design, click the **Run Block Automation** link. This creates the MicroBlaze subsystem, as shown in the following figure.
-![_page_144_Figure_3](ug898-vivado-embedded-design-2020-1/_page_144_Figure_3.jpeg)
+     ![_page_144_Figure_3](ug898-vivado-embedded-design-2020-1/_page_144_Figure_3.jpeg)
 
 - 2. In the Run Block Automation dialog box, select the **New Clocking Wizard** option to instantiate the Clocking Wizard IP, and click **OK**, as shown in the following figure.
 
@@ -2818,7 +2830,7 @@ The IP integrator canvas looks like the following figure.
 ![_page_145_Picture_1](ug898-vivado-embedded-design-2020-1/_page_145_Picture_1.jpeg)
 
 - 3. Click **Run Connection Automation** and select **/clk_wiz_1/CLK_IN1_D** to connect the onboard clock to the input of the Clocking Wizard IP, according to the board definition.
-*Note***:** You can customize the Clocking Wizard to generate the various clocks required by the design.
+     \*Note**\*:** You can customize the Clocking Wizard to generate the various clocks required by the design.
 
 ![_page_145_Figure_5](ug898-vivado-embedded-design-2020-1/_page_145_Figure_5.jpeg)
 
@@ -2828,28 +2840,28 @@ The IP integrator canvas looks like the following figure.
 
 - 5. For the reset pin of the Clocking Wizard, select the dedicated reset interface on the target board or a Custom reset input source.
 
-*Note***:** Steps 4 and 5 above can also be done by dragging and dropping the System Differential Clock under the Clock Sources folder and FPGA Reset from the Reset folder in the Board tab.
+\*Note**\*:** Steps 4 and 5 above can also be done by dragging and dropping the System Differential Clock under the Clock Sources folder and FPGA Reset from the Reset folder in the Board tab.
 
 - 6. For the ext_reset_in pin for the Processor System Reset block choose the same reset source as chosen for the Clocking Wizard in the step above or a Custom reset source.
-After you make your choice and click **OK**, the IP integrator canvas looks like the following figure.
+     After you make your choice and click **OK**, the IP integrator canvas looks like the following figure.
 
 ![_page_146_Figure_7](ug898-vivado-embedded-design-2020-1/_page_146_Figure_7.jpeg)
 
-**CAUTION!** *If the platform board flow is not used, ensure that the "locked" output of the Clocking Wizard is connected to the "dcm_locked" input of Proc_Sys_Reset.*
+**CAUTION!** _If the platform board flow is not used, ensure that the "locked" output of the Clocking Wizard is connected to the "dcm_locked" input of Proc_Sys_Reset._
 
 <span id="page-147-0"/>![_page_147_Picture_1](ug898-vivado-embedded-design-2020-1/_page_147_Picture_1.jpeg)
 
 ## **MicroBlaze Design with a Memory IP Core**
 
-**RECOMMENDED:** *As mentioned in the introduction, the Memory IP is a clock source, and Xilinx recommends that you connect the on-board clock directly to the Memory IP core.*
+**RECOMMENDED:** _As mentioned in the introduction, the Memory IP is a clock source, and Xilinx recommends that you connect the on-board clock directly to the Memory IP core._
 
 The Memory IP core provides a user clock (ui_clock) and up to five additional clocks (four in case of UltraScale Memory IP) that can be used in the rest of the design. You can configure the connection, as follows:
 
 - 1. When using the platform board flow automation in a design that contains the Memory IP, add the Memory IP first (or drag and drop the DDR3 SDRAM/DDR4 SDRAM interface from the Board window which instantiates the Memory IP core and configures it for the board), and then run Block Automation. This connects the on-board clock to the Memory IP core.
-You can then customize Memory IP to generate additional clocks, as shown in the following figure.
+     You can then customize Memory IP to generate additional clocks, as shown in the following figure.
 
 - 2. After configuring the MIG to generate additional clocks, click the **Run Connection Automation** link at the top of the banner.
-![_page_148_Picture_1](ug898-vivado-embedded-design-2020-1/_page_148_Picture_1.jpeg)
+     ![_page_148_Picture_1](ug898-vivado-embedded-design-2020-1/_page_148_Picture_1.jpeg)
 
 The Run Connection Automation dialog box states that the ddr3_sdram interface is available, as shown in the following figure.
 
@@ -2860,24 +2872,24 @@ This connects the interface ports to the Memory IP, as shown in the following fi
 ![_page_148_Figure_6](ug898-vivado-embedded-design-2020-1/_page_148_Figure_6.jpeg)
 
 - 4. Add the MicroBlaze processor to the design and run Block Automation, as shown in the following figure.
-![_page_148_Figure_8](ug898-vivado-embedded-design-2020-1/_page_148_Figure_8.jpeg)
+     ![_page_148_Figure_8](ug898-vivado-embedded-design-2020-1/_page_148_Figure_8.jpeg)
 
 ![_page_149_Picture_1](ug898-vivado-embedded-design-2020-1/_page_149_Picture_1.jpeg)
 
 - 5. In the **Clock Connection** field of the Run Block Automation dialog box, select the Memory IP ui_clk (**/mig_7series_0/ui_clk** or **mig_7series/u_addn_clk_0**) as the clock source for the MicroBlaze processor, as shown in the following figure, and click **OK**.
 
-|  |  | TIP: The mig_7series_0/ui_addn_clk_0 is selected by default. |
-|--|--|--------------------------------------------------------------|
-|--|--|--------------------------------------------------------------|
+|     |     | TIP: The mig_7series_0/ui_addn_clk_0 is selected by default.   |
+| --- | --- | -------------------------------------------------------------- |
+| --  | --  | -------------------------------------------------------------- |
 
 This creates a MicroBlaze subsystem and connects the ui_addn_clk_0 as the input source clock to the subsystem, as shown by the highlighted net in the following figure.
 
 ![_page_149_Figure_6](ug898-vivado-embedded-design-2020-1/_page_149_Figure_6.jpeg)
 
 - 6. Make the following additional connections:
-	- a. Click **Connection Automation** and select /mig_7series/S_AXI to connect the Memory IP to MicroBlaze.
-	- b. In the Run Connection Automation dialog box select /microblaze_0 (Cached) option for the S_AXI interface.
-	- c. Leave all other settings for S_AXI to their default value of **Auto**.
+  - a. Click **Connection Automation** and select /mig_7series/S_AXI to connect the Memory IP to MicroBlaze.
+  - b. In the Run Connection Automation dialog box select /microblaze_0 (Cached) option for the S_AXI interface.
+  - c. Leave all other settings for S_AXI to their default value of **Auto**.
 
 <span id="page-150-0"/>![_page_150_Picture_1](ug898-vivado-embedded-design-2020-1/_page_150_Picture_1.jpeg)
 
@@ -2894,7 +2906,7 @@ The following figure shows the completed connection for MB-Memory IP with Design
 For Zynq designs without programmable logic (PL), all the clocks are contained in the ZYNQ7 Processing System IP. Use the following steps to add a Zynq design without PL.
 
 - 1. After adding the ZYNQ7 Processing System IP, click **Run Block Automation** and select **/ processing_system7_0**, as shown in the following figure.
-![_page_151_Picture_1](ug898-vivado-embedded-design-2020-1/_page_151_Picture_1.jpeg)
+     ![_page_151_Picture_1](ug898-vivado-embedded-design-2020-1/_page_151_Picture_1.jpeg)
 
 - 2. The Run Block Automation states that the FIXED_IO and the DDR interfaces will be connected to external ports, as shown in the following figure.
 - 3. Click **OK**.
@@ -2906,14 +2918,14 @@ For Zynq designs without programmable logic (PL), all the clocks are contained i
 
 ## **Zynq-7000 Design with PL Logic**
 
-**RECOMMENDED:** *For designs with a Zynq-7000 processor that contain custom logic in the PL fabric (but without Memory IP), source the clocking and reset for the PL portion of the design from the PS. You can use any of the PL Fabric Clocks: FCLK_CLK0, FCLK_CLK1, FCLK_CLK2, and FCLK_CLK3: for the clock source. You can use the associated resets these clocks: FCLK_RESET0_N, FCLK_RESET1_N, FCLK_RESET2_N, and FCLK_RESET3_N: for resetting the PL.*
+**RECOMMENDED:** _For designs with a Zynq-7000 processor that contain custom logic in the PL fabric (but without Memory IP), source the clocking and reset for the PL portion of the design from the PS. You can use any of the PL Fabric Clocks: FCLK_CLK0, FCLK_CLK1, FCLK_CLK2, and FCLK_CLK3: for the clock source. You can use the associated resets these clocks: FCLK_RESET0_N, FCLK_RESET1_N, FCLK_RESET2_N, and FCLK_RESET3_N: for resetting the PL._
 
 Use the following steps to add a Zynq-7000 processor design with PL.
 
 ![_page_153_Picture_1](ug898-vivado-embedded-design-2020-1/_page_153_Picture_1.jpeg)
 
 - 1. After adding the ZYNQ7 Processing System IP, click **Run Block Automation** and select **/ processing_system7_0**.
-![_page_153_Figure_3](ug898-vivado-embedded-design-2020-1/_page_153_Figure_3.jpeg)
+     ![_page_153_Figure_3](ug898-vivado-embedded-design-2020-1/_page_153_Figure_3.jpeg)
 
 The Run Block Automation dialog box states that the FIXED_IO and the DDR interfaces will be connected to external ports, as shown in the following figure.
 
@@ -2927,7 +2939,7 @@ The following figure shows the re-customization page.
 ![_page_154_Figure_2](ug898-vivado-embedded-design-2020-1/_page_154_Figure_2.jpeg)
 
 - 4. In the Re-customize IP dialog box, click **Clock Configuration** in the Page Navigator and then expand **PL Fabric Clocks**, as shown in the following figure.
-![_page_154_Picture_5](ug898-vivado-embedded-design-2020-1/_page_154_Picture_5.jpeg)
+     ![_page_154_Picture_5](ug898-vivado-embedded-design-2020-1/_page_154_Picture_5.jpeg)
 
 ![_page_155_Picture_1](ug898-vivado-embedded-design-2020-1/_page_155_Picture_1.jpeg)
 
@@ -2939,10 +2951,10 @@ The following figure shows the re-customization page.
 ![_page_156_Picture_0](ug898-vivado-embedded-design-2020-1/_page_156_Picture_0.jpeg)
 
 - 7. Instantiate an IP such as AXI GPIO in the PL fabric. Then, click **Run Connection Automation**.
-The Run Connection Automation dialog box states that the S_AXI port of the GPIO will be connected to the ZYNQ7 Processing System master interface M_AXI_GP0, as shown in the following figure.
+     The Run Connection Automation dialog box states that the S_AXI port of the GPIO will be connected to the ZYNQ7 Processing System master interface M_AXI_GP0, as shown in the following figure.
 
 - 8. Click **OK**.
-![_page_157_Picture_0](ug898-vivado-embedded-design-2020-1/_page_157_Picture_0.jpeg)
+     ![_page_157_Picture_0](ug898-vivado-embedded-design-2020-1/_page_157_Picture_0.jpeg)
 
 The clock and resets in the IP integrator design should look as shown in the following figure.
 
@@ -2952,14 +2964,14 @@ The clock and resets in the IP integrator design should look as shown in the fol
 
 ## **Zynq Design with a Memory IP Core in the PL**
 
-- **RECOMMENDED:** *For Zynq designs that include a Memory IP core in the PL, it is recommended that the input clock to the Memory IP core use an external clock source instead of the PS Fabric clock. The external clock from an on-board oscillator would be cleaner in terms of jitter when compared to clocks from the PS. You can use PS Fabric clocks for other portions of the PL design if required.*
-	- 1. Add the Memory IP and configure according to design requirements.
-	- 2. Then, connect the input clock source to the SYS_CLK input of the Memory IP core by rightclicking SYS_CLK in the block design and selecting **Make External**.
-	- 3. If the design uses a MicroBlaze processor, add it to the design and run **Block Automation**. The Run Block Automation dialog box opens.
-	- 4. Specify **/mig_7series_0/ui_clk** or the **/mig_7_series_0/ui_addn_clk_0** (if the Memory IP core has been configured to have ui_addn_clk_x pins) as the input clock.
+- **RECOMMENDED:** _For Zynq designs that include a Memory IP core in the PL, it is recommended that the input clock to the Memory IP core use an external clock source instead of the PS Fabric clock. The external clock from an on-board oscillator would be cleaner in terms of jitter when compared to clocks from the PS. You can use PS Fabric clocks for other portions of the PL design if required._
 
-- 
-**TIP:** *mig_7series_0/ui_addn_clk_0 (100 MHz) is selected by default.*
+  - 1.  Add the Memory IP and configure according to design requirements.
+  - 2.  Then, connect the input clock source to the SYS_CLK input of the Memory IP core by rightclicking SYS_CLK in the block design and selecting **Make External**.
+  - 3.  If the design uses a MicroBlaze processor, add it to the design and run **Block Automation**. The Run Block Automation dialog box opens.
+  - 4.  Specify **/mig_7series_0/ui_clk** or the **/mig_7_series_0/ui_addn_clk_0** (if the Memory IP core has been configured to have ui_addn_clk_x pins) as the input clock.
+
+- **TIP:** _mig_7series_0/ui_addn_clk_0 (100 MHz) is selected by default._
 
 ### 5. Click **OK**.
 
@@ -2973,7 +2985,7 @@ The block design looks like the following figure.
 - 7. Select all available connections with their default values, as shown in the following figure.
 
 - 8. The connected design should look like the following figure.
-![_page_159_Figure_7](ug898-vivado-embedded-design-2020-1/_page_159_Figure_7.jpeg)
+     ![_page_159_Figure_7](ug898-vivado-embedded-design-2020-1/_page_159_Figure_7.jpeg)
 
 <span id="page-160-0"/>![_page_160_Picture_1](ug898-vivado-embedded-design-2020-1/_page_160_Picture_1.jpeg)
 
@@ -2992,7 +3004,7 @@ You also need to make the following additional connections:
 
 A single device, with one or more embedded processors as well as programmable logic, needs a single boot image, which must contain the merged CPU software and FPGA bitstream images. The UpdateMEM utility (updatemem) is a data translation tool to map contiguous blocks of data across multiple block RAMs that constitute a contiguous logical address space.
 
-*Chapter 7:* Using UpdateMEM to Update BIT files with MMI and ELF Data
+_Chapter 7:_ Using UpdateMEM to Update BIT files with MMI and ELF Data
 
 With the combination of Zynq®-7000 SoC devices or Microblaze embedded processors, on the UltraScale architecture or 7 series devices, UpdateMEM merges the CPU software image of an executable and linkable format (ELF) file into the FPGA bitstream created by the Vivado® Design Suite and the [write_bitstream](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug835-vivado-tcl-commands.pdf;a=xwrite_bitstream) command, by mapping the ELF data onto the memory map information (MMI) for the block RAMs in the design. As a result, the software for an embedded processor can be initialized from block RAM-built address spaces within an FPGA bitstream. This provides a powerful and flexible means of merging parts of CPU software and FPGA design tool flows.
 
@@ -3005,8 +3017,7 @@ Use the Associate ELF Files command to add the SCOPED_TO_REF and SCOPED_TO_CELLS
 
 You can also run the UpdateMEM command at any time to manually associate the ELF file and MMI file with the BIT file of the implemented design.
 
-- 
-**IMPORTANT!** *UpdateMEM can only be used to update unencrypted bitstream files.*
+- **IMPORTANT!** _UpdateMEM can only be used to update unencrypted bitstream files._
 
 ![_page_161_Picture_13](ug898-vivado-embedded-design-2020-1/_page_161_Picture_13.jpeg)
 
@@ -3017,7 +3028,7 @@ You can also run the UpdateMEM command at any time to manually associate the ELF
 For embedded processor based designs, the UpdateMEM (updatemem) command merges CPU software images into bitstream files, to initialize the block RAM memory within the target Xilinx device. The UpdateMEM command can also take an ELF file or CPU Software Image as an input and write out MEM files for simulation purposes. The UpdateMEM command takes the following inputs:
 
 - A bitstream (BIT) file, which is initially generated by the Vivado Design Suite implementation tools. You can create a bitstream file from an implemented design using the write_bitstream Tcl command. A bitstream (BIT) file is a binary data file that contains a bit image of the design, to be downloaded to a Xilinx device. The UpdateMEM command reads a BIT file as an input, and writes a BIT file as its output.
-- The memory-map information (MMI) file is a text file that describes how individual block RAMs on the Xilinx device are grouped together to form a contiguous address space called an *address block*.
+- The memory-map information (MMI) file is a text file that describes how individual block RAMs on the Xilinx device are grouped together to form a contiguous address space called an _address block_.
 
 The Vivado Design Suite writes the MMI file automatically and places that file into the <project>.runs/impl_1 folder when generating the bitstream, or you can manually write that information using the write_mem_info command. The UpdateMEM command uses the MMI file to identify the physical BRAM resources that map to a specific address range. For more information on the MMI file, see [BRAM Memory Map Info (MMI|[MMI) File.](#page-165-0) File.]]
 
@@ -3041,13 +3052,13 @@ This command returns the name of the bitstream file created from the inputs, or 
 - -writememfile: Output.mem file. Translates the ELF file and writes the information to the specified.mem file, which can be used in simulation flows. This option is applicable only to processor based designs. This argument is still supported but not recommended to be used.
 - -bit <arg>: (Required) Name of the bit input bitstream (BIT) file. If the file extension is missing, an extension of .bit is assumed.
 
-*Note***:** The UpdateMEM command can only be used with unencrypted bitstream files.
+\*Note**\*:** The UpdateMEM command can only be used with unencrypted bitstream files.
 
 - -proc <arg>: (Required) Instance path of the embedded processor.
-- **TIP:** *You can specify multiple processors for the UpdateMEM command in cases where a design has multiple embedded processors. In this case the* -data *and* -proc *options must be specified in pairs, with the first* - data *argument applying to the first* -proc *argument. However, the UpdateMEM command can take either an ELF file or a MEM file in a single run, but cannot use both* -data *formats at the same time even when specifying multiple processors.*
-	- -out <arg>: (Required) Specify the name of output file, without suffix. The file has a suffix of .bit applied automatically.
-	- -force: (Optional) Overwrite the specified output file if it already exists.
-	- -debug: Hidden debug flag to output initialization strings in the block memory.
+- **TIP:** _You can specify multiple processors for the UpdateMEM command in cases where a design has multiple embedded processors. In this case the_ -data _and_ -proc _options must be specified in pairs, with the first_ - data _argument applying to the first_ -proc _argument. However, the UpdateMEM command can take either an ELF file or a MEM file in a single run, but cannot use both_ -data _formats at the same time even when specifying multiple processors._
+  - -out <arg>: (Required) Specify the name of output file, without suffix. The file has a suffix of .bit applied automatically.
+  - -force: (Optional) Overwrite the specified output file if it already exists.
+  - -debug: Hidden debug flag to output initialization strings in the block memory.
 
 ## **Examples**
 
@@ -3057,6 +3068,7 @@ The following example reads the specified MEM info file, ELF file, and bitstream
 updatemem -meminfo top.mmi -data hello_world.elf -bit top.bit \
 -proc design_1_i/microblaze_1 -out top_meminfo.bit
 ```
+
 <span id="page-164-0"/>![_page_164_Picture_0](ug898-vivado-embedded-design-2020-1/_page_164_Picture_0.jpeg)
 
 The following example shows the use of UpdateMEM in a block design that has two embedded microblaze processors, one with an associated ELF file, and the other using a MEM file. Notice this requires two passes of the updatemem command, with the output bitstream of the first acting as the input bitstream of the second:
@@ -3067,6 +3079,7 @@ updatemem -bit top.bit -meminfo top.mmi -data top1.elf \
 updatemem -bit first_out.bit -meminfo top.mmi -data top2.mem \
 -proc system_i/microblaze_2 -out top_out.bit
 ```
+
 To convert an ELF file into a MEM file for simulation flows, use the following command:
 
 updatemem -data top1.elf -meminfo top1.smi -proc design_1_i/microblaze_0
@@ -3084,7 +3097,7 @@ Hexadecimal data values can consist of as many hexadecimal characters as desired
 
 ![_page_164_Picture_12](ug898-vivado-embedded-design-2020-1/_page_164_Picture_12.jpeg)
 
-**IMPORTANT!** *The common 0x hexadecimal prefix is not allowed. Using this prefix on MEM file hexadecimal values is flagged as a syntax error.*
+**IMPORTANT!** _The common 0x hexadecimal prefix is not allowed. Using this prefix on MEM file hexadecimal values is flagged as a syntax error._
 
 There must be at least one data value following an address, up to as many data values that belong to the previous address value. Following is an example of the most common MEM file format:
 
@@ -3092,6 +3105,7 @@ There must be at least one data value following an address, up to as many data v
 @0000 3A @0001 7B @0002 C4 @0003 56 @0004 02
 @0005 6F @0006 89...
 ```
+
 <span id="page-165-0"/>![_page_165_Picture_0](ug898-vivado-embedded-design-2020-1/_page_165_Picture_0.jpeg)
 
 UpdateMEM requires a less redundant format. An address specifier is used only once at the beginning of a contiguous block of data. The previous example is rewritten as:
@@ -3100,26 +3114,27 @@ UpdateMEM requires a less redundant format. An address specifier is used only on
 
 The address for each successive data value is derived according to its distance from the previous address specifier. A MEM file can have as many contiguous data blocks as required. While the gap of address ranges between data blocks can be any size, no two data blocks can overlap an address range.
 
-**TIP:** *UpdateMEM allows the free-form use of both // and /*...*/ commenting styles in the MEM file.*
+**TIP:** _UpdateMEM allows the free-form use of both // and /_..._/ commenting styles in the MEM file._
 
-The Vivado Design Suite also supports a MEM File format for memory initialization as described at this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug901-vivado-synthesis.pdf;a=xInitializingRAMContents) in the *Vivado Design Suite User Guide: Synthesis* ([UG901)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug901-vivado-synthesis.pdf). The MEM File format supported by the Vivado Design Suite is different from the file format supported by UpdateMEM.
+The Vivado Design Suite also supports a MEM File format for memory initialization as described at this [link](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2020.1;d=ug901-vivado-synthesis.pdf;a=xInitializingRAMContents) in the _Vivado Design Suite User Guide: Synthesis_ ([UG901)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug901-vivado-synthesis.pdf). The MEM File format supported by the Vivado Design Suite is different from the file format supported by UpdateMEM.
 
 You should define the MEM file structure for Vivado tools to match the synthesis view of the memory as an array, which adheres to the Verilog language specification. The MEM file used for UpdateMEM should include spaces to match the <Datawidth> tag as defined in the memory map info (MMI) file. For more information, see [MMI File Syntax](#page-169-0).
 
 According to the Verilog language specification, the memory is treated as an array, so for Vivado synthesis the MEM file for a 64k memory (256x256 array) should look as follows:
 
 ```
-@00000000 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 
+@00000000
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 ```
-*Note***:** White space and/or comments are used to separate the numbers.
+
+\*Note**\*:** White space and/or comments are used to separate the numbers.
 
 For the UpdateMem command, which has a post implementation physical view of the memory, the MEM file should look as follows:
 
 @00000000 aaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbb bbbbbbbbbbbbbbbb bbbbbbbbbbbbbbbb bbbbbbbbbbbbbbbb
 
-*Note***:** For UpdateMEM, the spaces that separate the words are determined by the MSB and LSB attributes of the <Datawidth> tag defined in the MMI file.
+\*Note**\*:** For UpdateMEM, the spaces that separate the words are determined by the MSB and LSB attributes of the <Datawidth> tag defined in the MMI file.
 
 ## **BRAM Memory Map Info (MMI) File**
 
@@ -3139,7 +3154,7 @@ The following are design considerations for block RAM-implemented address spaces
 
 ![_page_167_Picture_0](ug898-vivado-embedded-design-2020-1/_page_167_Picture_0.jpeg)
 
-*Figure 96:* **Block RAM Address Space**
+_Figure 96:_ **Block RAM Address Space**
 
 ![_page_167_Figure_3](ug898-vivado-embedded-design-2020-1/_page_167_Figure_3.jpeg)
 
@@ -3162,14 +3177,15 @@ In this example using a 64-bit data word indexed by bytes from left to right as 
 
 As described in [MMI File Syntax,](#page-169-0) the order in which bit lanes and bus blocks are defined controls the filling order. For the sake of this example, assume that bit lanes are defined from left to right, and bus blocks are defined from top to bottom.
 
-This process is called *bit lane mapping*, because these formulas are not restricted to byte-wide data. This is similar, but not identical, to the process embedded software programmers use when programmed CPU code is placed into the banks of fixed-size EPROM devices.
+This process is called _bit lane mapping_, because these formulas are not restricted to byte-wide data. This is similar, but not identical, to the process embedded software programmers use when programmed CPU code is placed into the banks of fixed-size EPROM devices.
 
 The important distinctions to note between the two processes are, as follows:
 
 - Embedded system developers generally use a custom software tool for byte-lane mapping for a fixed number and organization of byte-wide storage devices. Because the number and organization of the devices cannot change, these tools assume a specific device arrangement. Consequently, little or no configuration options are provided.
-By contrast, the number and organization of FPGA block RAMs are completely configurable (within FPGA limits). Any tool for byte-lane mapping for block RAMs must support a large set of device arrangements.
+  By contrast, the number and organization of FPGA block RAMs are completely configurable (within FPGA limits). Any tool for byte-lane mapping for block RAMs must support a large set of device arrangements.
 
 - Existing byte-lane mapping tools assume an ascending order of the physical addressing of byte-wide devices because that is how board-level hardware is built. By contrast, FPGA block RAMs have no fixed usage constraints and can be grouped together with block RAMs anywhere within the FPGA fabric. Although this example displays block RAMs in ascending order, block RAMs can be configured in any order.
+
 ## **Memory Map Information File (MMI) Features**
 
 A memory map information (MMI) file is an XML file designed for computer parsing. It is similar to high-level computer programming languages in using the following features:
@@ -3187,7 +3203,7 @@ MMI observes the following conventions:
 - Line endings are ignored. You can have as many items as you want on a single line.
 - Numbers can be entered as decimal or hexadecimal. Hexadecimal numbers use the 0xXXX notation form.
 
-**CAUTION!** *MMI file does not get generated if a design does not contain a processor or XPM Memories.*
+**CAUTION!** _MMI file does not get generated if a design does not contain a processor or XPM Memories._
 
 ## **MMI File Syntax**
 
@@ -3199,7 +3215,7 @@ UpdateMEM uses the MMI file as input to direct the translation of data into the 
 <?xml version="1.0" encoding="UTF-8"?>
 <MemInfo Version="1" Minor="0">
  <Processor Endianness="Little" InstPath="design_1_i/microblaze_0">
- <AddressSpace 
+ <AddressSpace
 Name="design_1_i_microblaze_0.design_1_i_microblaze_0_local_memory_dlmb_bram
 _if_cntlr" Begin="0" End="8191">
  <BusBlock>
@@ -3217,7 +3233,7 @@ _if_cntlr" Begin="0" End="8191">
  </AddressSpace>
  </Processor>
  <Processor Endianness="Little" InstPath="design_1_i/microblaze_1">
- <AddressSpace 
+ <AddressSpace
 Name="design_1_i_microblaze_1.design_1_i_microblaze_1_local_memory_dlmb_bram
 _if_cntlr" Begin="0" End="8191">
  <BusBlock>
@@ -3230,6 +3246,7 @@ _if_cntlr" Begin="0" End="8191">
  <DataWidth MSB="31" LSB="16"/>
  <AddressRange Begin="0" End="2047"/>
 ```
+
 ![_page_170_Picture_1](ug898-vivado-embedded-design-2020-1/_page_170_Picture_1.jpeg)
 
 ```
@@ -3239,8 +3256,8 @@ _if_cntlr" Begin="0" End="8191">
  </AddressSpace>
  </Processor>
  <Processor Endianness="Little" InstPath="design_1_i/processing_system7_0">
- <AddressSpace 
-Name="design_1_i_processing_system7_0.design_1_i_axi_bram_ctrl_0" 
+ <AddressSpace
+Name="design_1_i_processing_system7_0.design_1_i_axi_bram_ctrl_0"
 Begin="1073741824" End="1073750015">
  <BusBlock>
  <BitLane MemType="RAMB32" Placement="X2Y18">
@@ -3261,7 +3278,8 @@ Begin="1073741824" End="1073750015">
  </Config>
 </MemInfo>
 ```
-### *Address Map Definitions (Multiple Processor Support)*
+
+### _Address Map Definitions (Multiple Processor Support)_
 
 UpdateMEM supports multiple processors using the following XML tags:
 
@@ -3269,18 +3287,20 @@ UpdateMEM supports multiple processors using the following XML tags:
 <Processor Endianness="Little" InstPath="design_1_i/processing_system7_0">
 </Processor>
 ```
-**IMPORTANT!** *Although Processor Endianness is defined in the MMI file, it is not supported by UpdateMEM.*
 
-### *Address Space Definitions*
+**IMPORTANT!** _Although Processor Endianness is defined in the MMI file, it is not supported by UpdateMEM._
+
+### _Address Space Definitions_
 
 The outermost definition of an address space comprises the following components:
 
 ```
-<AddressSpace 
-Name="design_1_i_processing_system7_0.design_1_i_axi_bram_ctrl_0" 
+<AddressSpace
+Name="design_1_i_processing_system7_0.design_1_i_axi_bram_ctrl_0"
 Begin="1073741824" End="1073750015">
 </AddressSpace>
 ```
+
 The ADDRESS_SPACE and /ADDRESS_SPACE tags define a single contiguous address space. The mandatory Name= following the ADDRESS_SPACE tag provides a symbolic name for the entire address space. Referring to the address space name is the same as referring to the entire contents of the address space.
 
 An MMI file can contain multiple ADDRESS_SPACE definitions, even for the same address space, as long as each ADDRESS_SPACE name is unique.
@@ -3289,9 +3309,9 @@ An MMI file can contain multiple ADDRESS_SPACE definitions, even for the same ad
 
 Next is the beginning and ending address values that the Address Space occupies by using the Begin= and End= pair.
 
-### *BusBlock Definitions (Bus Accesses)*
+### _BusBlock Definitions (Bus Accesses)_
 
-Inside an ADDRESS_SPACE definition are a variable number of sub-block definitions called *BusBlocks*, as shown in the following example:
+Inside an ADDRESS*SPACE definition are a variable number of sub-block definitions called \_BusBlocks*, as shown in the following example:
 
 <BusBlock> </BusBlock>
 
@@ -3299,7 +3319,7 @@ Each Bus Block contains block RAM Bit Lane definitions that are accessed by a pa
 
 The order in which the bus blocks are specified defines which part of the address space a Bus Block occupies. The lowest addressed Bus Block is defined first, and the highest addressed Bus Block is defined last. The top-to-bottom order in which Bus Blocks are defined also controls the order in which UpdateMEM fills those Bus Blocks with data.
 
-### *Bit-Lane Definitions (Memory Device Usage)*
+### _Bit-Lane Definitions (Memory Device Usage)_
 
 A bit-lane definition determines which bits in a CPU bus access are assigned to particular block RAMs. Each definition takes the form of MemType with Placement data, followed by the bit numbers and AddressRange the bit lane occupies. The syntax is, as follows:
 
@@ -3310,7 +3330,8 @@ A bit-lane definition determines which bits in a CPU bus access are assigned to 
  <Parity ON="false" NumBits="0"/>
  </BitLane>
 ```
-**IMPORTANT!** *Although bit-lane parity is defined in the MMI file, it is not supported by UpdateMEM.*
+
+**IMPORTANT!** _Although bit-lane parity is defined in the MMI file, it is not supported by UpdateMEM._
 
 Typically, the bit numbers are given in the following order:
 
@@ -3328,7 +3349,7 @@ Given the Bit Lane order, BRAM7 is set to 0xB4, BRAM6 to 0x7D, and so on until B
 
 ![_page_172_Figure_4](ug898-vivado-embedded-design-2020-1/_page_172_Figure_4.jpeg)
 
-*Figure 97:* **Bit Lane Fill Order**
+_Figure 97:_ **Bit Lane Fill Order**
 
 The Bit Lane definitions must match the hardware configuration. If the MMI is defined differently from the way the hardware actually works, the data retrieved from the memory components will be incorrect.
 
@@ -3348,10 +3369,10 @@ In addition to using correct syntax for bit-lane and BusBlock definitions, you m
 - There cannot be any gaps or overlaps in bit-lane numbering. All bit-lanes in an Address Block must be the same number of bits wide.
 - The bit-lane widths are valid for the memory device specified by the device type keyword.
 - The amount of byte storage occupied by the Bit Lane block RAMs in a BusBlock must equal the range of addresses inferred by the start and end addresses for a BusBlock.
-	- All BusBlocks must be the same number of bytes in size.
-	- A block RAM instance name can be specified only once.
-	- A BusBlock must contain one or more valid bit-lane definitions.
-	- An address Block must contain one or more valid BusBlock definitions.
+  - All BusBlocks must be the same number of bytes in size.
+  - A block RAM instance name can be specified only once.
+  - A BusBlock must contain one or more valid bit-lane definitions.
+  - An address Block must contain one or more valid BusBlock definitions.
 
 UpdateMEM checks for all these conditions and transmits an error message if it detects a violation.
 
@@ -3361,11 +3382,11 @@ XPM is a tool for creating RAM and ROM structures according to user-specified re
 
 XPMs are simple, lightweight, in-line customizable, solutions for common HDL flow use cases. They can also be considered as simple parameterizable IP. XPMs are synthesizable SystemVerilogbased HDL delivered with the Vivado Design Suite.
 
-For details on XPMs, see the *Vivado Design Suite User Guide: System-Level Design Entry* [(UG895](UG895)).
+For details on XPMs, see the _Vivado Design Suite User Guide: System-Level Design Entry_ [(UG895](UG895)).
 
-For details on the various XPMs and their parameterization options, see the *UltraScale Architecture Libraries Guide* ([UG974)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug974-vivado-ultrascale-libraries.pdf).
+For details on the various XPMs and their parameterization options, see the _UltraScale Architecture Libraries Guide_ ([UG974)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug974-vivado-ultrascale-libraries.pdf).
 
-*Note***:** In the 2018.1 Vivado release and beyond, XPMs are enabled automatically in project mode, and in non-project mode are used automatically during synthesis/implementation.
+\*Note**\*:** In the 2018.1 Vivado release and beyond, XPMs are enabled automatically in project mode, and in non-project mode are used automatically during synthesis/implementation.
 
 Because XPMs are used in RTL flows (or non-processor based designs), the UpdateMEM command needs a MEM (.mem) file as an argument; it cannot take an ELF file as an argument.
 
@@ -3402,13 +3423,13 @@ This example copies a pre-existing XPRM template in the next steps into the HDL 
 ![_page_176_Picture_0](ug898-vivado-embedded-design-2020-1/_page_176_Picture_0.jpeg)
 
 - 11. Now you can see the newly created Verilog file in the Sources window.
-![_page_176_Picture_3](ug898-vivado-embedded-design-2020-1/_page_176_Picture_3.jpeg)
+      ![_page_176_Picture_3](ug898-vivado-embedded-design-2020-1/_page_176_Picture_3.jpeg)
 
 - 12. In the Flow Navigator, under Project Manager, click **Language Templates**.
-![_page_176_Figure_5](ug898-vivado-embedded-design-2020-1/_page_176_Figure_5.jpeg)
+      ![_page_176_Figure_5](ug898-vivado-embedded-design-2020-1/_page_176_Figure_5.jpeg)
 
 - 13. The Language Template dialog box opens. In the Search field type xpm and select the template for the appropriate HDL code (VHDL/Verilog), shown in the following figure.
-![_page_177_Picture_0](ug898-vivado-embedded-design-2020-1/_page_177_Picture_0.jpeg)
+      ![_page_177_Picture_0](ug898-vivado-embedded-design-2020-1/_page_177_Picture_0.jpeg)
 
 - 14. Cut and paste the template for the Single Port RAM memory and add the instantiation template to the HDL file. Complete the definition of the HDL file by adding the appropriate entity and/or module definition.
 - 15. Integrate your XPM memory block with the rest of the design. You can use the IP Integrator tool to integrate the XPM memory as a RTL module.
@@ -3421,27 +3442,29 @@ This example copies a pre-existing XPRM template in the next steps into the HDL 
 - 18. If you have a mem file, you can use that to populate the initialization strings of the XPM memory using the following updatemem command as an example:
 
 ```
-updatemem -meminfo <mmi_file_name>.mmi -data <mem_file_name>.mem -bit 
-<bit file 
-name>.bit -proc <path to xpm memory instance> -out <output bit file 
+updatemem -meminfo <mmi_file_name>.mmi -data <mem_file_name>.mem -bit
+<bit file
+name>.bit -proc <path to xpm memory instance> -out <output bit file
 name>.bit
 ```
+
 - 19. You can also use the -debug switch to see the init_strings of the XPM memory. Below is an example of using the -debug switch.
 
 ```
 updatemem -debug -meminfo <mmi_file_name>.mmi -data <mem_file_name>.mem -
-bit <bit 
-file name>.bit -proc <path to xpm memory instance> -out <output bit file 
-name>.bit > 
+bit <bit
+file name>.bit -proc <path to xpm memory instance> -out <output bit file
+name>.bit >
 dmp.txt<
 ```
+
 ![_page_178_Picture_8](ug898-vivado-embedded-design-2020-1/_page_178_Picture_8.jpeg)
 
 <span id="page-179-0"/>![_page_179_Picture_0](ug898-vivado-embedded-design-2020-1/_page_179_Picture_0.jpeg)
 
-## *Appendix A*
+## _Appendix A_
 
-*Appendix A:* Additional Resources and Legal Notices
+_Appendix A:_ Additional Resources and Legal Notices
 
 ## Additional Resources and Legal Notices
 
@@ -3466,44 +3489,45 @@ Xilinx Documentation Navigator provides access to Xilinx documents, videos, and 
 Xilinx Design Hubs provide links to documentation organized by design tasks and other topics, which you can use to learn key concepts and address frequently asked questions. To access the Design Hubs:
 
 - In the Xilinx Documentation Navigator, click the **Design Hubs View** tab.
-<span id="page-180-0"/>![_page_180_Picture_1](ug898-vivado-embedded-design-2020-1/_page_180_Picture_1.jpeg)
+  <span id="page-180-0"/>![_page_180_Picture_1](ug898-vivado-embedded-design-2020-1/_page_180_Picture_1.jpeg)
 
-- On the Xilinx website, see the [Design Hubs](https://www.xilinx.com/cgi-bin/docs/ndoc?t=design+hubs) page. *Note***:** For more information on Documentation Navigator, see the [Documentation Navigator](https://www.xilinx.com/cgi-bin/docs/rdoc?t=docnav) page.
+- On the Xilinx website, see the [Design Hubs](https://www.xilinx.com/cgi-bin/docs/ndoc?t=design+hubs) page. \*Note**\*:** For more information on Documentation Navigator, see the [Documentation Navigator](https://www.xilinx.com/cgi-bin/docs/rdoc?t=docnav) page.
+
 ## **References**
 
 - 1. Zynq-7000 SoC Verification IP Data Sheet ([DS940)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=processing_system7_vip;v=latest;d=ds940-zynq-vip.pdf)
 - 2. Zynq UltraScale+ MPSoC Verification IP [(DS941](DS941))
-- 3. *Zynq UltraScale+ MPSoC: Embedded Design Tutorial* ([UG1209)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1209-embedded-design-tutorial.pdf)
-- 4. *Zynq-7000 SoC: Embedded Design Tutorial* [(UG1165](UG1165))
-- 5. *Triple Modular Redundancy (TMR) LogiCORE IP Product Guide* ([PG268)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=tmr;v=latest;d=pg268-tmr.pdf)
-- 6. *MicroBlaze Debug Module (MDM) LogiCORE IP Product Guide* [(PG115](PG115))
-- 7. *UltraScale Architecture-Based FPGAs Memory IP LogiCORE IP Product Guide* ([PG150)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=ultrascale_memory_ip;v=latest;d=pg150-ultrascale-memory-ip.pdf)
-- 8. *Zynq-7000 SoC Technical Reference Manual* [(UG585](UG585))
-- 9. *Zynq-7000 SoC and 7 series Devices Memory Interface Solutions* ([UG586)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=mig_7series;v=v4_2;d=ug586_7Series_MIS.pdf)
-- 10. *Vitis Unified Software Platform Documentation* [(UG1416](UG1416))
-- 11. *Zynq-7000 SoC Software Developers Guide* ([UG821)](https://www.xilinx.com/cgi-bin/docs/ndoc?t=user_guides;d=ug821-zynq-7000-swdev.pdf)
-- 12. *Vivado Design Suite Tcl Command Reference Guide* [(UG835](UG835))
-- 13. *Zynq-7000 SoC Packaging and Pinout Product Specifications* [(UG865](UG865))
-- 14. *Vivado Design Suite User Guide: Design Flows Overview* ([UG892)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug892-vivado-design-flows-overview.pdf)
-- 15. *Vivado Design Suite User Guide: Using the Vivado IDE* ([UG893)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug893-vivado-ide.pdf)
-- 16. *Vivado Design Suite User Guide: System-Level Design Entry* ([UG895)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug895-vivado-system-level-design-entry.pdf)
-- 17. *Vivado Design Suite User Guide: Synthesis* [(UG901](UG901))
-- 18. *Vivado Design Suite User Guide: Using Constraints* [(UG903](UG903))
-- 19. *Vivado Design Suite User Guide: Dynamic Function eXchange* [(UG909](UG909))
-- 20. *ISE to Vivado Design Suite Migration Guide* [(UG911](UG911))
-- 21. *Zynq-7000 SoC PCB Design Guide* [(UG933](UG933))
-- 22. *Vivado Design Suite Tutorial: Embedded Processor Hardware Design* [(UG940](UG940))
-- 23. *UltraScale Architecture Libraries Guide* ([UG974)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug974-vivado-ultrascale-libraries.pdf)
-- 24. *MicroBlaze Processor Reference Guide* ([UG984)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug984-vivado-microblaze-ref.pdf)
-- 25. *Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator* [(UG994](UG994))
-- 26. *Vivado Design Suite Tutorial: Designing IP Subsystems Using IP Integrator* ([UG995)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug995-vivado-ip-subsystems-tutorial.pdf)
+- 3. _Zynq UltraScale+ MPSoC: Embedded Design Tutorial_ ([UG1209)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1209-embedded-design-tutorial.pdf)
+- 4. _Zynq-7000 SoC: Embedded Design Tutorial_ [(UG1165](UG1165))
+- 5. _Triple Modular Redundancy (TMR) LogiCORE IP Product Guide_ ([PG268)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=tmr;v=latest;d=pg268-tmr.pdf)
+- 6. _MicroBlaze Debug Module (MDM) LogiCORE IP Product Guide_ [(PG115](PG115))
+- 7. _UltraScale Architecture-Based FPGAs Memory IP LogiCORE IP Product Guide_ ([PG150)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=ultrascale_memory_ip;v=latest;d=pg150-ultrascale-memory-ip.pdf)
+- 8. _Zynq-7000 SoC Technical Reference Manual_ [(UG585](UG585))
+- 9. _Zynq-7000 SoC and 7 series Devices Memory Interface Solutions_ ([UG586)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=mig_7series;v=v4_2;d=ug586_7Series_MIS.pdf)
+- 10. _Vitis Unified Software Platform Documentation_ [(UG1416](UG1416))
+- 11. _Zynq-7000 SoC Software Developers Guide_ ([UG821)](https://www.xilinx.com/cgi-bin/docs/ndoc?t=user_guides;d=ug821-zynq-7000-swdev.pdf)
+- 12. _Vivado Design Suite Tcl Command Reference Guide_ [(UG835](UG835))
+- 13. _Zynq-7000 SoC Packaging and Pinout Product Specifications_ [(UG865](UG865))
+- 14. _Vivado Design Suite User Guide: Design Flows Overview_ ([UG892)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug892-vivado-design-flows-overview.pdf)
+- 15. _Vivado Design Suite User Guide: Using the Vivado IDE_ ([UG893)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug893-vivado-ide.pdf)
+- 16. _Vivado Design Suite User Guide: System-Level Design Entry_ ([UG895)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug895-vivado-system-level-design-entry.pdf)
+- 17. _Vivado Design Suite User Guide: Synthesis_ [(UG901](UG901))
+- 18. _Vivado Design Suite User Guide: Using Constraints_ [(UG903](UG903))
+- 19. _Vivado Design Suite User Guide: Dynamic Function eXchange_ [(UG909](UG909))
+- 20. _ISE to Vivado Design Suite Migration Guide_ [(UG911](UG911))
+- 21. _Zynq-7000 SoC PCB Design Guide_ [(UG933](UG933))
+- 22. _Vivado Design Suite Tutorial: Embedded Processor Hardware Design_ [(UG940](UG940))
+- 23. _UltraScale Architecture Libraries Guide_ ([UG974)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug974-vivado-ultrascale-libraries.pdf)
+- 24. _MicroBlaze Processor Reference Guide_ ([UG984)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug984-vivado-microblaze-ref.pdf)
+- 25. _Vivado Design Suite User Guide: Designing IP Subsystems using IP Integrator_ [(UG994](UG994))
+- 26. _Vivado Design Suite Tutorial: Designing IP Subsystems Using IP Integrator_ ([UG995)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug995-vivado-ip-subsystems-tutorial.pdf)
 
 <span id="page-181-0"/>![_page_181_Picture_1](ug898-vivado-embedded-design-2020-1/_page_181_Picture_1.jpeg)
 
-- 27. *Zynq UltraScale+ Device Packaging and Pinouts Product Specification User Guide* [(UG1075](UG1075))
-- 28. *Zynq UltraScale+ Device Technical Reference Manual* [(UG1085](UG1085))
-- 29. *Vivado Design Suite User Guide: Creating and Packaging Custom IP* ([UG1118)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1118-vivado-creating-packaging-custom-ip.pdf)
-- 30. *Zynq UltraScale+ MPSoC: Software Developers Guide* [(UG1137](UG1137))
+- 27. _Zynq UltraScale+ Device Packaging and Pinouts Product Specification User Guide_ [(UG1075](UG1075))
+- 28. _Zynq UltraScale+ Device Technical Reference Manual_ [(UG1085](UG1085))
+- 29. _Vivado Design Suite User Guide: Creating and Packaging Custom IP_ ([UG1118)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1118-vivado-creating-packaging-custom-ip.pdf)
+- 30. _Zynq UltraScale+ MPSoC: Software Developers Guide_ [(UG1137](UG1137))
 
 ## **Please Read: Important Legal Notices**
 

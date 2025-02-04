@@ -1,6 +1,5 @@
 #### **CPRE 488 Embedded System Design (VHDL Overview )**
 
-
 #### **Instructor: Dr. Phillip Jones**
 
 (phjones@iastate.edu)
@@ -129,13 +128,14 @@ A = 1 B = 1 C = 2 D = 2 Ans = 4
  X <= B + Y;
  Ans2 <= Ans1 + X;
                                     Sensitivity list: specify inputs to the
-                                    process. Process is updated when 
+                                    process. Process is updated when
                                     a specified input changes
 ```
 
 ```
  End My_process_2;
 ```
+
 #### END;
 
 ### **Process Example (Multiple Drivers)**
@@ -168,6 +168,7 @@ BEGIN
  End My_process_2;
                         issue.
 ```
+
 Maybe A,X were suppose to be A1,X1. Cut and paste error. Or may need to rethink Hardware structure to remove multiple driver
 
 #### END;
@@ -194,6 +195,7 @@ BEGIN
  End My_process_1;
 END;
 ```
+
 Draw circuit
 
 ![_page_29_Figure_1](VHDL_Overview_S2024/_page_29_Figure_1.jpeg)
@@ -208,25 +210,25 @@ Draw circuit
 
 ![_page_34_Figure_1](VHDL_Overview_S2024/_page_34_Figure_1.jpeg)
 
-BEGIN My_process_1 : process (A,B,X,Y) Begin  **if (B = 0) then C <= A + B; else C <= 1; end if; if (B = 0) then Z <= X + Y; else Z <= 0; end if; if (B = 0) then Ans1 <= A + X; else Ans1 <= 1; end if;** End My_process_1; END; **C** Circuit for My_process_1 **Z Ans1 A B X Y 0 1 0 1 0 1** + + + **1 0 1**
+BEGIN My_process_1 : process (A,B,X,Y) Begin **if (B = 0) then C <= A + B; else C <= 1; end if; if (B = 0) then Z <= X + Y; else Z <= 0; end if; if (B = 0) then Ans1 <= A + X; else Ans1 <= 1; end if;** End My_process_1; END; **C** Circuit for My_process_1 **Z Ans1 A B X Y 0 1 0 1 0 1** + + + **1 0 1**
 
 #### BEGIN
 
- My_process_1 : process (A, B, C, X, Y, Z) Begin
+My_process_1 : process (A, B, C, X, Y, Z) Begin
 
- C <= A or B; Z <= X or Y; Ans <= C and Z;
+C <= A or B; Z <= X or Y; Ans <= C and Z;
 
- End My_process_1; END;
+End My_process_1; END;
 
 ![_page_36_Figure_5](VHDL_Overview_S2024/_page_36_Figure_5.jpeg)
 
 #### BEGIN
 
- My_process_1 : process (A, B, C, X, Y, Z) Begin
+My_process_1 : process (A, B, C, X, Y, Z) Begin
 
- C <= A or B; Z <= X or Y; Ans <= C and Z;
+C <= A or B; Z <= X or Y; Ans <= C and Z;
 
- End My_process_1; END;
+End My_process_1; END;
 
 ![_page_37_Figure_5](VHDL_Overview_S2024/_page_37_Figure_5.jpeg)
 
@@ -234,11 +236,11 @@ BEGIN My_process_1 : process (A,B,X,Y) Begin  **if (B = 0) then C <= A + B; else
 
 #### BEGIN
 
- My_process_1 : process (A, B, C, X, Y, Z) Begin
+My_process_1 : process (A, B, C, X, Y, Z) Begin
 
- C <= A or B; Z <= X or Y; Ans <= C and Z;
+C <= A or B; Z <= X or Y; Ans <= C and Z;
 
- End My_process_1; END;
+End My_process_1; END;
 
 ![_page_38_Figure_5](VHDL_Overview_S2024/_page_38_Figure_5.jpeg)
 
@@ -266,10 +268,10 @@ VHDL on-line tutorials: <https://www.vhdl-online.de/courses/system_design/start>
 ### **Signals and Variables**
 
 - Signals
-	- Updated at the end of a process
+  - Updated at the end of a process
 - Have file scope
 - Variables
-	- Updated instantaneously
+  - Updated instantaneously
 - Have process scope
 
 VHDL on-line tutorials: <https://www.vhdl-online.de/courses/system_design/start>
@@ -278,13 +280,13 @@ VHDL on-line tutorials: <https://www.vhdl-online.de/courses/system_design/start>
 
 - Very common data types
 - std_logic
-	- Single bit value
-	- Values: U, X, 0, 1, Z, W, H, L, -
-	- Example: **signal** A : std_logic;
-	- A <= '1';
+  - Single bit value
+  - Values: U, X, 0, 1, Z, W, H, L, -
+  - Example: **signal** A : std_logic;
+  - A <= '1';
 - Std_logic_vector: is an array of std_logic
-	- Example: **signal** A : std_logic_vector (4 **downto** 0);
-	- A <= "0Z001"
+  - Example: **signal** A : std_logic_vector (4 **downto** 0);
+  - A <= "0Z001"
 
 VHDL on-line tutorials:
 
@@ -416,7 +418,7 @@ VHDL on-line tutorials:
 - mysignal'high (highest value of mysignal's type)
 - mysignal'low
 - Many other attributes
-	- <http://www.cs.umbc.edu/help/VHDL/summary.html>
+  - <http://www.cs.umbc.edu/help/VHDL/summary.html>
 
 ### **Singal vs Varible scope**
 
@@ -438,6 +440,7 @@ My_process_1 : process (B,C,Y)
  Ans <= B + Y;
  End My_process_2;
 ```
+
 VHDL on-line tutorials:
 
 <https://www.vhdl-online.de/courses/system_design/start>
@@ -465,6 +468,7 @@ VHDL on-line tutorials: <https://www.vhdl-online.de/courses/system_design/start>
 ```
  My_process_1 : process (clk)
 ```
+
 Begin
 
 ```
@@ -492,6 +496,7 @@ Begin
  flag_out <= flag_3
 END;
 ```
+
 VHDL on-line tutorials:
 
 <https://www.vhdl-online.de/courses/system_design/start>
@@ -513,6 +518,7 @@ flag_reg(flag_reg'high downto 0)<= flag_reg(flag_reg'high-1 downto 0) & flag_in;
 ```
  My_process_1 : process (clk)
 ```
+
 Begin
 
 ```
@@ -543,6 +549,7 @@ Begin
  flag_out <= flag_2
 END;
 ```
+
 VHDL on-line tutorials:
 
 <https://www.vhdl-online.de/courses/system_design/start>
@@ -724,25 +731,24 @@ z=0
 ![_page_91_Figure_1](VHDL_Overview_S2024/_page_91_Figure_1.jpeg)
 
 - IF THEN ELSE can be mapped to a 2:1 Multiplexer (Mux)
-IF (sel = '0') THEN out_1 <= in_0; ELSE out_1 <= in_1 END IF;
+  IF (sel = '0') THEN out_1 <= in_0; ELSE out_1 <= in_1 END IF;
 
 ![_page_92_Figure_3](VHDL_Overview_S2024/_page_92_Figure_3.jpeg)
 
 - IF THEN ELSE can be mapped to a 2:1 Multiplexer (Mux)
-IF (sel = '0') THEN out_1 <= in_0; ELSE out_1 <= in_1 END IF;
+  IF (sel = '0') THEN out_1 <= in_0; ELSE out_1 <= in_1 END IF;
 
 ![_page_93_Figure_3](VHDL_Overview_S2024/_page_93_Figure_3.jpeg)
 
 - IF THEN ELSE can be mapped to a 2:1 Multiplexer (Mux)
-IF (sel = '0') THEN out_1 <= in_0; ELSE out_1 <= in_1 END IF;
+  IF (sel = '0') THEN out_1 <= in_0; ELSE out_1 <= in_1 END IF;
 
-$\chi^{n}$C${}^{n}$\(\chi^{n}  
-  
+$\chi^{n}$C${}^{n}$\(\chi^{n}
 
 - Mapping a CASE statement to a 4:1 Mux
 
 ```
-CASE sel is 
+CASE sel is
 WHEN "00" =>
  out_1 <= in_0;
 WHEN "01" =>
@@ -755,12 +761,13 @@ WHEN OTHERS =>
  out_1 <= in_0;
 END CASE;
 ```
+
 4:1 Mux sel 4 4 4 4 2 4 x"C" x"D" x"2" x"7" in_0 in_1 in_2 in_3 out_1
 
 - Mapping a CASE statement to a 4:1 Mux
 
 ```
-CASE sel is 
+CASE sel is
 WHEN "00" =>
  out_1 <= in_0;
 WHEN "01" =>
@@ -773,10 +780,11 @@ WHEN OTHERS =>
  out_1 <= in_0;
 END CASE;
 ```
+
 4:1 Mux sel = b"10" 4 4 4 4 2 4 x"C" x"D" x"2" x"7" in_0 in_1 in_2 in_3 out_1
 
 - Mapping a CASE statement to a 4:1 Mux
-![_page_97_Figure_2](VHDL_Overview_S2024/_page_97_Figure_2.jpeg)
+  ![_page_97_Figure_2](VHDL_Overview_S2024/_page_97_Figure_2.jpeg)
 
 0
 
@@ -790,7 +798,7 @@ END CASE;
 
 CASE state is WHEN state_1 => IF (sel = '0') THEN mux_out <= '1'; ELSE mux_out <= '0'; END IF; WHEN state_11 => -- similar code WHEN state_110 => IF (sel = '0') THEN mux_out <= '0'; ELSE mux_out <= '1'; WHEN state_1101 => --similar code END CASE; state = {state_1, state_11, state_110, state_1101} = {"00", "01", "10", "11"} 2:1 Mux 2:1 Mux 2:1 Mux 2:1 Mux sel '1' '0' '0' '1' '0' '1' '1' '1'
 
-102 *- CPRE 488 (Embedded System Design): VHDL Overview* Iowa State University (Ames)
+102 _- CPRE 488 (Embedded System Design): VHDL Overview_ Iowa State University (Ames)
 
 ![_page_98_Figure_4](VHDL_Overview_S2024/_page_98_Figure_4.jpeg)
 
@@ -852,20 +860,21 @@ end process Combinational;
                                                        0/0
                                          0/0 1/0
 ```
+
 # **Network Processing Example: UDP**
 
 #### • UDP – User Datagram Protocol
 
 - Popular protocol for sending data over the internet (TCP is popular another protocol)
 - Typical encapsulated within IP (Internet Protocol)
-	- UDP/IP
+  - UDP/IP
 - Gives no guarantee of delivery
 - Relies on application layer to implement reliability
 - Unlike TCP which has reliably delivery build in.
 - Reference for more info on IP and UDP details
-	- <http://www.freesoft.org/CIE/>
-	- RCFs
-	- Course
+  - <http://www.freesoft.org/CIE/>
+  - RCFs
+  - Course
 
 ### **UDP/IP Packet Format**
 
@@ -901,7 +910,7 @@ Draw out logic, and data flow!!!
 ### **Alert FSM Design**
 
 - Alert signal when the pattern "corn!" is detected – Z = {Alert}
-![_page_111_Figure_2](VHDL_Overview_S2024/_page_111_Figure_2.jpeg)
+  ![_page_111_Figure_2](VHDL_Overview_S2024/_page_111_Figure_2.jpeg)
 
 # **Alert FSM Design**
 
@@ -916,8 +925,8 @@ Draw out logic, and data flow!!!
 
 - Alert signal when the pattern "corn!" is detected
 - Output Packet's Length
-	- Z = {Alert,length_vld,pack_length}
-	- X = {vld,input} : Note "?" is don't care
+  - Z = {Alert,length_vld,pack_length}
+  - X = {vld,input} : Note "?" is don't care
 
 ![_page_113_Figure_5](VHDL_Overview_S2024/_page_113_Figure_5.jpeg)
 
@@ -1046,11 +1055,11 @@ Start
 
 ![_page_141_Figure_1](VHDL_Overview_S2024/_page_141_Figure_1.jpeg)
 
-| c | b | c | o |
-|---|---|---|---|
-| r | n | ! | c |
-| o | r | n | ! |
-| z | c | o | r |
+| c   | b   | c   | o   |
+| --- | --- | --- | --- |
+| r   | n   | !   | c   |
+| o   | r   | n   | !   |
+| z   | c   | o   | r   |
 
 ![_page_142_Figure_2](VHDL_Overview_S2024/_page_142_Figure_2.jpeg)
 
@@ -1058,19 +1067,19 @@ Start
 
 ![_page_143_Figure_2](VHDL_Overview_S2024/_page_143_Figure_2.jpeg)
 
-| c | b | c | o |
-|---|---|---|---|
-| r | n | ! | c |
-| o | r | n | ! |
-| z | c | o | r |
+| c   | b   | c   | o   |
+| --- | --- | --- | --- |
+| r   | n   | !   | c   |
+| o   | r   | n   | !   |
+| z   | c   | o   | r   |
 
 ![_page_144_Figure_2](VHDL_Overview_S2024/_page_144_Figure_2.jpeg)
 
-| c | b | c | o |
-|---|---|---|---|
-| r | n | ! | c |
-| o | r | n | ! |
-| z | c | o | r |
+| c   | b   | c   | o   |
+| --- | --- | --- | --- |
+| r   | n   | !   | c   |
+| o   | r   | n   | !   |
+| z   | c   | o   | r   |
 
 ![_page_145_Figure_2](VHDL_Overview_S2024/_page_145_Figure_2.jpeg)
 
@@ -1161,8 +1170,8 @@ Start
 - Moore: Output is only a function of the current state
 - Example: vending machine
 - Events (assume all items cost 1 coin):
-	- Insert Coin
-	- Make selection
+  - Insert Coin
+  - Make selection
 
 ![_page_166_Figure_6](VHDL_Overview_S2024/_page_166_Figure_6.jpeg)
 

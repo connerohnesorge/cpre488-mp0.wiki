@@ -1,4 +1,4 @@
-# 
+#
 
 ## Bi-Directional Logic Level Converter Hookup Guide
 
@@ -10,7 +10,7 @@ To get over this obstacle you need a device that can shift 3.3V up to 5V or 5V d
 
 ![](_page_0_Picture_6.jpeg)
 
-Though they're share the same shape and size, this bi-directional logic level converter shouldn't be confused with the more "uni-directional" version. This converter can pass data from high to low *and/or* low to high on **all channels**. It's perfect for level-shifting between devices that are sharing a data wire, like I C or a one-wire interface. 2
+Though they're share the same shape and size, this bi-directional logic level converter shouldn't be confused with the more "uni-directional" version. This converter can pass data from high to low _and/or_ low to high on **all channels**. It's perfect for level-shifting between devices that are sharing a data wire, like I C or a one-wire interface. 2
 
 ## Covered In This Tutorial
 
@@ -30,9 +30,9 @@ If you take a peak at the board's schematic, you'd find that the bi-directional 
 
 ![](_page_1_Figure_3.jpeg)
 
-*The bi-directional level-shifting circuit used on all four channels of the BD-LLC.*
+_The bi-directional level-shifting circuit used on all four channels of the BD-LLC._
 
-Through some semiconductor magic, this circuit can shift a low voltage signal to high *and/or* shift a high-voltage signal to a low voltage. A 0V signal on one end remains a 0V signal on the other. For a complete analysis of this circuit, check out this excellent Philips Application Note AN97055.
+Through some semiconductor magic, this circuit can shift a low voltage signal to high _and/or_ shift a high-voltage signal to a low voltage. A 0V signal on one end remains a 0V signal on the other. For a complete analysis of this circuit, check out this excellent Philips Application Note AN97055.
 
 ### The Pinout
 
@@ -44,15 +44,15 @@ The pins are labeled on both the bottom and top sides of the board, and organize
 
 #### Voltage Inputs
 
-The pins labeled *HV*, *LV*, and two *GND*'s provide high and low **voltage references** to the board. Supplying a steady, regulated voltage to both of these inputs is **required**.
+The pins labeled _HV_, _LV_, and two _GND_'s provide high and low **voltage references** to the board. Supplying a steady, regulated voltage to both of these inputs is **required**.
 
-The voltage supplied to the *HV* and *GND* inputs should be higher than that supplied to the *LV* side. For example, if you're interfacing from 5V to 3.3V, the voltage on the *HV* pin should be 5V, and the voltage on *LV* sould be 3.3V.
+The voltage supplied to the _HV_ and _GND_ inputs should be higher than that supplied to the _LV_ side. For example, if you're interfacing from 5V to 3.3V, the voltage on the _HV_ pin should be 5V, and the voltage on _LV_ sould be 3.3V.
 
 #### Data Channels
 
-There are four separate data channels on the BD-LLC, each capable of shifting data to and from high and low voltages. These pins are labeled *HV1*, *LV1*, *HV2*, *LV2*, *HV3*, *LV3*, *HV4*, and *LV4*. The number at the end of each label designates the channel of the pin, and the *HV* or *LV* prefix determines whether it's on the high or low side of the channel.
+There are four separate data channels on the BD-LLC, each capable of shifting data to and from high and low voltages. These pins are labeled _HV1_, _LV1_, _HV2_, _LV2_, _HV3_, _LV3_, _HV4_, and _LV4_. The number at the end of each label designates the channel of the pin, and the _HV_ or _LV_ prefix determines whether it's on the high or low side of the channel.
 
-A low-voltage signal sent in to *LV1*, for example, will be shifted up to the higher voltage and sent out *HV1*. Something sent in *HV3* will be shifted down and sent out of *LV3*. Use as many of these channels as your project requires. You don't have to use every single one.
+A low-voltage signal sent in to _LV1_, for example, will be shifted up to the higher voltage and sent out _HV1_. Something sent in _HV3_ will be shifted down and sent out of _LV3_. Use as many of these channels as your project requires. You don't have to use every single one.
 
 Keep in mind that these level shifters are **purely digital**. They can't map an analog voltage from one max voltage to another.
 
@@ -68,13 +68,13 @@ Once your BD-LLC is soldered up, it's time to hook it up. Your hookup will proba
 
 #### Using the BD-LLC for Serial
 
-Although you won't be taking advantage of the BD-LCC's bi-directional abilities, it's perfectly fine to use the board to shift serial communication. Serial usually requires two signal wires – *RX* (receive) and *TX* (transmit) – which both have a defined direction. These signals can be passed through any of the four channels on the BD-LLC.
+Although you won't be taking advantage of the BD-LCC's bi-directional abilities, it's perfectly fine to use the board to shift serial communication. Serial usually requires two signal wires – _RX_ (receive) and _TX_ (transmit) – which both have a defined direction. These signals can be passed through any of the four channels on the BD-LLC.
 
 Let's say, for example, you want to hookup an Electric Imp Breakout Board (which has a 3.6V maximum input voltage) to an Arduino Uno via their UARTs. Here's one possible hook up:
 
 ![](_page_3_Picture_1.jpeg)
 
-Make sure *LV* is powered at 3.3V, and *HV* is at 5V. Double-check that the channels match up, and a-shifting you will go! You've even got two extra channels to shift as you please.
+Make sure _LV_ is powered at 3.3V, and _HV_ is at 5V. Double-check that the channels match up, and a-shifting you will go! You've even got two extra channels to shift as you please.
 
 ## Using the BD-LLC for SPI
 

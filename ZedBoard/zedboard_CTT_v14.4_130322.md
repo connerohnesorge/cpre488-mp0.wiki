@@ -2,9 +2,9 @@
 
 # **ZedBoard: Zynq-7000 AP SoC Concepts, Tools, and Techniques**
 
-# *A Hands-On Guide to Effective Embedded System Design*
+# _A Hands-On Guide to Effective Embedded System Design_
 
-**ZedBoard (v14.4)** 
+**ZedBoard (v14.4)**
 
 ![_page_0_Picture_4](_page_0_Picture_4.jpeg)
 
@@ -23,7 +23,7 @@ The information disclosed to you hereunder (the "Materials") is provided solely 
 The following table shows the revision history for this document.
 
 | Date       | Version | Revision                                                                                                                                                                                                                                                                                  |
-|------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 08/20/2012 | 14.1    | First version.                                                                                                                                                                                                                                                                            |
 | 10/15/2012 | 14.3    | Update for Xilinx ISE 14.3.                                                                                                                                                                                                                                                               |
 | 01/10/2013 | 14.3    | Links to examples added in Chapter 6.                                                                                                                                                                                                                                                     |
@@ -34,7 +34,7 @@ The following table shows the revision history for this document.
 #### **Table of Contents**
 
 | Chapter 1<br>1.1                                                            | Introduction<br><br>About this Guide<br>                                                                                                                                                                                                                                                                                                                                                               | 6<br>6                |
-|-----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------- |
 | 1.1.1<br>1.1.2<br>1.1.3<br>1.2<br>1.3<br>1.3.1<br>1.3.2<br>Chapter 2<br>2.1 | Take a Test Drive!<br>Additional Documentation<br><br>Training Labs<br><br>How Zynq AP SoC and Xilinx software Simplify Embedded Processor Design<br><br>What You Need to Set Up Before Starting<br><br>Software Installation Requirements:<br>10<br>Hardware Requirements for this Guide<br>11<br>Embedded System Design Using the Zynq Processing System<br>12<br>Embedded System Construction<br>14 | 7<br>7<br>7<br>7<br>9 |
 | 2.1.1<br>System                                                             | Take a Test Drive! Creating a New Embedded Project With a Zynq Processing<br>14                                                                                                                                                                                                                                                                                                                        |                       |
 | 2.1.2                                                                       | Take a Test Drive! Exporting to SDK<br>23                                                                                                                                                                                                                                                                                                                                                              |                       |
@@ -53,59 +53,59 @@ The following table shows the revision history for this document.
 
 ![_page_3_Picture_0](_page_3_Picture_0.jpeg)
 
-| Figure 2-1: Design Flow for Zynq13                                                 |  |
-|------------------------------------------------------------------------------------|--|
-| Figure 2-2: New Project Wizard Part Selection15                                    |  |
-| Figure 2-3: PlanAhead GUI16                                                        |  |
-| Figure 2-4: Platform Studio dialog box<br>17                                       |  |
-| Figure 2-5: Create New Project BSB Wizard18                                        |  |
-| Figure 2-6: Peripheral Configuration Wizard19                                      |  |
-| Figure 2-7:Processing System 7 in the Bus Interface tab<br>20                      |  |
-| Figure 2-8: System Assembly View of the Zynq Processing System Block Diagram<br>21 |  |
-| Figure 2-9: Selecting ZedBoard Template<br>22                                      |  |
-| Figure 2-10: Updated Zynq Block Diagram23                                          |  |
-| Figure 2-11: Address Map in SDK system.xml Tab<br>24                               |  |
-| Figure 2-12: ZedBoard Power switch and Jumper settings25                           |  |
-| Figure 2-13:Serial Terminal Settings26                                             |  |
-| Figure 2-14:Application Project Wizard<br>27                                       |  |
-| Figure 2-15:Hello World from Available Templates<br>28                             |  |
-| Figure 2-16: Successful Build<br>29                                                |  |
-| Figure 2-17:"Hello World" on the Serial Terminal<br>30                             |  |
-| Figure 3-1: Block Diagram33                                                        |  |
-| Figure 3-2:Completed Port Connections<br>36                                        |  |
-| Figure 3-3:Processing_system7_0 Expanded and M_AXI_GPO_ACLK Connected<br>37        |  |
-| Figure 3-4:Interrupt Connection Dialog Box<br>38                                   |  |
-| Figure 3-5:Timer Interrupt Connected on the PL side38                              |  |
-| Figure 3-6:Connected chipscope_axi_monitor38                                       |  |
-| Figure 3-7: GPIO Port Not Connected to External Ports39                            |  |
-| Figure 3-8: Design Rule Check Warnings39                                           |  |
-| Figure 3-9: system.ucf File Added<br>40                                            |  |
-| Figure 3-10:Program FPGA Dialog Box42                                              |  |
-| Figure 4-1: Debug Perspective Suspended<br>43                                      |  |
-| Figure 4-2: Trigger Setup Window, MON_AXI_ARVALID Setting<br>45                    |  |
-| Figure 4-3: Trigger Condition Dialog Box46                                         |  |
-| Figure 4-4:Waveform captured in Chipscope47                                        |  |
-| Figure 5-1: Linux Boot Process on the ZedBoard<br>50                               |  |
-| Figure 5-2:Jumper Settings to boot in JTAG mode<br>51                              |  |
-| Figure 5-3:Creating a Zynq QSPI Boot Image<br>55                                   |  |
-| Figure 5-4: Serial Terminal Window showing QSPI programming<br>57                  |  |
-| Figure 5-5:Serial Terminal Window showing Linux Booting58                          |  |
-| Figure 5-6:Jumper Settings to boot from SD Card<br>58                              |  |
-| Figure 5-7: New Project Selection60                                                |  |
-| Figure 5-8: Application Project<br>61                                              |  |
-| Figure 5-9:Add An Empty Application<br>62                                          |  |
-| Figure 5-10:Import .c file<br>63                                                   |  |
-| Figure 5-11: Select hello_world_linux.c<br>64                                      |  |
-| Figure 5-12:Serial Teriminal Window showing Linux Booting65                        |  |
-| Figure 5-13: Serial Terminal Window showing hello_world_linux running66            |  |
-| Figure 5-14: New Project Wizard Part Selection67                                   |  |
-| Figure 5-15: PlanAhead GUI68                                                       |  |
-| Figure 5-16: Platform Studio dialog box<br>69                                      |  |
-| Figure 5-17:Create New Project BSB Wizard70                                        |  |
-| Figure 5-18: Peripheral Configuration Wizard71                                     |  |
-| Figure 5-19: New Project Selection73                                               |  |
-| Figure 5-20:Add An Empty Application<br>74                                         |  |
-| Figure 5-21:Import .c file<br>75                                                   |  |
+| Figure 2-1: Design Flow for Zynq13                                                 |     |
+| ---------------------------------------------------------------------------------- | --- |
+| Figure 2-2: New Project Wizard Part Selection15                                    |     |
+| Figure 2-3: PlanAhead GUI16                                                        |     |
+| Figure 2-4: Platform Studio dialog box<br>17                                       |     |
+| Figure 2-5: Create New Project BSB Wizard18                                        |     |
+| Figure 2-6: Peripheral Configuration Wizard19                                      |     |
+| Figure 2-7:Processing System 7 in the Bus Interface tab<br>20                      |     |
+| Figure 2-8: System Assembly View of the Zynq Processing System Block Diagram<br>21 |     |
+| Figure 2-9: Selecting ZedBoard Template<br>22                                      |     |
+| Figure 2-10: Updated Zynq Block Diagram23                                          |     |
+| Figure 2-11: Address Map in SDK system.xml Tab<br>24                               |     |
+| Figure 2-12: ZedBoard Power switch and Jumper settings25                           |     |
+| Figure 2-13:Serial Terminal Settings26                                             |     |
+| Figure 2-14:Application Project Wizard<br>27                                       |     |
+| Figure 2-15:Hello World from Available Templates<br>28                             |     |
+| Figure 2-16: Successful Build<br>29                                                |     |
+| Figure 2-17:"Hello World" on the Serial Terminal<br>30                             |     |
+| Figure 3-1: Block Diagram33                                                        |     |
+| Figure 3-2:Completed Port Connections<br>36                                        |     |
+| Figure 3-3:Processing_system7_0 Expanded and M_AXI_GPO_ACLK Connected<br>37        |     |
+| Figure 3-4:Interrupt Connection Dialog Box<br>38                                   |     |
+| Figure 3-5:Timer Interrupt Connected on the PL side38                              |     |
+| Figure 3-6:Connected chipscope_axi_monitor38                                       |     |
+| Figure 3-7: GPIO Port Not Connected to External Ports39                            |     |
+| Figure 3-8: Design Rule Check Warnings39                                           |     |
+| Figure 3-9: system.ucf File Added<br>40                                            |     |
+| Figure 3-10:Program FPGA Dialog Box42                                              |     |
+| Figure 4-1: Debug Perspective Suspended<br>43                                      |     |
+| Figure 4-2: Trigger Setup Window, MON_AXI_ARVALID Setting<br>45                    |     |
+| Figure 4-3: Trigger Condition Dialog Box46                                         |     |
+| Figure 4-4:Waveform captured in Chipscope47                                        |     |
+| Figure 5-1: Linux Boot Process on the ZedBoard<br>50                               |     |
+| Figure 5-2:Jumper Settings to boot in JTAG mode<br>51                              |     |
+| Figure 5-3:Creating a Zynq QSPI Boot Image<br>55                                   |     |
+| Figure 5-4: Serial Terminal Window showing QSPI programming<br>57                  |     |
+| Figure 5-5:Serial Terminal Window showing Linux Booting58                          |     |
+| Figure 5-6:Jumper Settings to boot from SD Card<br>58                              |     |
+| Figure 5-7: New Project Selection60                                                |     |
+| Figure 5-8: Application Project<br>61                                              |     |
+| Figure 5-9:Add An Empty Application<br>62                                          |     |
+| Figure 5-10:Import .c file<br>63                                                   |     |
+| Figure 5-11: Select hello_world_linux.c<br>64                                      |     |
+| Figure 5-12:Serial Teriminal Window showing Linux Booting65                        |     |
+| Figure 5-13: Serial Terminal Window showing hello_world_linux running66            |     |
+| Figure 5-14: New Project Wizard Part Selection67                                   |     |
+| Figure 5-15: PlanAhead GUI68                                                       |     |
+| Figure 5-16: Platform Studio dialog box<br>69                                      |     |
+| Figure 5-17:Create New Project BSB Wizard70                                        |     |
+| Figure 5-18: Peripheral Configuration Wizard71                                     |     |
+| Figure 5-19: New Project Selection73                                               |     |
+| Figure 5-20:Add An Empty Application<br>74                                         |     |
+| Figure 5-21:Import .c file<br>75                                                   |     |
 
 ![_page_4_Picture_0](_page_4_Picture_0.jpeg)
 
@@ -117,7 +117,7 @@ The following table shows the revision history for this document.
 
 This document provides an introduction to using the Xilinx® ISE® WebPACK software to build a Zynq™-7000 All Programmable SoC (AP SoC) design. The examples target the ZedBoard [(http://www.zedboard.org)](http://www.zedboard.org/) using ISE Design Suite 14.4.
 
-*Note:* The Test Drives in this document were created using Microsoft Windows 7 64-bit operating system. Other versions of Windows might provide varied results.
+_Note:_ The Test Drives in this document were created using Microsoft Windows 7 64-bit operating system. Other versions of Windows might provide varied results.
 
 The Zynq-7000 family is the world's first All Programmable SoC. This innovative class of product combines an industry-standard ARM® dual-core Cortex™-A9 MPCore™ processing system with Xilinx 28 nm unified programmable logic architecture. This processor-centric architecture delivers a complete embedded processing platform that offers developers ASIC levels of performance and power consumption, the flexibility of an FPGA, and the ease of programmability of a microprocessor.
 
@@ -179,12 +179,12 @@ The ISE WebPACK tools include PlanAhead, Xilinx Platform Studio and the Software
 
 PlanAhead software provides a central cockpit for design entry in RTL, synthesis and verification. PlanAhead offers integration with XPS for embedded processor design (including access to the Xilinx IP catalog), and SDK to complete the embedded processor software design. Implementation is achieved through integration with the ISE tool flow. The implementation flow of your design may be centrally launched from the PlanAhead GUI.
 
-- For more information on the embedded design process as it relates to XPS, see the "Design Process Overview" in the *Embedded System Tools*
-![_page_8_Picture_0](_page_8_Picture_0.jpeg)
+- For more information on the embedded design process as it relates to XPS, see the "Design Process Overview" in the _Embedded System Tools_
+  ![_page_8_Picture_0](_page_8_Picture_0.jpeg)
 
-*Reference Manual (UG111)***:** <http://www.xilinx.com/support/documentation/xilinx14_4/est_rm.pdf>
+\*Reference Manual (UG111)**\*:** <http://www.xilinx.com/support/documentation/xilinx14_4/est_rm.pdf>
 
-*Note:* For this version of the Zynq development tools, direct simulation of the Processing System is not available.
+_Note:_ For this version of the Zynq development tools, direct simulation of the Processing System is not available.
 
 # Xilinx Platform Studio
 
@@ -292,18 +292,18 @@ Start the PlanAhead tool,
 
 ![_page_14_Picture_0](_page_14_Picture_0.jpeg)
 
-| Wizard Screen       | System Property                                                                                 | Setting or Command to Use                                                   |  |  |
-|---------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|--|--|
-| Project Name        | Project name                                                                                    | Specify the project name.                                                   |  |  |
-|                     | Project location                                                                                | Specify the directory in which to store<br>the project files.               |  |  |
-|                     | Create Project Subdirectory                                                                     | Leave this checked.                                                         |  |  |
-| Project Type        | Specify the type of sources for<br>your design. You can start with<br>RTL or a synthesized EDIF | Use the default selection, RTL Project.                                     |  |  |
-| Add Sources         | Do not make any changes on this screen.                                                         |                                                                             |  |  |
-| Add Existing IP     | Do not make any changes on this screen.                                                         |                                                                             |  |  |
-| Add Constraints     | Do not make any changes on this screen.                                                         |                                                                             |  |  |
-| Default Part        | Specify                                                                                         | Select Boards.                                                              |  |  |
-|                     | Board                                                                                           | Select ZedBoard Zynq Evaluation and<br>Development Kit                      |  |  |
-| New Project Summary | Project summary                                                                                 | Review the project summary before<br>clicking Finish to create the project. |  |  |
+| Wizard Screen       | System Property                                                                                 | Setting or Command to Use                                                   |     |     |
+| ------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --- | --- |
+| Project Name        | Project name                                                                                    | Specify the project name.                                                   |     |     |
+|                     | Project location                                                                                | Specify the directory in which to store<br>the project files.               |     |     |
+|                     | Create Project Subdirectory                                                                     | Leave this checked.                                                         |     |     |
+| Project Type        | Specify the type of sources for<br>your design. You can start with<br>RTL or a synthesized EDIF | Use the default selection, RTL Project.                                     |     |     |
+| Add Sources         | Do not make any changes on this screen.                                                         |                                                                             |     |     |
+| Add Existing IP     | Do not make any changes on this screen.                                                         |                                                                             |     |     |
+| Add Constraints     | Do not make any changes on this screen.                                                         |                                                                             |     |     |
+| Default Part        | Specify                                                                                         | Select Boards.                                                              |     |     |
+|                     | Board                                                                                           | Select ZedBoard Zynq Evaluation and<br>Development Kit                      |     |     |
+| New Project Summary | Project summary                                                                                 | Review the project summary before<br>clicking Finish to create the project. |     |     |
 
 ![_page_14_Figure_2](_page_14_Figure_2.jpeg)
 
@@ -311,9 +311,9 @@ Start the PlanAhead tool,
 
 <span id="page-14-0"/>
 
-| © Copyright 2013 Xilinx |                                               |           |  |  |
-|-------------------------|-----------------------------------------------|-----------|--|--|
-| Page 15                 | Zynq ZedBoard Concepts, Tools, and Techniques | 3/22/2013 |  |  |
+| © Copyright 2013 Xilinx |                                               |           |     |     |
+| ------------------------ | --------------------------------------------- | --------- | --- | --- |
+| Page 15                  | Zynq ZedBoard Concepts, Tools, and Techniques | 3/22/2013 |     |     |
 
 ![_page_15_Picture_0](_page_15_Picture_0.jpeg)
 
@@ -324,7 +324,7 @@ When you click **Finish**, the New Project wizard closes and the project you jus
 <span id="page-15-0"/>You'll now use the Add Sources wizard to create an embedded processor project.
 
 - 1. Click **Add Sources** in the Project Manager.
-The Add Sources wizard opens.
+     The Add Sources wizard opens.
 
 - 2. Select the **Add or Create Embedded Sources** option and click **Next**.
 - 3. In the Add or Create Embedded Source window, click **Create Sub-Design**.
@@ -341,15 +341,15 @@ The PlanAhead design tool creates your embedded design source project. It recogn
 You can design a new embedded system in XPS using either of two methods:
 
 - Using the Base System Builder (BSB) Wizard
-In the BSB Wizard, you can select and configure and add default peripherals to the fabric. Xilinx recommends using the BSB wizard to create the foundation for any new embedded design project.
+  In the BSB Wizard, you can select and configure and add default peripherals to the fabric. Xilinx recommends using the BSB wizard to create the foundation for any new embedded design project.
 
 - Creating a Blank Project
-With this option, you must manually add Processing System 7 to your design and configure the I/O interface.
+  With this option, you must manually add Processing System 7 to your design and configure the I/O interface.
 
 #### **2.1.1.1 Designing a New Embedded System Using the BSB Wizard**
 
 - 1. The dialog box opens, and asks if you want to create a Base System using the BSB Wizard. Select **Yes.**
-![_page_16_Picture_9](_page_16_Picture_9.jpeg)
+     ![_page_16_Picture_9](_page_16_Picture_9.jpeg)
 
 **Figure 2-4: Platform Studio dialog box**
 
@@ -365,7 +365,7 @@ With this option, you must manually add Processing System 7 to your design and c
 ![_page_18_Picture_0](_page_18_Picture_0.jpeg)
 
 | Wizard Screen                 | System Property                  | Setting or Command to Use                                                                                                                                         |
-|-------------------------------|----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------- | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Board and System<br>Selection | Board                            | Use the default option to create a system<br>for ZedBoard Zynq Evaluation and<br>Development Kit.                                                                 |
 |                               |                                  | Note: This is pre-populated because you<br>selected this board in the PlanAhead tool.                                                                             |
 |                               | Board Configuration              | This information is pre-populated based<br>on your board selection                                                                                                |
@@ -376,8 +376,8 @@ With this option, you must manually add Processing System 7 to your design and c
 
 <span id="page-18-0"/>
 
-|         | © Copyright 2013 Xilinx                       |           |
-|---------|-----------------------------------------------|-----------|
+|         | © Copyright 2013 Xilinx                      |           |
+| ------- | --------------------------------------------- | --------- |
 | Page 19 | Zynq ZedBoard Concepts, Tools, and Techniques | 3/22/2013 |
 
 ![_page_19_Picture_0](_page_19_Picture_0.jpeg)
@@ -390,7 +390,7 @@ With this option, you must manually add Processing System 7 to your design and c
 If you have already created a default embedded system using the BSB wizard, skip this section and move on to the following section, Exporting to SDK.
 
 - 1. In the dialog box that opens to ask if you want to create a Base System using the BSB wizard, click **No**.
-A dialog box opens, asking if you want to add one processing_system7 4.0.2.a instance to your design.
+     A dialog box opens, asking if you want to add one processing_system7 4.0.2.a instance to your design.
 
 - 2. Click **Yes** to add the processor instance.
 - 3. Click the **Bus Interfaces** tab. Notice that processing_system7 was added.
@@ -400,7 +400,7 @@ A dialog box opens, asking if you want to add one processing_system7 4.0.2.a ins
 #### **Figure 2-7:Processing System 7 in the Bus Interface tab**
 
 - <span id="page-19-0"/>4. Click the Zynq tab in the System Assembly View to open the Zynq Processing System block diagram.
-![_page_20_Picture_0](_page_20_Picture_0.jpeg)
+  ![_page_20_Picture_0](_page_20_Picture_0.jpeg)
 
 ![_page_20_Figure_1](ZedBoard/zedboard_CTT_v14.4_130322/_page_20_Figure_1.jpeg)
 
@@ -413,7 +413,7 @@ Review the contents of the block diagram. The green colored blocks in the Zynq P
 The Import Zynq Configurations dialog box opens.
 
 - 6. Select a configuration template file for ZedBoard. The template selected by default is the one in the installation path on your local machine that corresponds to the ZedBoard.
-![_page_21_Picture_0](_page_21_Picture_0.jpeg)
+     ![_page_21_Picture_0](_page_21_Picture_0.jpeg)
 
 **Figure 2-9: Selecting ZedBoard Template**
 
@@ -428,7 +428,7 @@ The Import Zynq Configurations dialog box opens.
 **Figure 2-10: Updated Zynq Block Diagram**
 
 - <span id="page-22-1"/>10. In the block diagram, click the green **I/O Peripherals** box.
-Many peripherals are now enabled in the Processing System with some MIO pins assigned to them per the ZedBoard layout. For example, UART1 is enabled and UART0 is disabled. This is because UART1 is connected to the USB - UART connector through UART to the USB converter chip on the ZedBoard.
+  Many peripherals are now enabled in the Processing System with some MIO pins assigned to them per the ZedBoard layout. For example, UART1 is enabled and UART0 is disabled. This is because UART1 is connected to the USB - UART connector through UART to the USB converter chip on the ZedBoard.
 
 - 11. Close the Zynq PS MIO Configurations window.
 - 12. Close the XPS window. The active PlanAhead tool session updates with the project settings.
@@ -438,10 +438,10 @@ Many peripherals are now enabled in the Processing System with some MIO pins ass
 In this test drive, you will launch SDK from the PlanAhead tool.
 
 - 1. Under **Design Sources** in the Sources pane, select and right-click **system (system.xmp)** and select **Create Top HDL**.PlanAhead defaults to Verilog. One can choose VHDL if desired. For this test drive, the default setting will be kept.
-PlanAhead generates the system_stub.v top-level module for the design.
+     PlanAhead generates the system_stub.v top-level module for the design.
 
 - 2. In the PlanAhead tool, Select **File > Export > Export Hardware for SDK**.
-The Export Hardware dialog box opens. By default, the Export Hardware check box is checked.
+     The Export Hardware dialog box opens. By default, the Export Hardware check box is checked.
 
 - 3. Check the **Launch SDK** check box. Leave everything else as default.
 - 4. Click **OK**; SDK opens.
@@ -473,47 +473,47 @@ Now you can start developing the software for your project using SDK. The next s
 - 1. Connect the 12V AC/DC converter power cable to the ZedBoard barrel jack.
 - 2. Connect a USB micro cable between the Windows Host machine and the ZedBoard JTAG (J17).
 - 3. Connect a USB micro cable to the USB UART connector (J14) on the ZedBoard with the Windows Host machine. This is used for USB to serial transfer.
-- 4. Power on the board using the switch indicated in [Figure 2-12: ZedBoard Power](#page-24-1)  [switch and Jumper settings.](#page-24-1)
+- 4. Power on the board using the switch indicated in [Figure 2-12: ZedBoard Power](#page-24-1) [switch and Jumper settings.](#page-24-1)
 
 If this is your first time starting up the ZedBoard with the USB UART connected to your Windows PC, you may need to install the Cypress USB-to-UART device drivers. Please refer to the Cypress USB-to-UART Setup Guide on ZedBoard.org for more information:
 
 <http://www.zedboard.org/documentation>
 
-**IMPORTANT:** *Ensure that jumpers JP7 to JP11 are set as shown in the figure for the JTAG configuration mode.* 
+**IMPORTANT:** _Ensure that jumpers JP7 to JP11 are set as shown in the figure for the JTAG configuration mode._
 
 ![_page_24_Figure_9](_page_24_Figure_9.jpeg)
 
 #### **Figure 2-12: ZedBoard Power switch and Jumper settings**
 
 - <span id="page-24-1"/>5. Open SDK in case it is not already open.
-![_page_25_Picture_0](_page_25_Picture_0.jpeg)
+  ![_page_25_Picture_0](_page_25_Picture_0.jpeg)
 
 - 6. Open a serial communication utility for the COM port assigned on your system.
-*Note:* The default configuration for Zynq Processing System is: Baud rate 115200; 8 bit; Parity: none; Stop: 1 bit; Flow control: none. As mentioned in the Software Requirements section, third party serial terminal emulators can be used in place of the SDK terminal and is required for certain test drives.
+     _Note:_ The default configuration for Zynq Processing System is: Baud rate 115200; 8 bit; Parity: none; Stop: 1 bit; Flow control: none. As mentioned in the Software Requirements section, third party serial terminal emulators can be used in place of the SDK terminal and is required for certain test drives.
 
 To open a serial communication terminal in SDK:
 
-Select **Window > Show view > Terminal** and click in the console view area**.**  Configure it with the parameters as shown below (replacing COM7 with the appropriate COM port number, verify using Control Panel > Device Manager).
+Select **Window > Show view > Terminal** and click in the console view area**.** Configure it with the parameters as shown below (replacing COM7 with the appropriate COM port number, verify using Control Panel > Device Manager).
 
 **Figure 2-13:Serial Terminal Settings**
 
 - <span id="page-25-0"/>7. In SDK, select **File > New > Application Project**.
-This will open the New Project Wizard.
+  This will open the New Project Wizard.
 
 - 8. Use the information in the table below to make your selections on the wizard screens.
-![_page_26_Picture_0](_page_26_Picture_0.jpeg)
+     ![_page_26_Picture_0](_page_26_Picture_0.jpeg)
 
-| Wizard Screen       | System Property       | Setting or Command to USe       |  |  |  |
-|---------------------|-----------------------|---------------------------------|--|--|--|
-| Application Project | Project name          | Hello_world                     |  |  |  |
-|                     | Use default location  | Check this option               |  |  |  |
-|                     | Hardware Platform     | system_hw_platform              |  |  |  |
-|                     | Processor             | ps7_cortexa9_0                  |  |  |  |
-|                     | OS platform           | Standalone                      |  |  |  |
-|                     | Language              | C                               |  |  |  |
-|                     | Board Support Package | Create New<br>: Hello_world_bsp |  |  |  |
-| Click Next          |                       |                                 |  |  |  |
-| Templates           | Available Templates   | Hello World                     |  |  |  |
+| Wizard Screen       | System Property       | Setting or Command to USe       |     |     |     |
+| ------------------- | --------------------- | ------------------------------- | --- | --- | --- |
+| Application Project | Project name          | Hello_world                     |     |     |     |
+|                     | Use default location  | Check this option               |     |     |     |
+|                     | Hardware Platform     | system_hw_platform              |     |     |     |
+|                     | Processor             | ps7_cortexa9_0                  |     |     |     |
+|                     | OS platform           | Standalone                      |     |     |     |
+|                     | Language              | C                               |     |     |     |
+|                     | Board Support Package | Create New<br>: Hello_world_bsp |     |     |     |
+| Click Next          |                       |                                 |     |     |     |
+| Templates           | Available Templates   | Hello World                     |     |     |     |
 
 <span id="page-26-0"/>**Figure 2-14:Application Project Wizard**
 
@@ -522,10 +522,10 @@ This will open the New Project Wizard.
 **Figure 2-15:Hello World from Available Templates**
 
 - <span id="page-27-0"/>9. When you click **Finish**, the New Project wizard closes.
-By doing so, the Hello_world application project and Hello_world_bsp BSP project get created under the project explorer. Both the Hello_world application, and its BSP are compiled automatically and the .elf file is generated. You can open the newly generated *helloworld.c* file to view the C code in the Hello_World application under the *src* folder. Notice it looks like every other Hello World program.
+  By doing so, the Hello*world application project and Hello_world_bsp BSP project get created under the project explorer. Both the Hello_world application, and its BSP are compiled automatically and the .elf file is generated. You can open the newly generated \_helloworld.c* file to view the C code in the Hello*World application under the \_src* folder. Notice it looks like every other Hello World program.
 
 - 10. Watch the messages in the Console window. When the project is successfully built, you will see **Finished building: Hello_world.elf.size**.
-![_page_28_Picture_0](_page_28_Picture_0.jpeg)
+      ![_page_28_Picture_0](_page_28_Picture_0.jpeg)
 
 **Figure 2-16: Successful Build**
 
@@ -537,10 +537,10 @@ By doing so, the Hello_world application project and Hello_world_bsp BSP project
 The configurations associated with the application are pre-populated in the Main tab of the launch configurations.
 
 - 15. Click the **Device Initialization** tab in the launch configurations and check the settings here.
-Notice that there is a configuration path to the initialization TCL file ( ps7_init.tcl). This is the file that was generated when you imported your design into SDK; it contains the initialization information for the processing system when using JTAG.
+      Notice that there is a configuration path to the initialization TCL file ( ps7_init.tcl). This is the file that was generated when you imported your design into SDK; it contains the initialization information for the processing system when using JTAG.
 
 - 16. The STDIO Connection tab is available in the launch configurations settings. You can use this to have your STDIO connected to the console. Note that both STDIO and Terminal connections are not permitted to use the same COM port. We will not use this now because we have already launched a serial communication utility. There are more options in launch configurations but we will focus on them later.
-![_page_29_Picture_0](_page_29_Picture_0.jpeg)
+      ![_page_29_Picture_0](_page_29_Picture_0.jpeg)
 
 - 17. Click **Run**.
 - 18. "Hello World" appears on the serial communication terminal.
@@ -551,7 +551,7 @@ Notice that there is a configuration path to the initialization TCL file ( ps7_i
 
 #### <span id="page-29-1"/>19. Close SDK.
 
-*Note:* There was no bitstream download required for the above software application on the ZedBoard. The ARM Cortex-A9 dual core is already present on the board. Basic initialization of this system to run a simple application is done by the device initialization TCL script.
+_Note:_ There was no bitstream download required for the above software application on the ZedBoard. The ARM Cortex-A9 dual core is already present on the board. Basic initialization of this system to run a simple application is done by the device initialization TCL script.
 
 ### <span id="page-29-0"/>2.1.4 **Additional Information**
 
@@ -617,7 +617,7 @@ The sections of **Chapter 2** are valid for this design flow also. You'll use th
 In this test drive, you'll check the functionality of the AXI GPIO, AXI Timer with interrupt instantiated in PL and EMIO interface.
 
 - 1. In the PlanAhead tool Sources pane, invoke XPS by double-clicking system_isystem(system.xmp).
-This is the embedded source you created in section 2.1.1.
+     This is the embedded source you created in section 2.1.1.
 
 - 2. In the XPS System Assembly View, click the **Bus Interfaces** tab.
 - 3. From the IP catalog, expand **General Purpose IO** and double-click **AXI General Purpose IO** to add it.
@@ -625,7 +625,7 @@ This is the embedded source you created in section 2.1.1.
 A message appears asking if you want to add the axi_gpio 1.01.b IP instance to your design.
 
 - 4. Click **Yes**.
-The configuration window for GPIO opens.
+     The configuration window for GPIO opens.
 
 - 5. Expand Channel 1 to view configuration parameters for channel 1.
 - 6. Notice GPIO Data Channel Width with value 32. Change it to 1 as your design needs only one bit of input to work. Leave all other parameters as they are.
@@ -636,7 +636,7 @@ A message window opens with the message "axi_gpio IP with version number 1.01.b 
 The default choice of processor is "processing_system7_0". Do not change this.
 
 - 8. Click **OK**.
-There are a few connections that are not done automatically and must be done manually.
+     There are a few connections that are not done automatically and must be done manually.
 
 ![_page_34_Picture_0](_page_34_Picture_0.jpeg)
 
@@ -651,7 +651,7 @@ A dialog box appears asking if you want to add the axi_timer_1.03.a IP instance 
 The configuration window for axi_timer_1.03.a opens. Leave all parameters as they are.
 
 - 11. Click **OK**.
-A message window opens with the message "axi_timer IP with version number 1.03.a is instantiated with name axi_timer_0." It will ask you to determine to which processor to connect. Remember you are designing with a dual core ARM processor. The message also says XPS will make the Bus Interface Connection, assign the address, and make IO ports external.
+      A message window opens with the message "axi_timer IP with version number 1.03.a is instantiated with name axi_timer_0." It will ask you to determine to which processor to connect. Remember you are designing with a dual core ARM processor. The message also says XPS will make the Bus Interface Connection, assign the address, and make IO ports external.
 
 The default choice of processor is "processing_system7_0". Do not change this.
 
@@ -665,16 +665,16 @@ You'll connect the AXI timer's Interrupt port to the PS section's interrupt manu
 
 ![_page_35_Picture_0](_page_35_Picture_0.jpeg)
 
-| IP                      | Port                               | Connection                                         |  |
-|-------------------------|------------------------------------|----------------------------------------------------|--|
-| axi_interconnect_1      | INTERCONNECT_ACLK                  | processing_system7_0 : FCLK_CLK0                   |  |
-|                         | INTERCONNECT_ARESETN               | processing_system7_0::FCLK_RESET0_N                |  |
-| axi_gpio_0              | (BUS_IF) S_AXI::S_AXI_ACLK         | processing_system7_0 : FCLK_CLK0                   |  |
-|                         | (IO_IF) gpio_0::GPIO_IO            | External Ports<br>::axi_gpio_0_GPIO_IO_pin         |  |
-| axi_timer_0             | (BUS_IF)<br>S_AXI_::S_AXI_ACLK     | processing_system7_0: FCLK_CLK0                    |  |
-| Chipscope_axi_monitor_0 | CHIPSCOPE_ICON_CONTROL             | chipscope_icon_0 ::control0                        |  |
-|                         | (BUS_IF) MON_AXI::<br>MON_AXI_ACLK | processing_system7_0: FCLK_CLK0                    |  |
-| Chipscope_icon_0        | Control0                           | Chipscope_axi_monitor0::CHIPSCOPE_I<br>CON_CONTROL |  |
+| IP                      | Port                               | Connection                                         |     |
+| ----------------------- | ---------------------------------- | -------------------------------------------------- | --- |
+| axi_interconnect_1      | INTERCONNECT_ACLK                  | processing_system7_0 : FCLK_CLK0                   |     |
+|                         | INTERCONNECT_ARESETN               | processing_system7_0::FCLK_RESET0_N                |     |
+| axi_gpio_0              | (BUS_IF) S_AXI::S_AXI_ACLK         | processing_system7_0 : FCLK_CLK0                   |     |
+|                         | (IO_IF) gpio_0::GPIO_IO            | External Ports<br>::axi_gpio_0_GPIO_IO_pin         |     |
+| axi_timer_0             | (BUS*IF)<br>S_AXI*::S_AXI_ACLK     | processing_system7_0: FCLK_CLK0                    |     |
+| Chipscope_axi_monitor_0 | CHIPSCOPE_ICON_CONTROL             | chipscope_icon_0 ::control0                        |     |
+|                         | (BUS_IF) MON_AXI::<br>MON_AXI_ACLK | processing_system7_0: FCLK_CLK0                    |     |
+| Chipscope_icon_0        | Control0                           | Chipscope_axi_monitor0::CHIPSCOPE_I<br>CON_CONTROL |     |
 
 Your Ports tab should be similar to Figure 3-2: Completed Port Connections.
 
@@ -685,13 +685,13 @@ Your Ports tab should be similar to Figure 3-2: Completed Port Connections.
 - 16. Collapse all IPs and expand processing_system7_0. If the following port connection is not made, do it now. It should look like Figure 3- 3:Processing_system7_0 Expanded and M_AXI_GPO_ACLK Connected.
 
 | IP                   | Port                                   | Connection                        |
-|----------------------|----------------------------------------|-----------------------------------|
+| -------------------- | -------------------------------------- | --------------------------------- |
 | Processing_system7_0 | (BUS_IF) M_AXI_GP0::<br>M_AXI_GPO_ACLK | processing_system7_0 :: FCLK_CLK0 |
 
 #### <span id="page-36-0"/>**Figure 3-3:Processing_system7_0 Expanded and M_AXI_GPO_ACLK Connected**
 
 - 17. Connect the Timer interrupt on the PL side to the PS side interrupt controller by doing the following:
-	- a. In the Connected Port column, click **L to H:No Connection** of the IRQ_F2P port of the Processing_system_7_0 instance.
+  - a. In the Connected Port column, click **L to H:No Connection** of the IRQ_F2P port of the Processing_system_7_0 instance.
 
 The Interrupt Connection dialog box opens.
 
@@ -704,7 +704,7 @@ The Interrupt Connection dialog box opens.
 **Figure 3-4:Interrupt Connection Dialog Box**
 
 - <span id="page-37-0"/>c. Click **OK**.
-XPS connects the timer interrupt on the Programmable Logic side to the PS section interrupt controller.
+  XPS connects the timer interrupt on the Programmable Logic side to the PS section interrupt controller.
 
 ### <span id="page-37-1"/>**Figure 3-5:Timer Interrupt Connected on the PL side**
 
@@ -717,17 +717,17 @@ By making this connection, you can monitor any type of AXI-related transactions 
 
 <span id="page-37-2"/>
 
-|         | © Copyright 2013 Xilinx                       |           |
-|---------|-----------------------------------------------|-----------|
+|         | © Copyright 2013 Xilinx                      |           |
+| ------- | --------------------------------------------- | --------- |
 | Page 38 | Zynq ZedBoard Concepts, Tools, and Techniques | 3/22/2013 |
 
 ![_page_38_Picture_0](ZedBoard/zedboard_CTT_v14.4_130322/_page_38_Picture_0.jpeg)
 
 - 20. Route the PS section GPIO to the PL side I/O pad using the EMIO interface by doing the following:
-	- a. In the XPS System Assembly View, click the **Zynq** tab.
-	- b. Click **I/O Peripherals** box to open the **Zynq PS Configuration** dialog box.
-	- c. In the **Zynq PS Configuration** tab, expand the **GPIO** item.
-	- d. Click on the checkbox to select the **EMIO GPIO (Width)** option box.
+  - a. In the XPS System Assembly View, click the **Zynq** tab.
+  - b. Click **I/O Peripherals** box to open the **Zynq PS Configuration** dialog box.
+  - c. In the **Zynq PS Configuration** tab, expand the **GPIO** item.
+  - d. Click on the checkbox to select the **EMIO GPIO (Width)** option box.
 
 The **Width of GPIO on EMIO interface** setting is enabled on the next row. The default setting is 64.
 
@@ -763,6 +763,7 @@ Making this connection allows you to assign the PL section pin location to the P
 **Figure 3-9: system.ucf File Added**
 
 - <span id="page-39-0"/>31. Type the following text in the UCF file:
+
 #### **# Connect to Push Button "BTNU"**
 
 #### **NET axi_gpio_0_GPIO_IO_pin IOSTANDARD=LVCMOS25 | LOC=T18;**
@@ -787,7 +788,8 @@ Note that a dialog box will appear to warn you that synthesis is not run on the 
 
 implementation as well when prompted. This may take a while. During this time, you should pay attention to the console messages.
 
-- 34. After the Bitstream generation completes select **Open Implemented Design**  in the dialog box and click **OK.** This allows you to get a graphical overview of the PL resource usage and routing. Ignore any critical warnings that appear. Export the hardware (make sure that you enable the "Include Bitstream" option) and Launch SDK as described in **Chapter 2**. For this design, since there is a bitstream generated for the PL, this will also be exported to SDK.
+- 34. After the Bitstream generation completes select **Open Implemented Design** in the dialog box and click **OK.** This allows you to get a graphical overview of the PL resource usage and routing. Ignore any critical warnings that appear. Export the hardware (make sure that you enable the "Include Bitstream" option) and Launch SDK as described in **Chapter 2**. For this design, since there is a bitstream generated for the PL, this will also be exported to SDK.
+
 # <span id="page-40-0"/>3.1.2 **Take a Test Drive! Working with SDK**
 
 SDK launches with the "Hello World" project you created with the Standalone PS in **Chapter 2**.
@@ -828,7 +830,7 @@ First you will try debugging with software using SDK. This step assumes the PL i
 Another dialog box appears to notify you that this kind of launch is configured to open the Debug perspective when it suspends.
 
 - 5. Click **Yes**. The Debug Perspective opens.
-![_page_42_Picture_5](_page_42_Picture_5.jpeg)
+     ![_page_42_Picture_5](_page_42_Picture_5.jpeg)
 
 **Figure 4-1: Debug Perspective Suspended**
 
@@ -836,27 +838,27 @@ Another dialog box appears to notify you that this kind of launch is configured 
 
 The processor is currently sitting at the beginning of main() with program execution suspended at line 0x001003c8. You can confirm this information with the Disassembly view, which shows the assembly-level program execution also suspended at 0x001003c8.
 
-*Note:* If the disassembly view is not visible, select **Window > Show view > Disassembly**.
+_Note:_ If the disassembly view is not visible, select **Window > Show view > Disassembly**.
 
 The helloworld.c window also shows execution suspended at the first executable line of C code. Select the Registers view to confirm that the program counter, pc register, contains 0x00100608.
 
-*Note:* If the Registers window is not visible, select **Window > Show View > Registers**.
+_Note:_ If the Registers window is not visible, select **Window > Show View > Registers**.
 
 - 6. Double-click in the margin of the helloworld.c window next to the line of code that reads init_platform (). This sets a breakpoint at init_platform (). To confirm the breakpoint, review the Breakpoints window.
-© Copyright 2013 Xilinx
+     © Copyright 2013 Xilinx
 
 ![_page_43_Picture_0](_page_43_Picture_0.jpeg)
 
 If the Breakpoints window is not visible, select **Window > Show View > Breakpoints**.
 
 - 7. Select **Run > Resume** to resume running the program to the breakpoint.
-Program execution stops at the line of code that includes init_platform (). The Disassembly and Debug windows both show program execution stopped at 0x001014c0.
+     Program execution stops at the line of code that includes init_platform (). The Disassembly and Debug windows both show program execution stopped at 0x001014c0.
 
 - 8. Select **Run > Step Into** to step into the init_platform () routine.
-Program execution suspends at location 0x00101810. The call stack is now two levels deep.
+     Program execution suspends at location 0x00101810. The call stack is now two levels deep.
 
 - 9. Select **Run > Resume** again to run the program to conclusion by hitting any key to end the application in the terminal window.
-When the program completes running, the Debug window shows that the program is suspended in a routine called exit. This happens when you are running under control of the debugger.
+     When the program completes running, the Debug window shows that the program is suspended in a routine called exit. This happens when you are running under control of the debugger.
 
 - 10. Re-run your code several times. Experiment with single-stepping, examining memory, changing breakpoints, modifying code, and adding print statements. Try adding and moving views.
 - 11. Close SDK.
@@ -866,7 +868,7 @@ When the program completes running, the Debug window shows that the program is s
 Next you will try debugging hardware using the ChipScope Analyzer software using the same application you created in **3.1.2 Take a Test Drive! Working with SDK**.
 
 - 1. Re-download the bitstream and application on the ZedBoard.
-**Note:** You will need an external terminal emulator of your choice with the serial connection set to the aforementioned settings in this document before running the C/C++ application. This exercise will not be using the built in terminal emulator in SDK but will require user inputs via the keyboard.
+     **Note:** You will need an external terminal emulator of your choice with the serial connection set to the aforementioned settings in this document before running the C/C++ application. This exercise will not be using the built in terminal emulator in SDK but will require user inputs via the keyboard.
 
 - 2. Run the application and close the SDK.
 - 3. Open ChipScope Pro Analyzer. It is preferred that you launch from within PlanAhead, although it is also launchable as an independent program from the Windows Start Menu.
@@ -875,24 +877,24 @@ Next you will try debugging hardware using the ChipScope Analyzer software using
 ![_page_43_Picture_17](_page_43_Picture_17.jpeg)
 
 - 5. Click **OK** after ChipScope Pro Analyzer identifies the JTAG chain. You should see two devices identified the **ARM_DAP (MyDevice0)** and the **XC7Z020 (MyDevice1)**.
-![_page_44_Picture_0](_page_44_Picture_0.jpeg)
+     ![_page_44_Picture_0](_page_44_Picture_0.jpeg)
 
-- 6. Import a *.cdc file in ChipScope and by doing the following:
-	- a. Select **Dev 1 Mydevice1(XC7Z020)**.
-	- b. Select **File > Import**.
-	- c. Click **Select New File** and select the chipscope_axi_monitor_0.cdc file from **<project_path>\<project_name>.srcs\sources_1\edk\system\implementati on\chipscope_axi_monitor_0_wrapper**.
-	- d. Click **OK**.
+- 6. Import a \*.cdc file in ChipScope and by doing the following:
+  - a. Select **Dev 1 Mydevice1(XC7Z020)**.
+  - b. Select **File > Import**.
+  - c. Click **Select New File** and select the chipscope_axi_monitor_0.cdc file from **<project_path>\<project_name>.srcs\sources_1\edk\system\implementati on\chipscope_axi_monitor_0_wrapper**.
+  - d. Click **OK**.
 - 7. Set a trigger at the "ARVALID" signal by doing the following.
-	- a. Expand the Trigger Setup window.
-	- b. Double-click M1:MON_AXI_ARADDRCONTROL. For the M1:MON_AXI_ARADDRCONTROL unit, change the value of axi_gpio_0.S_AXI/MON_AXI_ARVALID from the default of **X** to **1**. With this setting, any positive transaction on this signal triggers the analyzer and waveform will be displayed.
+  - a. Expand the Trigger Setup window.
+  - b. Double-click M1:MON_AXI_ARADDRCONTROL. For the M1:MON_AXI_ARADDRCONTROL unit, change the value of axi_gpio_0.S_AXI/MON_AXI_ARVALID from the default of **X** to **1**. With this setting, any positive transaction on this signal triggers the analyzer and waveform will be displayed.
 
 **Figure 4-2: Trigger Setup Window, MON_AXI_ARVALID Setting**
 
 - <span id="page-44-0"/>c. In the Trig section of the Trigger Setup window, click **M0** in the **Trigger Condition Equation** column.
-The Trigger Condition dialog box opens.
+  The Trigger Condition dialog box opens.
 
 - d. In the **Enable** column, unselect **M0** and select **M1**.
-![_page_45_Picture_0](_page_45_Picture_0.jpeg)
+  ![_page_45_Picture_0](_page_45_Picture_0.jpeg)
 
 The trigger channel changes from M0 to M1; the ARVALID signal is on the M1 channel.
 
@@ -901,18 +903,18 @@ The trigger channel changes from M0 to M1; the ARVALID signal is on the M1 chann
 <span id="page-45-0"/>Click **OK**.
 
 - 8. In the Capture section of the Trigger Setup window, change the **Position** setting from **0** to **512**.
-The Trigger Point moves to the middle of the waveform as the sample depth changes to 1024.
+     The Trigger Point moves to the middle of the waveform as the sample depth changes to 1024.
 
 - 9. Click the **Run** button .
-ChipScope Analyzer waits for the trigger event.
+     ChipScope Analyzer waits for the trigger event.
 
 - 10. Follow the instructions on the serial terminal to select the AXI GPIO use case. This triggers the waveform.
-![_page_46_Picture_0](_page_46_Picture_0.jpeg)
+      ![_page_46_Picture_0](_page_46_Picture_0.jpeg)
 
 **Figure 4-4:Waveform captured in Chipscope**
 
 - <span id="page-46-0"/>11. Exit the program, close the ChipScope Analyzer without saving the project, and close the SDK.
-![_page_47_Picture_0](_page_47_Picture_0.jpeg)
+  ![_page_47_Picture_0](_page_47_Picture_0.jpeg)
 
 # <span id="page-47-0"/>**Chapter 5 Booting Linux and Application Debugging Using SDK**
 
@@ -927,7 +929,7 @@ This chapter also describes using the SDK remote debugging feature to debug Linu
 
 The target hardware platform is the ZedBoard. The host platform is a Windows machine running the ISE Design Suite Tools 14.4 WebPACK.
 
-*Note:* The U-Boot universal bootloader is required for the tutorials in this chapter. This is included in the precompiled images supplied with this document.
+_Note:_ The U-Boot universal bootloader is required for the tutorials in this chapter. This is included in the precompiled images supplied with this document.
 
 The zipfile includes these files (in addition to others used in other sections):
 
@@ -997,7 +999,7 @@ The flowchart illustrates the process used to boot Linux on the ZedBoard.
 ### <span id="page-50-0"/>5.2.3 **Take a Test Drive! Booting Linux in JTAG Mode**
 
 - 1. Check the board connections and settings:
-	- a. Ensure that the jumpers JP7-JP11 are set as shown in [Figure 5-2:Jumper](#page-50-1)  [Settings to boot in JTAG mode.](#page-50-1)
+  - a. Ensure that the jumpers JP7-JP11 are set as shown in [Figure 5-2:Jumper](#page-50-1) [Settings to boot in JTAG mode.](#page-50-1)
 
 ![_page_50_Figure_4](_page_50_Figure_4.jpeg)
 
@@ -1012,19 +1014,19 @@ The flowchart illustrates the process used to boot Linux on the ZedBoard.
 - 4. If the serial terminal is not open, connect the serial communication utility with the baud rate set to 115200.
 - 5. Open the XMD tool by selecting **Xilinx Tools > XMD console**
 - 6. At the XMD prompt, do following:
-	- a. Type **connect arm hw** to connect with the PS section CPU.
+  - a. Type **connect arm hw** to connect with the PS section CPU.
 
 ![_page_51_Picture_0](_page_51_Picture_0.jpeg)
 
 - b. Type **source <path to project>/project_1.sdk/SDK/SDK_Export/hw/ ps7_init.tcl** and then type **ps7_init** at the command prompt to initialize the PS section (such as Clock PLL, MIO, and DDR initialization).
-**-----------------------------------------------------------------------------------**
+  **-----------------------------------------------------------------------------------**
 
 **IMPORTANT!** If you are using a rev C Zedboard, follow steps c and d. Otherwise, skip to step e.
 
 **-**----------------------------------------------------------------------------------
 
 - c. At the command prompt type source <directory>/stub.tcl
-**Note:** Where stub.tcl is located in the location where you unzipped the contents of the downloaded zip file.
+  **Note:** Where stub.tcl is located in the location where you unzipped the contents of the downloaded zip file.
 
 - d. Type **target 64** to provide execution control to CPU0.
 - e. Type **dow <directory>/u-boot.elf** to download Linux U-Boot.
@@ -1035,10 +1037,10 @@ On the serial terminal, the autoboot countdown message appears:
 Hit any key to stop autoboot: 3
 
 - g. Press any key.
-Automatic booting from U-Boot stops and a command prompt appears on the serial terminal.
+  Automatic booting from U-Boot stops and a command prompt appears on the serial terminal.
 
 - h. At the XMD Prompt, type **stop**.
-The U-Boot execution is stopped.
+  The U-Boot execution is stopped.
 
 - i. Type **dow -data <directory>/zImage.bin 0x8000** to download the Linux Kernel image (zImage) at location 0x8000.
 - j. Type **dow -data <directory>/ramdisk8M.image.gz 0x800000** to download the Linux root file system image at location 0x800000.
@@ -1051,17 +1053,17 @@ The U-Boot execution is stopped.
 The Linux OS boots. After booting completes, the **zynq>** prompt appears on the serial terminal
 
 - 8. At the **zynq>** prompt, do the following:
-	- a. Set the IP address of the board by typing the following command at the **zynq>** prompt: **ifconfig eth0 192.168.1.10 netmask 255.255.255.0**
+  - a. Set the IP address of the board by typing the following command at the **zynq>** prompt: **ifconfig eth0 192.168.1.10 netmask 255.255.255.0**
 
 This command sets the board IP address to 192.168.1.10.
 
 - b. Check the connection with the board by typing **ping 192.168.1.10**. The following ping response displays in a continuous loop:
-64 bytes from 192.168.1.10: seq=0 ttl=64 time=0.185 ms
+  64 bytes from 192.168.1.10: seq=0 ttl=64 time=0.185 ms
 
 This response means that the connection between the Windows host machine and the target board is established.
 
 - c. Press **Ctrl+C** to stop displaying the ping response.
-Linux booting completes on the target board and the connection between the host machine and the target board is done.
+  Linux booting completes on the target board and the connection between the host machine and the target board is done.
 
 #### <span id="page-52-0"/>5.2.4 **Booting Linux from QSPI Flash**
 
@@ -1076,16 +1078,16 @@ This Test Drive covers the following steps:
 
 #### **1. Step 1: Create the First Stage Boot Loader Executable File**
 
-*Note:* You can skip this step by using the zynq_fsbl_0.elf provided.
+_Note:_ You can skip this step by using the zynq_fsbl_0.elf provided.
 
 - 1. In SDK, select **File > New > Application Project**.
-The New Project wizard opens; for **Project Name**, type in **zynq_fsbl_0** and click **Next**.
+     The New Project wizard opens; for **Project Name**, type in **zynq_fsbl_0** and click **Next**.
 
 - 2. Select **Zynq FSBL** in the Template list and keep the remaining default options. The Location of your project, the hardware platform used, and the processor are visible in this window. The processor is ps7_cortexa9_0.
-![_page_53_Picture_0](_page_53_Picture_0.jpeg)
+     ![_page_53_Picture_0](_page_53_Picture_0.jpeg)
 
 - 3. Click **Finish** to generate the FSBL.
-The Zynq FSBL compiles and .elf file is generated.
+     The Zynq FSBL compiles and .elf file is generated.
 
 #### **2. Step 2: Make a Linux Bootable Image for QSPI Flash**
 
@@ -1097,7 +1099,7 @@ The 'Create Zynq Boot Image' wizard opens.
 - 3. Add the provided U-Boot image.
 - 4. Add the Linux Kernel image, zImage.bin, and provide the offset **0x100000**.
 
-**IMPORTANT:** *There is a Known Issue with the Bootgen command: it does not accept a file without a file extension. To work around this issue, change the zImage downloaded file to zImage.bin.*
+**IMPORTANT:** _There is a Known Issue with the Bootgen command: it does not accept a file without a file extension. To work around this issue, change the zImage downloaded file to zImage.bin._
 
 - 5. Add the device tree image (devicetree.dtb) and provide offset **0x3c0000.**
 - 6. Add the root file system image (ramdisk8M.image.gz) and provide offset **0x400000**.
@@ -1105,7 +1107,7 @@ The 'Create Zynq Boot Image' wizard opens.
 The provided offsets are predefined in the U-Boot. U-Boot expects those addresses when booting from QSPI, therefore you must not change the offset without modifying and re-building the U-Boot image.
 
 - 7. Provide the absolute path to the output folder name in the Output older tab. In this example, we have used "qspi-boot" as the folder to store the output files.
-![_page_54_Picture_0](_page_54_Picture_0.jpeg)
+     ![_page_54_Picture_0](_page_54_Picture_0.jpeg)
 
 **Figure 5-3:Creating a Zynq QSPI Boot Image**
 
@@ -1127,7 +1129,7 @@ u-boot.mcs
 MI06: 0 MI05: 0 MI04: 0
 
 - MI03: 0
-- 
+-
 
 MI02: 0
 
@@ -1136,28 +1138,29 @@ MI02: 0
 - 3. If a serial terminal is not open, connect the serial terminal with the baud rate set to 115200.
 - 4. Select **Xilinx Tools > XMD Console** to open the XMD tool.
 - 5. From the XMD prompt, do the following:
-	- a. Type **connect arm hw** to connect with the PS section CPU.
-	- b. Type **source ps7_init.tcl** and then **ps7_init** to initialize the PS section (such as Clock PLL, MIO, and DDR initialization).
-	- c. Type **dow <directory>/u-boot.elf** to download the Linux U-Boot to the QSPI Flash.
+  - a. Type **connect arm hw** to connect with the PS section CPU.
+  - b. Type **source ps7_init.tcl** and then **ps7_init** to initialize the PS section (such as Clock PLL, MIO, and DDR initialization).
+  - c. Type **dow <directory>/u-boot.elf** to download the Linux U-Boot to the QSPI Flash.
 
 **Note:** The <directory> is the output directory you previously provided.
 
 - d. Type **dow -data <boot_directory>/u-boot.bin 0x08000000** to download the Linux bootable image to the target memory at location 0x08000000.
-You just downloaded the binary executable to DDR memory. You can download the binary executable to any address in DDR memory, but make sure that you do not change the U-Boot executable, which is loaded at 0x04000000. You run this file after loading the u-boot.bin data file.
+  You just downloaded the binary executable to DDR memory. You can download the binary executable to any address in DDR memory, but make sure that you do not change the U-Boot executable, which is loaded at 0x04000000. You run this file after loading the u-boot.bin data file.
 
 - e. Type **con** to start execution of U-Boot.
-On the serial terminal, the autoboot countdown message appears:
+  On the serial terminal, the autoboot countdown message appears:
 
 ```
 Hit any key to stop autoboot: 3
 ```
+
 - 6. Press Enter.
-Automatic booting from U-Boot stops and the **zed-boot>** command prompt appears on the serial terminal.
+     Automatic booting from U-Boot stops and the **zed-boot>** command prompt appears on the serial terminal.
 
 - 7. Do the following steps to program U-Boot with the bootable image:
-	- a. At the prompt, type **sf probe 0 0 0** to select the QSPI flash.
-	- b. Type sf erase **0 0x01000000** to erase the Flash data. (Note that this step can take about 8 minutes to complete.)
-	- c. Type **sf write 0x08000000 0 0xFFFFFF** to write the boot image on the QSPI Flash.
+  - a. At the prompt, type **sf probe 0 0 0** to select the QSPI flash.
+  - b. Type sf erase **0 0x01000000** to erase the Flash data. (Note that this step can take about 8 minutes to complete.)
+  - c. Type **sf write 0x08000000 0 0xFFFFFF** to write the boot image on the QSPI Flash.
 
 Note that you already copied the bootable image at DDR location 0x08000000. This command copied the data, of the size equivalent to the bootable image siz e, from DDR to QSPI location 0x0.
 
@@ -1170,10 +1173,11 @@ You can change the argument to adjust the bootable image size.
 ![_page_56_Figure_2](_page_56_Figure_2.jpeg)
 
 - <span id="page-56-0"/>8. Power off the board.
+
 #### **4. Booting Linux from the QSPI Flash**
 
 - 1. After you program the QSPI Flash, set the jumper settings (JP7-11) on the ZedBoard. Jumper settings for QSPI:
-MI06: 0 MI05: 1 MI04: 0
+     MI06: 0 MI05: 1 MI04: 0
 
 MI03: 0
 
@@ -1199,7 +1203,7 @@ Ensure that the jumper settings (JP7-11) are set to boot from SD card as shown i
 ### **Figure 5-6:Jumper Settings to boot from SD Card**
 
 - <span id="page-57-3"/>1. Create an FSBL for your design as described in "Step 1: Create the First Stage Boot Loader Executable File" . Alternatively, you can use the zync_fsbl_0.elf file that you downloaded previously.
-![_page_58_Picture_0](_page_58_Picture_0.jpeg)
+  ![_page_58_Picture_0](_page_58_Picture_0.jpeg)
 
 - 2. In SDK, select **Xilinx Tools > Create Zynq Boot Image** to open the "Create Zynq Boot Image" wizard. Alternatively, you can use the u-boot.bin file that you downloaded previously, and skip to step 6.
 - 3. Add zynq_fsbl_0.elf and u-boot.elf.
@@ -1215,9 +1219,9 @@ This example shows you how to create a simple Linux application that prints "Hel
 # <span id="page-58-1"/>5.3.1 **Take a Test Drive! Running a "Hello World" Application**
 
 - 1. Setup your ZedBoard connections
-	- a. Connect the power cable to the ZedBoard.
-	- b. Connect a USB micro cable to the USB UART connector on the ZedBoard with the Windows Host machine. This is used for USB to serial transfer.
-	- c. Make sure the SD card with the Linux image is inserted into the ZedBoard.
+  - a. Connect the power cable to the ZedBoard.
+  - b. Connect a USB micro cable to the USB UART connector on the ZedBoard with the Windows Host machine. This is used for USB to serial transfer.
+  - c. Make sure the SD card with the Linux image is inserted into the ZedBoard.
 - 2. Launch SDK, and navigate to the same project directory that you used earlier in this chapter to create an FSBL. In this section, the directory used for illustration is: C:\zedboard-143\project_1\project_1.sdk\SDK\SDK_Export.
 - 3. In SDK, select **File > New > Application Project.**
 
@@ -1235,7 +1239,7 @@ This example shows you how to create a simple Linux application that prints "Hel
 **Figure 5-8: Application Project**
 
 - <span id="page-60-0"/>8. Select **Linux Empty Application** and click **Finish.**
-![_page_61_Picture_0](_page_61_Picture_0.jpeg)
+  ![_page_61_Picture_0](_page_61_Picture_0.jpeg)
 
 **Figure 5-9:Add An Empty Application**
 
@@ -1248,7 +1252,7 @@ This example shows you how to create a simple Linux application that prints "Hel
 #### **Figure 5-10:Import .c file**
 
 - <span id="page-62-0"/>12. Browse to the directory in which you saved the files that you downloaded. Select **hello_world_linux.c** and select **Finish** . In this example, the directory is C:\zedboard-143\files.
-![_page_63_Picture_0](_page_63_Picture_0.jpeg)
+  ![_page_63_Picture_0](_page_63_Picture_0.jpeg)
 
 **Figure 5-11: Select hello_world_linux.c**
 
@@ -1257,14 +1261,14 @@ This example shows you how to create a simple Linux application that prints "Hel
 ```
 © Copyright 2013 Xilinx
 Invoking: ARM Linux Print Size
-arm-xilinx-linux-gnueabi-size hello_world_ap.elf |tee 
+arm-xilinx-linux-gnueabi-size hello_world_ap.elf |tee
 "hello_world_ap.elf.size"
  text data bss dec hex filename
  1440 292 4 1736 6c8
      hello_world_ap.elf
 Finished building: hello_world_ap.elf.size
    ' '
-  1. In your project directory, you will see that the compiled file, hello_world_ap.elf 
+  1. In your project directory, you will see that the compiled file, hello_world_ap.elf
      has been created. In this example, hello_world_ap.elf is located in the directory:
   C:\zedboard-143\project_1\project_1.sdk\SDK\SDK_Export\hello_world_ap\Debug
 ```
@@ -1272,6 +1276,7 @@ Finished building: hello_world_ap.elf.size
 ```
 Page 64 Zynq ZedBoard Concepts, Tools, and Techniques 3/22/2013
 ```
+
 ![_page_64_Picture_0](_page_64_Picture_0.jpeg)
 
 - 2. Copy hello_world_ap.elf to the SD card containing the Linux boot files.
@@ -1279,14 +1284,14 @@ Page 64 Zynq ZedBoard Concepts, Tools, and Techniques 3/22/2013
 - 4. Ensure that the Jumpers JP7-11 are set in SD card boot mode.
 - 5. Power on the ZedBoard, and open a serial terminal window.
 - 6. Boot Linux on the ZedBoard from the SD card with the pre-built image.
-- 7. You will know that Linux has been successfully booted when you see the **zynq>**  prompt in your serial teriminal window.
+- 7. You will know that Linux has been successfully booted when you see the **zynq>** prompt in your serial teriminal window.
 
 ![_page_64_Picture_7](_page_64_Picture_7.jpeg)
 
 **Figure 5-12:Serial Teriminal Window showing Linux Booting**
 
 - <span id="page-64-0"/>8. In the serial terminal window, at the **zynq>** prompt type:
-zynq> mount /dev/mmcblk0p1 /mnt
+  zynq> mount /dev/mmcblk0p1 /mnt
 
 zynq> /mnt/hello_world_ap.elf
 
@@ -1311,18 +1316,18 @@ Start the PlanAhead tool.
 
 ![_page_66_Picture_0](_page_66_Picture_0.jpeg)
 
-| Wizard Screen       | System Property                                                                                 | Setting or Command to Use                                                   |  |  |
-|---------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|--|--|
-| Project Name        | Project name                                                                                    | Specify the project name.                                                   |  |  |
-|                     | Project location                                                                                | Specify the directory in which to store<br>the project files.               |  |  |
-|                     | Create Project Subdirectory                                                                     | Leave this checked.                                                         |  |  |
-| Project Type        | Specify the type of sources for<br>your design. You can start with<br>RTL or a synthesized EDIF | Use the default selection, RTL Project.                                     |  |  |
-| Add Sources         | Do not make any changes on this screen.                                                         |                                                                             |  |  |
-| Add Existing IP     | Do not make any changes on this screen.                                                         |                                                                             |  |  |
-| Add Constraints     | Do not make any changes on this screen.                                                         |                                                                             |  |  |
-| Default Part        | Specify                                                                                         | Select Boards.                                                              |  |  |
-|                     | Board                                                                                           | Select ZedBoard Zynq Evaluation and<br>Development Kit                      |  |  |
-| New Project Summary | Project summary                                                                                 | Review the project summary before<br>clicking Finish to create the project. |  |  |
+| Wizard Screen       | System Property                                                                                 | Setting or Command to Use                                                   |     |     |
+| ------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --- | --- |
+| Project Name        | Project name                                                                                    | Specify the project name.                                                   |     |     |
+|                     | Project location                                                                                | Specify the directory in which to store<br>the project files.               |     |     |
+|                     | Create Project Subdirectory                                                                     | Leave this checked.                                                         |     |     |
+| Project Type        | Specify the type of sources for<br>your design. You can start with<br>RTL or a synthesized EDIF | Use the default selection, RTL Project.                                     |     |     |
+| Add Sources         | Do not make any changes on this screen.                                                         |                                                                             |     |     |
+| Add Existing IP     | Do not make any changes on this screen.                                                         |                                                                             |     |     |
+| Add Constraints     | Do not make any changes on this screen.                                                         |                                                                             |     |     |
+| Default Part        | Specify                                                                                         | Select Boards.                                                              |     |     |
+|                     | Board                                                                                           | Select ZedBoard Zynq Evaluation and<br>Development Kit                      |     |     |
+| New Project Summary | Project summary                                                                                 | Review the project summary before<br>clicking Finish to create the project. |     |     |
 
 <span id="page-66-0"/>
 
@@ -1337,7 +1342,7 @@ When you click **Finish**, the New Project wizard closes and the project you jus
 <span id="page-67-0"/>You'll now use the Add Sources wizard to create an embedded processor project.
 
 - 11. Click **Add Sources** in the Project Manager.
-The Add Sources wizard opens.
+      The Add Sources wizard opens.
 
 - 12. Select the **Add or Create Embedded Sources** option and click **Next**.
 - 13. In the Add or Create Embedded Source window, click **Create Sub-Design**.
@@ -1346,7 +1351,7 @@ The Add Sources wizard opens.
 The module you created displays in the sources list.
 
 - 15. Click **Finish**.
-The PlanAhead design tool creates your embedded design source project. It recognizes that you have an embedded processor system and starts XPS.
+      The PlanAhead design tool creates your embedded design source project. It recognizes that you have an embedded processor system and starts XPS.
 
 ![_page_68_Picture_0](ZedBoard/zedboard_CTT_v14.4_130322/_page_68_Picture_0.jpeg)
 
@@ -1359,7 +1364,7 @@ In the BSB Wizard, you can select and configure the processing system I/O interf
 #### **Designing a New Embedded System Using the BSB Wizard**
 
 - 1. The dialog box opens, and asks if you want to create a Base System using the BSB Wizard. Select **Yes.**
-![_page_68_Picture_6](_page_68_Picture_6.jpeg)
+     ![_page_68_Picture_6](_page_68_Picture_6.jpeg)
 
 #### **Figure 5-16: Platform Studio dialog box**
 
@@ -1373,7 +1378,7 @@ In the BSB Wizard, you can select and configure the processing system I/O interf
 - 3. In the Base System Builder wizard, create a project using the settings described in the table. Where a setting or command has not been specified, accept the default values.
 
 | Wizard Screen                 | System Property                  | Setting or Command to Use                                                                         |
-|-------------------------------|----------------------------------|---------------------------------------------------------------------------------------------------|
+| ----------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------- |
 | Board and System<br>Selection | Board                            | Use the default option to create a system<br>for ZedBoard Zynq Evaluation and<br>Development Kit. |
 |                               |                                  | Note: This is pre-populated because you<br>selected this board in the PlanAhead tool.             |
 |                               | Board Configuration              | This information is pre-populated based<br>on your board selection                                |
@@ -1412,10 +1417,10 @@ The Export Hardware dialog box opens.
 MIO6: 0 MI05: 1 MIO4: 1 MIO3: 0 MIO2: 0
 
 - 6. Open a serial communication utility for the COM port assigned on your system.
-The default configuration for Zynq Processing System is: Baud rate 115200; 8 bit; Parity: none; Stop: 1 bit; Flow control: none
+     The default configuration for Zynq Processing System is: Baud rate 115200; 8 bit; Parity: none; Stop: 1 bit; Flow control: none
 
 - 7. Linux boots up, and you will see the promt **zynq>** in the serial terminal window.
-Next, program the FPGA with the bitstream created in PlanAhead.
+     Next, program the FPGA with the bitstream created in PlanAhead.
 
 - 8. In SDK, select Xilinx Tools Program FPGA. Select the bitstream generated in PlanAhead, and click **Program**.
 - 9. When the FPGA is programmed, you will see the DONE LED LD12 light up in blue.
@@ -1449,12 +1454,12 @@ Add the software application.
 #### **Figure 5-21:Import .c file**
 
 - <span id="page-74-0"/>19. Browse to the directory in which you saved the files that you downloaded. Select **leds_switches.c** and select **Finish** . In this example, the directory is C:\zedboard-143\files.
-Check that the application is built without errors. Check the message log in the Console window.
+  Check that the application is built without errors. Check the message log in the Console window.
 
 #### **Debugging the Linux Application: Using SDK Remote Debugging**
 
 - 1. Right-click leds_switches and select **Debug as > Debug Configurations**..
-The Debug Configuration wizard opens.
+     The Debug Configuration wizard opens.
 
 - 2. In the Debug Configuration wizard, right-click **Remote ARM Linux Application** and click **New**.
 - 3. In the Connection drop-down list, click **New**.
@@ -1487,7 +1492,7 @@ The window displays the root directory contents, because you previously establis
 ### 11. Click **Apply**.
 
 - 12. Click **Debug**.
-The Debug Perspective opens.
+      The Debug Perspective opens.
 
 - 13. Turn off the Verbose console mode in the console window.
 - 14. Step through the code or run the code, and watch the messages in the console window. AT the same time, you will notice the values of the Variables in the window on the top left hand side, show the status of the switches and LEDs.
@@ -1503,7 +1508,7 @@ The Debug Perspective opens.
 Further examples on a variety of ZedBoard topics are explored and explained on ZedBoard.org. In particular, Zynqgeek Blog [(http://zedboard.org/zynqgeek)](http://zedboard.org/zynqgeek) contains helpful step-by-step instructions on several topics in particular:
 
 - 1. [Creating a Custom Peripheral](http://www.zedboard.org/content/creating-custom-peripheral)
-This webpage describes how to create a custom peripheral in the Programmable Logic portion of the Zynq-7000 device on the ZedBoard, and to communicate with it via the ARM Processing Subsystem. This design example follows the same steps as described in Chapter 2, starting with creating a PlanAhead project and exporting it to SDK.
+     This webpage describes how to create a custom peripheral in the Programmable Logic portion of the Zynq-7000 device on the ZedBoard, and to communicate with it via the ARM Processing Subsystem. This design example follows the same steps as described in Chapter 2, starting with creating a PlanAhead project and exporting it to SDK.
 
 #### 2. Talking to a [Custom Peripheral](http://www.zedboard.org/content/talking-custom-peripheral-bare-metal)
 
@@ -1526,10 +1531,10 @@ There is a very active and vibrant Zynq and ZedBoard community on ZedBoard.org. 
 Also helpful are Zynq specific documentation published on the Xilinx website. In particular, these two user guides expand on concepts covered in this document:
 
 - 6. [Zynq-7000 All Programmable SoC Software Developers Guide](http://www.xilinx.com/support/documentation/user_guides/ug821-zynq-7000-swdev.pdf) Summarizes the software-centric information required for designing with the Xilinx Zynq-7000 Extensible Processing Platform (EPP) devices.
-![_page_77_Picture_0](_page_77_Picture_0.jpeg)
+     ![_page_77_Picture_0](_page_77_Picture_0.jpeg)
 
 - 7. [Zynq-7000 All Programmable SoC Technical Reference Manual](http://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf)
-This user guide serves as a technical reference manual for the Zynq-7000 All Programmable SoC (AP SoC).
+     This user guide serves as a technical reference manual for the Zynq-7000 All Programmable SoC (AP SoC).
 
 ![_page_78_Picture_0](_page_78_Picture_0.jpeg)
 
@@ -1602,6 +1607,7 @@ Below is the Application software for the system:
 #include "xparameters.h"
 #include "xgpiops.h"
 ```
+
 © Copyright 2013 Xilinx Page 80 Zynq ZedBoard Concepts, Tools, and Techniques 3/22/2013
 
 ![_page_80_Picture_0](_page_80_Picture_0.jpeg)
@@ -1678,6 +1684,7 @@ int ScuGicInterrupt_Init(u16 DeviceId,XTmrCtr *TimerInstancePtr)
  /*
  * Connect a device driver handler that will be called when an
 ```
+
 ![_page_81_Picture_0](_page_81_Picture_0.jpeg)
 
 ```
@@ -1752,6 +1759,7 @@ int main()
  //Step-6 :Setting timer Option (Interrupt Mode And Auto Reload )
  //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ```
+
 © Copyright 2013 Xilinx Page 82 Zynq ZedBoard Concepts, Tools, and Techniques 3/22/2013
 
 ![_page_82_Picture_0](_page_82_Picture_0.jpeg)
@@ -1830,6 +1838,7 @@ int main()
  //Wait For interrupt;
  print("Wait for the Timer interrupt to tigger \r\n");
 ```
+
 ![_page_83_Picture_0](_page_83_Picture_0.jpeg)
 
 ```
@@ -1904,8 +1913,9 @@ int main()
  print("BYE \r\n");
  print("***********\r\n");
 ```
+
 }
 
 ![_page_84_Picture_0](_page_84_Picture_0.jpeg)
 
- cleanup_platform(); return 0; }
+cleanup_platform(); return 0; }

@@ -36,7 +36,7 @@ Bold index entries have corresponding pages in the main body of the guide. The r
 
 ## **Key To Notation Used To Define Verilog Syntax**
 
-The syntax definitions are written to look like examples wherever possible, but it has been necessary to introduce some extra notation. In brief, square brackets [] enclose optional items, three dots ... means repetition, and curly brackets {} enclose comments. *ItalicNames* represent parts of the syntax defined elsewhere. A full description of the notation follows:
+The syntax definitions are written to look like examples wherever possible, but it has been necessary to introduce some extra notation. In brief, square brackets [] enclose optional items, three dots ... means repetition, and curly brackets {} enclose comments. _ItalicNames_ represent parts of the syntax defined elsewhere. A full description of the notation follows:
 
 Curly brackets {} enclose comments that are not part of the Verilog syntax being defined, but give you further information about the syntax definition. Bold curly brackets **{}** are part of the Verilog syntax (concatenation operator).
 
@@ -50,17 +50,17 @@ Words in lower-case letters are reserved words, built into the Verilog language 
 
 Capitalised Words (not in italics) are Verilog identifiers, i.e. user defined names that are not reserved identifiers (e.g. InstanceName).
 
-*Italic Words* are syntactic categories, i.e. the name of a syntax definition given in full elsewhere. A syntactic category can be either defined on the same page, defined on a separate page, or one of the special categories defined below.
+_Italic Words_ are syntactic categories, i.e. the name of a syntax definition given in full elsewhere. A syntactic category can be either defined on the same page, defined on a separate page, or one of the special categories defined below.
 
-*Italics* = indicates a syntactic category which is defined and used on the same page.
+_Italics_ = indicates a syntactic category which is defined and used on the same page.
 
 Special syntactic categories:
 
-*MinTypMaxExpression* is defined with *Expression*.
+_MinTypMaxExpression_ is defined with _Expression_.
 
-*UnsignedNumber* is defined with *Number*.
+_UnsignedNumber_ is defined with _Number_.
 
-*SomethingExpression* = *Expression*, where the *Something* gives information about the meaning of the expression (e.g. *ConstantExpression, ConstantMinTypMaxExpression*).
+_SomethingExpression_ = _Expression_, where the _Something_ gives information about the meaning of the expression (e.g. _ConstantExpression, ConstantMinTypMaxExpression_).
 
 The following paragraphs give a brief technical introduction to Verilog suitable for the reader with no prior knowledge of the language.
 
@@ -74,17 +74,17 @@ The Verilog HDL was originally developed together with the Verilog-XL simulator 
 
 #### **The Language**
 
-In this section as in the rest of the guide, words given in *Capitalised Italics* are technical terms whose definitions may be found in the main body of this guide.
+In this section as in the rest of the guide, words given in _Capitalised Italics_ are technical terms whose definitions may be found in the main body of this guide.
 
-An hierarchical portion of a hardware design is described in Verilog by a *Module*. The *Module* defines both the interface to the block of hardware (i.e. the inputs and outputs) and its internal structure or behaviour.
+An hierarchical portion of a hardware design is described in Verilog by a _Module_. The _Module_ defines both the interface to the block of hardware (i.e. the inputs and outputs) and its internal structure or behaviour.
 
-A number of primitives, or *Gates*, are built into the Verilog language. They represent basic logic gates (e.g. and, or). In addition *User Defined Primitives* (UDPs) may be defined.
+A number of primitives, or _Gates_, are built into the Verilog language. They represent basic logic gates (e.g. and, or). In addition _User Defined Primitives_ (UDPs) may be defined.
 
-The structure of an electronic circuit is described by making *Instances* of *Modules* and Primitives (*UDPs* and *Gates*) within a higher level *Module*, and connecting the *Instances* together using *Nets*. A *Net* represents an electrical connection, a wire or a bus. A list of *Port* connections is used to connect *Nets* to the *Ports* of a *Module* or Primitive *Instance*, where a *Port* represents a pin. *Registers* (see below) may also be connected to the input *Ports* (only) of an *Instance.*
+The structure of an electronic circuit is described by making _Instances_ of _Modules_ and Primitives (_UDPs_ and _Gates_) within a higher level _Module_, and connecting the _Instances_ together using _Nets_. A _Net_ represents an electrical connection, a wire or a bus. A list of _Port_ connections is used to connect _Nets_ to the _Ports_ of a _Module_ or Primitive _Instance_, where a _Port_ represents a pin. _Registers_ (see below) may also be connected to the input _Ports_ (only) of an _Instance._
 
-*Nets* (and *Registers*) have values formed from the logic values 0, 1, X (unknown or uninitialised) and Z (high impedance or floating). In addition to logic values, *Nets* also have a *Strength* value. *Strengths* are used extensively in switch level models, and to resolve situations where a net has more than one driver.
+_Nets_ (and _Registers_) have values formed from the logic values 0, 1, X (unknown or uninitialised) and Z (high impedance or floating). In addition to logic values, _Nets_ also have a _Strength_ value. _Strengths_ are used extensively in switch level models, and to resolve situations where a net has more than one driver.
 
-The behaviour of an electronic circuit is described using *Initial* and *Always* constructs and *Continuous Assignments.* Along with *UDP*s and *Gates* these represent the leaves in the hierarchy tree of the design. Each *Initial, Always, Continuous Assignment, UDP* and *Gate Instance* executes concurrently with respect to all others, but the *Statements* inside an *Initial or Always* are in many ways similar to the statements in a software programming language. They are executed at times dictated by *Timing Controls*, such as delays, and (simulation) event controls. *Statements* execute in sequence in a *Begin-End* block, or in parallel in a *Fork-Join* block. A *Continuous Assignment* modifies the values of *Nets*. An *Initial* or *Always* modifies the values of *Registers*. An *Initial* or *Always* can be decomposed into named *Tasks* and *Functions*, which can be given arguments. There are also a number of built in *System Tasks and Functions*. The *Programming Language Interface* (*PLI*) is an integral part of the Verilog language, and provides a means of calling functions written in C in the same way as *System Tasks and Functions*.
+The behaviour of an electronic circuit is described using _Initial_ and _Always_ constructs and _Continuous Assignments._ Along with *UDP*s and _Gates_ these represent the leaves in the hierarchy tree of the design. Each _Initial, Always, Continuous Assignment, UDP_ and _Gate Instance_ executes concurrently with respect to all others, but the _Statements_ inside an _Initial or Always_ are in many ways similar to the statements in a software programming language. They are executed at times dictated by _Timing Controls_, such as delays, and (simulation) event controls. _Statements_ execute in sequence in a _Begin-End_ block, or in parallel in a _Fork-Join_ block. A _Continuous Assignment_ modifies the values of _Nets_. An _Initial_ or _Always_ modifies the values of _Registers_. An _Initial_ or _Always_ can be decomposed into named _Tasks_ and _Functions_, which can be given arguments. There are also a number of built in _System Tasks and Functions_. The _Programming Language Interface_ (_PLI_) is an integral part of the Verilog language, and provides a means of calling functions written in C in the same way as _System Tasks and Functions_.
 
 ## **Compilation**
 
@@ -131,6 +131,7 @@ module M (P1, P2, P3, P4);
  endfunction
 endmodule
 ```
+
 #### **Statements**
 
 ```
@@ -171,7 +172,8 @@ while (Condition)
 forever
  ...
 ```
-*This quick reference syntax summary does not follow the notational conventions used in the rest of the Guide.*
+
+_This quick reference syntax summary does not follow the notational conventions used in the rest of the Guide._
 
 # The Verilog Golden Reference Guide
 
@@ -185,6 +187,7 @@ Contains one or more statements (procedural assignments, task enables, if, case 
 always
  Statement
 ```
+
 ## **Where**
 
 module-<HERE>-endmodule
@@ -204,7 +207,7 @@ module-<HERE>-endmodule
 **always** is one of the most useful Verilog statements for synthesis, yet an **always** is often unsynthesizable. For best results, code should be restricted to one of the following templates:
 
 | always @(Inputs)<br>begin                | // All the inputs      |
-|------------------------------------------|------------------------|
+| ---------------------------------------- | ---------------------- |
 | <br>end                                  | // Combinational logic |
 | always @(Inputs)<br>if (Enable)<br>begin | // All the inputs      |
 | <br>end                                  | // Latched actions     |
@@ -223,6 +226,7 @@ begin
  ... // Synchronous actions
 end // Gives flipflops + logic
 ```
+
 ## **Example**
 
 The following example shows a Register Transfer Level **always**:
@@ -239,6 +243,7 @@ begin
  Count <= Count + 1;
 end
 ```
+
 The following example shows an **always** which describes combinational logic:
 
 ```
@@ -257,6 +262,7 @@ begin
  end // Loop
 end
 ```
+
 ## **See Also**
 
 Begin, Fork, Initial, Statement, Timing Control
@@ -271,6 +277,7 @@ begin [: Label
  Statements...
 end
 ```
+
 Declaration = {either} Register Parameter Event
 
 #### **Where**
@@ -313,6 +320,7 @@ begin
  #100 Load = 1; // Time 135
 end
 ```
+
 #### **See Also**
 
 Fork, Disable, Statement.
@@ -329,6 +337,7 @@ CaseKeyword (Expression)
  [default [:] Statement] {Need not be at the end}
 endcase
 ```
+
 CaseKeyword ={either} case casex casez
 
 #### **Where**
@@ -353,6 +362,7 @@ See Statement.
 
 - Assignments within case statements generally synthesize to multiplexers. If variables (i.e. registers or nets) are used for case labels, priority encoders may be synthesized.
 - Incomplete assignments (i.e. where outputs remain unassigned for certain input conditions) in an unclocked **always** synthesize to transparent latches. Incomplete assignments in a clocked **always** synthesize to recirculation around registers.
+
 ## **Tips**
 
 - For simulation, always use **default** as the last case statement, to trap illegal conditions.
@@ -390,6 +400,7 @@ case (Address)
   endcase
 See Also
 ```
+
 If
 
 Coding standards are divided into two categories. Lexical coding standards, which control text layout, naming conventions and commenting, are intended to improve readability and ease of maintenance. Synthesis coding standards, which control Verilog style, are intended to avoid common synthesis pitfalls and find synthesis errors early in the design flow.
@@ -435,6 +446,7 @@ Comments may be (should be!) included to document the Verilog source code.
 {multi-line comment}
 /* ... */
 ```
+
 #### **Where**
 
 Nearly anywhere, but not so as to split operators, numbers, strings, names and keywords.
@@ -442,12 +454,12 @@ Nearly anywhere, but not so as to split operators, numbers, strings, names and k
 #### **Rules**
 
 - A single line comment starts with the two slash characters and ends at the end of the line.
-- A multi-line comment starts with /* and continues, possibly across multiple lines, until the next */
+- A multi-line comment starts with /_ and continues, possibly across multiple lines, until the next _/
 - Multi-line comments may not be nested. However, there may be single line comments inside a multi-line comment, where they have no special meaning.
 
 ## **Gotchas!**
 
-/* ... /* ... */ ... */ - the comment ends at the first */, and the second /* is ignored. This would almost certainly give syntax errors.
+/_ ... /_ ... _/ ... _/ - the comment ends at the first _/, and the second /_ is ignored. This would almost certainly give syntax errors.
 
 ## **Tips**
 
@@ -461,7 +473,8 @@ Use single line comments throughout. Only use multi-line comments where it is ne
  So is this - across three lines
 */
 ```
-module ALU /* 8-bit ALU */ (A, B, Opcode, F);
+
+module ALU /_ 8-bit ALU _/ (A, B, Opcode, F);
 
 ## **See Also**
 
@@ -486,6 +499,7 @@ NetLValue = {either}
  NetName[ConstantExpression:ConstantExpression]
  {NetLValue,...}
 ```
+
 #### **Where**
 
 module-<HERE>-endmodule
@@ -508,6 +522,7 @@ Continuous assignments are not the same as procedural continuous assignments, al
 
 - Use continuous assignments to describe combinational logic that can easily be described using a straightforward expression. Functions can be used to structure expressions. An **always** is usually better for describing more complex combinational logic, and may simulate more quickly than a number of separate continuous assignment statements.
 - Continuous assignments are useful for transferring register values to nets, when Verilog requires nets to be used. For example, to apply test stimulus described in an **initial** to an inout port of a module instance.
+
 ## **Example**
 
 ```
@@ -518,6 +533,7 @@ wire enable;
 reg [7:0] data;
 wire [7:0] #(3,4) f = enable ? data : 8'bz;
 ```
+
 ## **See Also**
 
 Net, Force, Procedural Continuous Assignment
@@ -531,6 +547,7 @@ defparam ParameterName = ConstantExpression,
  ParameterName = ConstantExpression,
  ... ;
 ```
+
 #### **Where**
 
 module-<HERE>-endmodule
@@ -565,6 +582,7 @@ module and_gate (f, a, b);
  and #(T_f) (f,a,b);
 endmodule
 ```
+
 #### **See Also**
 
 Name, Instantiation, Parameter
@@ -585,6 +603,7 @@ DelayValue = {either}
  ParameterName
  ConstantMinTypMaxExpression
 ```
+
 ## **Where**
 
 See Continuous Assignment, Instantiation, Net.
@@ -617,21 +636,21 @@ The basic flow for using Verilog and synthesis to design an ASIC or complex FPGA
 
 - 1 System analysis and specification
 - 2 System partitioning
-	- 2.1 Top level block capture
-	- 2.2 Block size estimation
-	- 2.3 Initial floorplanning
+  - 2.1 Top level block capture
+  - 2.2 Block size estimation
+  - 2.3 Initial floorplanning
 - 3 Block level design. For each block:
-	- 3.1 Write Register Transfer Level Verilog
-	- 3.2 Synthesis coding checks
-	- 3.3 Write Verilog test fixture
-	- 3.4 Verilog simulation
-	- 3.5 Write synthesis scripts constraints, boundary conditions, hierarchy
+  - 3.1 Write Register Transfer Level Verilog
+  - 3.2 Synthesis coding checks
+  - 3.3 Write Verilog test fixture
+  - 3.4 Verilog simulation
+  - 3.5 Write synthesis scripts constraints, boundary conditions, hierarchy
 - 3.6 Initial synthesis analysis of gate count and timing
 - 4 Chip integration. For complete chip:
-	- 4.1 Write Verilog test fixture
-	- 4.2 Verilog simulation
-	- 4.3 Synthesis
-	- 4.4 Gate level simulation
+  - 4.1 Write Verilog test fixture
+  - 4.2 Verilog simulation
+  - 4.3 Synthesis
+  - 4.4 Gate level simulation
 
 #### 5 Test generation
 
@@ -684,6 +703,7 @@ begin : Break
  end // Continue
 end // Break
 ```
+
 This is a list of the most common Verilog errors. The top five account for about 50% of all errors.
 
 ## **The Top 5 Verilog Errors**
@@ -726,6 +746,7 @@ fork : Label-<HERE>-join
 task-<HERE>-endtask
 function-<HERE>-endfunction
 ```
+
 #### **Rules**
 
 Events have no value or delay; they are simply triggered by event trigger statements, and tested in edge sensitive timing controls.
@@ -770,6 +791,7 @@ begin : stimulus
  -> StopClock;
 end
 ```
+
 ## **See Also**
 
 Timing Control
@@ -796,6 +818,7 @@ Primary = {either}
  FunctionCall
  (MinTypMaxExpression)
 ```
+
 {MinTypMax expressions are used for delays}
 
 ```
@@ -803,6 +826,7 @@ MinTypMaxExpression = {either}
  Expression
   Expression:Expression:Expression
 ```
+
 ## **Rules**
 
 - Bit and part selects are only allowed for vector nets and **reg**s, and for **integer**s, and **time**s.
@@ -829,6 +853,7 @@ $realtobits(r); // System function call
 {A, B, C[1:6]} // Concatenation (8 bits)
 1:2:3 // MinTypMax
 ```
+
 ## **See Also**
 
 Delay, Function Call, Name, Number, Operator
@@ -851,6 +876,7 @@ RegisterLValue = {either}
  RegisterName[ConstantExpression:ConstantExpression Memory[Expression]
  {RegisterLValue,...}
 ```
+
 ### **Where**
 
 See Statement.
@@ -871,6 +897,7 @@ for ( i=0; i<8; i=i+1 ) // Never stops looping
 for ( i=-4; i<0; i=i+1 ) // Does not execute
  ...
 ```
+
 In situations like these, use an **integer** for the loop variable i.
 
 ## **Synthesis**
@@ -903,6 +930,7 @@ RegisterLValue = {either}
  RegisterName
  {RegisterName,...}
 ```
+
 #### **Where**
 
 See Statement.
@@ -930,6 +958,7 @@ force f = a && b;
 ...
 release f;
 ```
+
 ## **See Also**
 
 Procedural Continuous Assignment
@@ -942,6 +971,7 @@ Causes one or more statements to be executed in an indefinite loop.
 forever
  Statement
 ```
+
 #### **Where**
 
 See Statement.
@@ -974,6 +1004,7 @@ begin : Stimulus
  disable Clocking; // Stops the clock
 end
 ```
+
 ## **See Also**
 
 For, Repeat, While, Disable.
@@ -988,6 +1019,7 @@ fork [ : Label
  Statements...
 join
 ```
+
 Declaration = {either} Register Parameter Event
 
 #### **Where**
@@ -1021,6 +1053,7 @@ fork : stimulus
  #10 Reset = 1;
 join // Completes at time 40
 ```
+
 ## **See Also**
 
 Begin, Disable, Statement
@@ -1045,6 +1078,7 @@ Declaration = {either}
  Parameter
  Event
 ```
+
 ## **Where**
 
 module-<HERE>-endmodule
@@ -1078,6 +1112,7 @@ function [7:0] ReverseBits;
  end
 endfunction
 ```
+
 ## **See Also**
 
 Function Call, Task
@@ -1120,6 +1155,7 @@ nor (Output, Input,...)
 xor (Output, Input,...)
 xnor (Output, Input,...)
 ```
+
 #### **Buffer and Inverter Gates**
 
 buf (Output,..., Input) not (Output,..., Input)
@@ -1148,6 +1184,7 @@ tranif1 (Inout1, Inout2, Control)
 rtarnif0 (Inout1, Inout2, Control)
 rtranif1 (Inout1, Inout2, Control)
 ```
+
 #### **Pullup and Pulldown Sources**
 
 pullup (Output) pulldown (Output)
@@ -1156,99 +1193,99 @@ pullup (Output) pulldown (Output)
 
 The logic values L and H in these tables represent results which have a partially unknown value. L is either 0 or Z, and H is either 1 or Z.
 
-| and | 0 | 1 | X | Z |  | nand | 0 | 1 | X | Z |
-|-----|---|---|---|---|--|------|---|---|---|---|
-| 0   | 0 | 0 | 0 | 0 |  | 0    | 1 | 1 | 1 | 1 |
-| 1   | 0 | 1 | X | X |  | 1    | 1 | 0 | X | X |
-| X   | 0 | X | X | X |  | X    | 1 | X | X | X |
-| Z   | 0 | X | X | X |  | Z    | 1 | X | X | X |
+| and | 0   | 1   | X   | Z   |     | nand | 0   | 1   | X   | Z   |
+| --- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- |
+| 0   | 0   | 0   | 0   | 0   |     | 0    | 1   | 1   | 1   | 1   |
+| 1   | 0   | 1   | X   | X   |     | 1    | 1   | 0   | X   | X   |
+| X   | 0   | X   | X   | X   |     | X    | 1   | X   | X   | X   |
+| Z   | 0   | X   | X   | X   |     | Z    | 1   | X   | X   | X   |
 
-| xor | 0 | 1 | X | Z |  | xnor | 0 | 1 | X | Z |
-|-----|---|---|---|---|--|------|---|---|---|---|
-| 0   | 0 | 1 | X | X |  | 0    | 1 | 0 | X | X |
-| 1   | 1 | 0 | X | X |  | 1    | 0 | 1 | X | X |
-| X   | X | X | X | X |  | X    | X | X | X | X |
-| Z   | X | X | X | X |  | Z    | X | X | X | X |
+| xor | 0   | 1   | X   | Z   |     | xnor | 0   | 1   | X   | Z   |
+| --- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- |
+| 0   | 0   | 1   | X   | X   |     | 0    | 1   | 0   | X   | X   |
+| 1   | 1   | 0   | X   | X   |     | 1    | 0   | 1   | X   | X   |
+| X   | X   | X   | X   | X   |     | X    | X   | X   | X   | X   |
+| Z   | X   | X   | X   | X   |     | Z    | X   | X   | X   | X   |
 
-| and | 0 | 1 | X | Z |  | nand | 0 | 1 | X | Z |
-|-----|---|---|---|---|--|------|---|---|---|---|
-| 0   | 0 | 0 | 0 | 0 |  | 0    | 1 | 1 | 1 | 1 |
-| 1   | 0 | 1 | X | X |  | 1    | 1 | 0 | X | X |
-| X   | 0 | X | X | X |  | X    | 1 | X | X | X |
-| Z   | 0 | X | X | X |  | Z    | 1 | X | X | X |
+| and | 0   | 1   | X   | Z   |     | nand | 0   | 1   | X   | Z   |
+| --- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- |
+| 0   | 0   | 0   | 0   | 0   |     | 0    | 1   | 1   | 1   | 1   |
+| 1   | 0   | 1   | X   | X   |     | 1    | 1   | 0   | X   | X   |
+| X   | 0   | X   | X   | X   |     | X    | 1   | X   | X   | X   |
+| Z   | 0   | X   | X   | X   |     | Z    | 1   | X   | X   | X   |
 
-| or | 0 | 1 | X | Z |  | nor | 0 | 1 | X | Z |
-|----|---|---|---|---|--|-----|---|---|---|---|
-| 0  | 0 | 1 | X | X |  | 0   | 1 | 0 | X | X |
-| 1  | 1 | 1 | 1 | 1 |  | 1   | 0 | 0 | 0 | 0 |
-| X  | X | 1 | X | X |  | X   | X | 0 | X | X |
-| Z  | X | 1 | X | X |  | Z   | X | 0 | X | X |
+| or  | 0   | 1   | X   | Z   |     | nor | 0   | 1   | X   | Z   |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0   | 0   | 1   | X   | X   |     | 0   | 1   | 0   | X   | X   |
+| 1   | 1   | 1   | 1   | 1   |     | 1   | 0   | 0   | 0   | 0   |
+| X   | X   | 1   | X   | X   |     | X   | X   | 0   | X   | X   |
+| Z   | X   | 1   | X   | X   |     | Z   | X   | 0   | X   | X   |
 
-| xor | 0 | 1 | X | Z |  | xnor | 0 | 1 | X | Z |
-|-----|---|---|---|---|--|------|---|---|---|---|
-| 0   | 0 | 1 | X | X |  | 0    | 1 | 0 | X | X |
-| 1   | 1 | 0 | X | X |  | 1    | 0 | 1 | X | X |
-| X   | X | X | X | X |  | X    | X | X | X | X |
-| Z   | X | X | X | X |  | Z    | X | X | X | X |
+| xor | 0   | 1   | X   | Z   |     | xnor | 0   | 1   | X   | Z   |
+| --- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- |
+| 0   | 0   | 1   | X   | X   |     | 0    | 1   | 0   | X   | X   |
+| 1   | 1   | 0   | X   | X   |     | 1    | 0   | 1   | X   | X   |
+| X   | X   | X   | X   | X   |     | X    | X   | X   | X   | X   |
+| Z   | X   | X   | X   | X   |     | Z    | X   | X   | X   | X   |
 
-|                 | buf |  | not   |        |  |
-|-----------------|-----|--|-------|--------|--|
-| Input<br>Output |     |  | Input | Output |  |
-| 0               | 0   |  | 0     | 1      |  |
-| 1               | 0   |  | 1     | 1      |  |
-| X               | 0   |  | X     | 1      |  |
-| Z               | 0   |  | Z     | 1      |  |
+|                 | buf |     | not   |        |     |
+| --------------- | --- | --- | ----- | ------ | --- |
+| Input<br>Output |     |     | Input | Output |     |
+| 0               | 0   |     | 0     | 1      |     |
+| 1               | 0   |     | 1     | 1      |     |
+| X               | 0   |     | X     | 1      |     |
+| Z               | 0   |     | Z     | 1      |     |
 
 For buf and not gates with more output, the outputs all have the same value.
 
-| bufif0 |   | Enable |   |   |  |        |  |
-|--------|---|--------|---|---|--|--------|--|
-|        |   |        |   |   |  |        |  |
-| 0      | 0 | Z      | L | L |  | D      |  |
-|        |   |        |   |   |  | a<br>t |  |
-|        |   |        |   |   |  | a      |  |
-|        |   |        |   |   |  |        |  |
-|        |   |        |   |   |  |        |  |
+| bufif0 |     | Enable |     |     |     |        |     |
+| ------ | --- | ------ | --- | --- | --- | ------ | --- |
+|        |     |        |     |     |     |        |     |
+| 0      | 0   | Z      | L   | L   |     | D      |     |
+|        |     |        |     |     |     | a<br>t |     |
+|        |     |        |     |     |     | a      |     |
+|        |     |        |     |     |     |        |     |
+|        |     |        |     |     |     |        |     |
 
-| notfif0          |   |   |   |   |   |  |        |
-|------------------|---|---|---|---|---|--|--------|
-|                  |   |   |   |   |   |  |        |
-| D<br>a<br>t<br>a | 0 | 1 | Z | H | H |  | D      |
-|                  |   |   |   |   |   |  | a<br>t |
-|                  |   |   |   |   |   |  | a      |
-|                  |   |   |   |   |   |  |        |
+| notfif0          |     |     |     |     |     |     |        |
+| ---------------- | --- | --- | --- | --- | --- | --- | ------ |
+|                  |     |     |     |     |     |     |        |
+| D<br>a<br>t<br>a | 0   | 1   | Z   | H   | H   |     | D      |
+|                  |     |     |     |     |     |     | a<br>t |
+|                  |     |     |     |     |     |     | a      |
+|                  |     |     |     |     |     |     |        |
 
-| pmos<br>rpmos |   |   | Control |   |   | nmos |        |  |
-|---------------|---|---|---------|---|---|------|--------|--|
-|               |   |   |         |   |   |      | rnmos  |  |
-| D             | 0 | 0 | Z       | L | L |      | D      |  |
-| a<br>t<br>a   |   |   |         |   |   |      | a<br>t |  |
-|               |   |   |         |   |   |      | a      |  |
-|               |   |   |         |   |   |      |        |  |
+| pmos<br>rpmos |     |     | Control |     |     | nmos |        |     |
+| ------------- | --- | --- | ------- | --- | --- | ---- | ------ | --- |
+|               |     |     |         |     |     |      | rnmos  |     |
+| D             | 0   | 0   | Z       | L   | L   |      | D      |     |
+| a<br>t<br>a   |     |     |         |     |     |      | a<br>t |     |
+|               |     |     |         |     |     |      | a      |     |
+|               |     |     |         |     |     |      |        |     |
 
-|   |   |   | Enable |   |  |        | Enable |   |   |   |   |
-|---|---|---|--------|---|--|--------|--------|---|---|---|---|
-|   | 0 | 1 | X      | Z |  | bufif1 |        | 0 | 1 | X | Z |
-| 0 | 0 | Z | L      | L |  | D      | 0      | Z | 0 | L | L |
-| 1 | 1 | Z | H      | H |  | a<br>t | 1      | Z | 1 | H | H |
-| X | X | Z | X      | X |  | a      | X      | Z | X | X | X |
-| Z | X | Z | X      | X |  |        | Z      | Z | X | X | X |
+|     |     |     | Enable |     |     |        | Enable |     |     |     |     |
+| --- | --- | --- | ------ | --- | --- | ------ | ------ | --- | --- | --- | --- |
+|     | 0   | 1   | X      | Z   |     | bufif1 |        | 0   | 1   | X   | Z   |
+| 0   | 0   | Z   | L      | L   |     | D      | 0      | Z   | 0   | L   | L   |
+| 1   | 1   | Z   | H      | H   |     | a<br>t | 1      | Z   | 1   | H   | H   |
+| X   | X   | Z   | X      | X   |     | a      | X      | Z   | X   | X   | X   |
+| Z   | X   | Z   | X      | X   |     |        | Z      | Z   | X   | X   | X   |
 
-|   | Enable |   |   |   |  |        |   | Enable |   |   |   |
-|---|--------|---|---|---|--|--------|---|--------|---|---|---|
-|   | 0      | 1 | X | Z |  | notif1 |   | 0      | 1 | X | Z |
-| 0 | 1      | Z | H | H |  | D      | 0 | Z      | 1 | H | H |
-| 1 | 0      | Z | L | L |  | a<br>t | 1 | Z      | 0 | L | L |
-| X | X      | Z | X | X |  | a      | X | Z      | X | X | X |
-| Z | X      | Z | X | X |  |        | Z | Z      | X | X | X |
+|     | Enable |     |     |     |     |        |     | Enable |     |     |     |
+| --- | ------ | --- | --- | --- | --- | ------ | --- | ------ | --- | --- | --- |
+|     | 0      | 1   | X   | Z   |     | notif1 |     | 0      | 1   | X   | Z   |
+| 0   | 1      | Z   | H   | H   |     | D      | 0   | Z      | 1   | H   | H   |
+| 1   | 0      | Z   | L   | L   |     | a<br>t | 1   | Z      | 0   | L   | L   |
+| X   | X      | Z   | X   | X   |     | a      | X   | Z      | X   | X   | X   |
+| Z   | X      | Z   | X   | X   |     |        | Z   | Z      | X   | X   | X   |
 
-|   | Control |   |   |   |  | nmos   |   | Control |   |   |   |
-|---|---------|---|---|---|--|--------|---|---------|---|---|---|
-|   | 0       | 1 | X | Z |  | rnmos  |   | 0       | 1 | X | Z |
-| 0 | 0       | Z | L | L |  | D      | 0 | Z       | 0 | L | L |
-| 1 | 1       | Z | H | H |  | a<br>t | 1 | Z       | 1 | H | H |
-| X | X       | Z | X | X |  | a      | X | Z       | X | X | X |
-| Z | Z       | Z | Z | Z |  |        | Z | Z       | Z | Z | Z |
+|     | Control |     |     |     |     | nmos   |     | Control |     |     |     |
+| --- | ------- | --- | --- | --- | --- | ------ | --- | ------- | --- | --- | --- |
+|     | 0       | 1   | X   | Z   |     | rnmos  |     | 0       | 1   | X   | Z   |
+| 0   | 0       | Z   | L   | L   |     | D      | 0   | Z       | 0   | L   | L   |
+| 1   | 1       | Z   | H   | H   |     | a<br>t | 1   | Z       | 1   | H   | H   |
+| X   | X       | Z   | X   | X   |     | a      | X   | Z       | X   | X   | X   |
+| Z   | Z       | Z   | Z   | Z   |     |        | Z   | Z       | Z   | Z   | Z   |
 
 cmos (W, Datain, NControl, PControl);
 
@@ -1261,7 +1298,7 @@ nmos (W, Datain, NControl); pmos (W, Datain, PControl);
 The switches **nmos**, **pmos**, **cmos**, **tran**, **tranif0** and **tranif1**, when open, do not change the strength of the input when it is propagated to the output. The resistive switches **rnmos**, **rpmos**, **rcmos**, **rtran**, **rtranif0** and **rtranif1** reduce the strength of the propagated value as follows:
 
 | Strength | Reduces to |
-|----------|------------|
+| -------- | ---------- |
 | supply   | pull       |
 | strong   | pull       |
 | pull     | weak       |
@@ -1300,6 +1337,7 @@ if (Expression)
 [else
  Statement]
 ```
+
 ## **Where**
 
 See Statement.
@@ -1338,6 +1376,7 @@ begin
  X = C;
 end
 ```
+
 ## **See Also**
 
 Case, Operators
@@ -1350,6 +1389,7 @@ Contains a statement or block of statements which is executed only once, startin
 initial
   Statement
 ```
+
 ## **Where**
 
 module-<HERE>-endmodule
@@ -1393,6 +1433,7 @@ begin
  #500 disable ClockGenerator; // Stops clock generator
 end
 ```
+
 #### **See Also**
 
 Always
@@ -1414,6 +1455,7 @@ PortConnections = {either}
  [Expression],... {ordered connection}
  .PortName([Expression]),... {named connection}
 ```
+
 #### **Where**
 
 module-<HERE>-endmodule
@@ -1458,6 +1500,7 @@ Module instance
 ```
 Counter U123 (.Clock(Clk), .Reset(Rst), .Count(Q));
 ```
+
 In the two following examples, the port QB is unconnected
 
 DFF Ff1 (.Clk(Clk), .D(D), .Q(Q), .QB()); DFF Ff2 (Q,, Clk, D);
@@ -1475,7 +1518,8 @@ module Tristate8 (out, in, ena);
  input ena;
  bufif1 U1[7:0] (out, in, ena);
 ```
-/* Equivalent (except the instance names) to ...
+
+/\* Equivalent (except the instance names) to ...
 
 ```
  bufif1 U1_7 (out[7], in[7], ena);
@@ -1488,6 +1532,7 @@ module Tristate8 (out, in, ena);
  bufif1 U1_0 (out[0], in[0], ena);
 */
 ```
+
 endmodule
 
 #### **See Also**
@@ -1523,7 +1568,8 @@ Declaration = {either}
  Parameter
  Event
 ```
- Task Function
+
+Task Function
 
 ## **Where**
 
@@ -1578,6 +1624,7 @@ module PYTHAGORAS (X, Y, Z);
  assign Z = $realtobits(A);
 endmodule
 ```
+
 #### **See Also**
 
 User Defined Primitive, Instantiation, Name
@@ -1605,9 +1652,9 @@ Identifier \EscapedIdentifier {terminates with white space}
 ## **Upwards Name Referencing**
 
 - A name in the form of a hierarchical name consisting of two identifiers separated by a period may reference one of the following:
-	- An item in a module instanced in the current module. (This is a downward reference.)
-	- An item in a top level module. (This is a hierarchical name.)
-	- An item in a module instanced in a parent module of the current module. (This is an upwards name reference.)
+  - An item in a module instanced in the current module. (This is a downward reference.)
+  - An item in a top level module. (This is a hierarchical name.)
+  - An item in a module instanced in a parent module of the current module. (This is an upwards name reference.)
 - The first identifier in an upwards name reference may be either a module name or the name of a module instance.
 
 ## **Synthesis**
@@ -1632,10 +1679,11 @@ _54MHz_Clock$
 Module // Not the same as 'module'
 \$%^&*() // Escaped identifier
 ```
+
 The following names are illegal, for the reasons given.
 
 | 123a   | // Starts with a number |
-|--------|-------------------------|
+| ------ | ----------------------- |
 | $data  | // Starts with a dollar |
 | module | // A reserved word      |
 
@@ -1664,6 +1712,7 @@ module Bottom;
  end
 endmodule
 ```
+
 Nets are used to model connections (wires and busses) in structural descriptions. The value of a net is determined by the values of the net's drivers. The drivers may be outputs of gate, UDP or module instances, or continuous assignments.
 
 #### **Syntax**
@@ -1688,6 +1737,7 @@ NetType = {either}
 Expansion = {either} vectored scalared
 Range = [ConstantExpression:ConstantExpression]
 ```
+
 #### **Where**
 
 module-<HERE>-endmodule
@@ -1703,33 +1753,33 @@ module-<HERE>-endmodule
 
 These tables show how conflicts are resolved, when a net has two or more drivers, assuming the strength values are the same for each driver. If not, the driving value with the highest strength drives the net.
 
-| wire<br>tri | 0 | 1 | X | Z |
-|-------------|---|---|---|---|
-| 0           | 0 | X | X | 0 |
-| 1           | X | 1 | X | 1 |
-| X           | X | X | X | X |
-| Z           | 0 | 1 | X | Z |
+| wire<br>tri | 0   | 1   | X   | Z   |
+| ----------- | --- | --- | --- | --- |
+| 0           | 0   | X   | X   | 0   |
+| 1           | X   | 1   | X   | 1   |
+| X           | X   | X   | X   | X   |
+| Z           | 0   | 1   | X   | Z   |
 
-| wand<br>triand | 0 | 1 | X | Z |
-|----------------|---|---|---|---|
-|                |   |   |   |   |
-|                |   |   |   |   |
-|                |   |   |   |   |
-|                |   |   |   |   |
+| wand<br>triand | 0   | 1   | X   | Z   |
+| -------------- | --- | --- | --- | --- |
+|                |     |     |     |     |
+|                |     |     |     |     |
+|                |     |     |     |     |
+|                |     |     |     |     |
 
-| triand | 0 | 1 | X | Z |  | wor<br>trior | 0 | 1 | X | Z |
-|--------|---|---|---|---|--|--------------|---|---|---|---|
-| 0      | 0 | 0 | 0 | 0 |  | 0            | 0 | 1 | X | 0 |
-| 1      | 0 | 1 | X | 1 |  | 1            | 1 | 1 | 1 | 1 |
-| X      | 0 | X | X | X |  | X            | X | 1 | X | X |
-| Z      | 0 | 1 | X | Z |  | Z            | 0 | 1 | X | Z |
+| triand | 0   | 1   | X   | Z   |     | wor<br>trior | 0   | 1   | X   | Z   |
+| ------ | --- | --- | --- | --- | --- | ------------ | --- | --- | --- | --- |
+| 0      | 0   | 0   | 0   | 0   |     | 0            | 0   | 1   | X   | 0   |
+| 1      | 0   | 1   | X   | 1   |     | 1            | 1   | 1   | 1   | 1   |
+| X      | 0   | X   | X   | X   |     | X            | X   | 1   | X   | X   |
+| Z      | 0   | 1   | X   | Z   |     | Z            | 0   | 1   | X   | Z   |
 
-| tri0 | 0 | 1 | X | Z |  | tri1 | 0 | 1 | X | Z |
-|------|---|---|---|---|--|------|---|---|---|---|
-| 0    | 0 | X | X | 0 |  | 0    | 0 | X | X | 0 |
-| 1    | X | 1 | X | 1 |  | 1    | X | 1 | X | 1 |
-| X    | X | X | X | X |  | X    | X | X | X | X |
-| Z    | 0 | 1 | X | 0 |  | Z    | 0 | 1 | X | 1 |
+| tri0 | 0   | 1   | X   | Z   |     | tri1 | 0   | 1   | X   | Z   |
+| ---- | --- | --- | --- | --- | --- | ---- | --- | --- | --- | --- |
+| 0    | 0   | X   | X   | 0   |     | 0    | 0   | X   | X   | 0   |
+| 1    | X   | 1   | X   | 1   |     | 1    | X   | 1   | X   | 1   |
+| X    | X   | X   | X   | X   |     | X    | X   | X   | X   | X   |
+| Z    | 0   | 1   | X   | 0   |     | Z    | 0   | 1   | X   | 1   |
 
 #### **Gotchas**
 
@@ -1756,6 +1806,7 @@ trireg (large) C1, C2;
 wire f = a && b,
  g = a || b; // Continuous assignments
 ```
+
 #### **See Also**
 
 Continuous Assignment, Register
@@ -1790,6 +1841,7 @@ HexDigit = {either} _ x X z Z ? 0 1 2 3 4 5 6 7 8 9 a A
  b B c C d D e E f F
 UnsignedNumber = Digit...
 ```
+
 ## **Where**
 
 See Expression.
@@ -1818,6 +1870,7 @@ begin
  byte = nibble; // byte becomes 8'b0000_1111
 end
 ```
+
 - When a register or a sized number is used in an expression, its value is always treated as an unsigned number.
 
 ```
@@ -1828,6 +1881,7 @@ integer i;
 initial
  i = -8'd12 / 3; // i becomes 81 (i.e. 8'b11110100 / 3)
 ```
+
 ## **Synthesis**
 
 - 0s and 1s are synthesized as connections to ground and power respectively.
@@ -1842,7 +1896,7 @@ initial
 ## **Example**
 
 | -253  | // A signed decimal number                |
-|-------|-------------------------------------------|
+| ----- | ----------------------------------------- |
 | 'Haf  | // An unsized hex number                  |
 | 6'o67 | // A 6 bit octal number                   |
 | 8'bx  | // An 8 bit unknown number (8'bxxxx_xxxx) |
@@ -1851,8 +1905,8 @@ initial
 
 The following numbers are illegal for the reasons given
 
-| _23     | // Begins with _                   |
-|---------|------------------------------------|
+| \_23    | // Begins with \_                  |
+| ------- | ---------------------------------- |
 | 8' HF F | // Contains two illegal spaces     |
 | 0ae     | // Decimal number with hex digits  |
 | x       | // A name, not a number (use 1'bx) |
@@ -1882,6 +1936,7 @@ Binary operators
 & | ^ ^~ ~^ bitwise (^~ and ~^ are equivalent)
 << >> shift
 ```
+
 #### **Other operators**
 
 ```
@@ -1889,6 +1944,7 @@ A ? B : C conditional
 { A, B, C } concatenation
 { N{A} } replication
 ```
+
 #### **Where**
 
 See Expression.
@@ -1901,7 +1957,7 @@ See Expression.
 - A comparison with (**< > <= >=**) is unknown (1'bX) if the comparison is ambiguous. For example,
 
 | 2'b10 > 1'b0X      | // is TRUE (1'b1)    |
-|--------------------|----------------------|
+| ------------------ | -------------------- |
 | 2'b11 > 1'b1X      | // is Unknown (1'bX) |
 | (But see Gotchas!) |                      |
 
@@ -1913,9 +1969,9 @@ See Expression.
 
 #### **Operator Precedence**
 
-- + ! ~ (unary) highest precedence
-- * / %
-- + (binary)
+- - ! ~ (unary) highest precedence
+- - / %
+- - (binary)
 - << >>
 - < <= > >=
 - == != === !==
@@ -1935,7 +1991,7 @@ See Expression.
 
 - The logical, bitwise and shift operators are synthesizable as logic operations.
 - The conditional operator is synthesizable as a multiplexer or tristate enable.
-- The operators **+ * < <= > >= == !=** are synthesizable as adders, subtractors, multipliers, and comparators respectively.
+- The operators **+ \* < <= > >= == !=** are synthesizable as adders, subtractors, multipliers, and comparators respectively.
 - The operators **/** and **%** are only synthesizable as shifts, or in constant expressions (E.g. /2 means shift right).
 - Other operators are not synthesizable by all tools.
 
@@ -1954,6 +2010,7 @@ a && b || c && d // Same as (a && b) || (c && d)
 ~4'b1101 // Gives 4'b0010
 &8'hff // Gives 1'b1 (all bits are 1)
 ```
+
 ## **See Also**
 
 Expression
@@ -1967,6 +2024,7 @@ parameter Name = ConstantExpression,
  Name = ConstantExpression,
  ... ;
 ```
+
 {Some tools support the following non-standard syntax}
 
 ```
@@ -1975,6 +2033,7 @@ parameter [Range] Name = ConstantExpression,
  ... ;
 Range = [ConstantExpression:ConstantExpression]
 ```
+
 #### **Where**
 
 ```
@@ -1984,6 +2043,7 @@ fork : Label-<HERE>-join
 task-<HERE>-endtask
 function-<HERE>-endfunction
 ```
+
 #### **Rules**
 
 Parameters are constants: it is illegal to modify their values during simulation. But parameter values can be changed at compile time using **defparam**, or when a module containing parameters is instanced.
@@ -2019,6 +2079,7 @@ module TestShifter;
  Shifter #(16) U1 (...); // 16-bit shift register
  Shifter U2 (...) // 10-bit shift register
 ```
+
 ## endmodule
 
 ## **See Also**
@@ -2040,6 +2101,7 @@ PATHPULSE$Input$Output = (Limit[,Limit]);
 ```
 Limit = ConstantMinTypMaxExpression
 ```
+
 ## **Where**
 
 specify-<HERE>-endspecify
@@ -2069,6 +2131,7 @@ specify
 ```
 endspecify
 ```
+
 ## **See Also**
 
 Specify, Specparam
@@ -2094,11 +2157,13 @@ PortReference = {either}
 {either}
 input [Range] Name,...; {of port reference}
 ```
+
 ] Name,...; {of port reference} ] Name,...; {of port reference}
 
 ```
 Range = [ConstantExpression:ConstantExpression]
 ```
+
 {In a part-select or range, the left-hand expression is the MSB and the right-hand expression is the LSB}
 
 ## **Where**
@@ -2117,6 +2182,7 @@ module (<HERE>); {definition}
  ...
 endmodule
 ```
+
 ## **Rules**
 
 - All the ports in a list of port definitions must be specified by order, or by name. The two cannot be mixed.
@@ -2143,6 +2209,7 @@ module (.A(X), .B(Y[1]), .C(Z[1:2]);
  input [1:1] Y;
  output [1:2] Z;
 ```
+
 ## **See Also**
 
 Module, User Defined Primitive, Instantiation
@@ -2156,6 +2223,7 @@ Changes the value of registers, or schedules a change for the future.
 ```
 RegisterLValue = [TimingControl] Expression ;
 ```
+
 {Non-blocking assignment}
 
 RegisterLValue <= [TimingControl] Expression;
@@ -2171,6 +2239,7 @@ RegisterLValue = {either}
  Memory[Expression]
  {RegisterLValue,...}
 ```
+
 ## **Where**
 
 See Statement.
@@ -2226,12 +2295,14 @@ begin
  b <= a; // Uses the 'old' value of 'b'
 end
 ```
+
 Delay a non-blocking assignment to overcome clock skew.
 
 ```
 always @(posedge Clock)
  Count <= #1 Count + 1;
 ```
+
 Assert Reset for one clock period on the fifth negative edge of Clock.
 
 ```
@@ -2241,6 +2312,7 @@ begin
  Reset = @(negedge Clock) 0;
 end
 ```
+
 ## **See Also**
 
 Timing Control, Continuous Assignment
@@ -2262,6 +2334,7 @@ RegisterLValue = {either}
  MemoryName[Expression]
  {RegisterLValue,...}
 ```
+
 #### **Where**
 
 See Statement.
@@ -2294,6 +2367,7 @@ always @(Reset) // Asynchronous Reset
  else
  deassign Count; // Resume counting on next posedge Clock
 ```
+
 ## **See Also**
 
 Continuous Assignment, Force
@@ -2328,6 +2402,7 @@ RegisterOrMemory = {either}
  MemoryName Range
 Range = [ConstantExpression:ConstantExpression]
 ```
+
 #### **Where**
 
 ```
@@ -2337,6 +2412,7 @@ fork : Label-<HERE>-join
 task-<HERE>-endtask
 function-<HERE>-endfunction
 ```
+
 ## **Rules**
 
 - Registers may only be assigned using procedural assignments.
@@ -2350,6 +2426,7 @@ function-<HERE>-endfunction
 - Type **realtime** is a recent addition to the Verilog language, and is not yet supported by all tools.
 
 - The concept of signed and unsigned values is not fully consistent between the LRM and in the way different simulators work. Be careful when using signed numbers and vectors having a width of more than 32 bits.
+
 ## **Synthesis**
 
 - **Real**, **time** and **realtime** are not synthesizable.
@@ -2371,6 +2448,7 @@ time now;
 real r;
 realtime t;
 ```
+
 The following fragment shows how regs and integers are commonly used.
 
 ```
@@ -2384,6 +2462,7 @@ always @(V)
  for ( i = 0; i <= 15; i = i + 1 )
  Parity = Parity ^ V[i];
 ```
+
 ## **See Also**
 
 Net
@@ -2396,6 +2475,7 @@ Repeats one or more statements a specified number of times.
 repeat (Expression)
  Statement
 ```
+
 ## **Where**
 
 See Statement.
@@ -2421,6 +2501,7 @@ begin
  end
 end
 ```
+
 ## **See Also**
 
 For, Forever, While, Timing Control
@@ -2428,7 +2509,7 @@ For, Forever, While, Timing Control
 This is a complete list of reserved identifiers in Verilog. These reserved identifiers must not be used as user defined identifiers, unless they are escaped or are not lower-case.
 
 | and          | for         | output    | strong1  |
-|--------------|-------------|-----------|----------|
+| ------------ | ----------- | --------- | -------- |
 | always       | force       | parameter | supply0  |
 | assign       | forever     | pmos      | supply1  |
 | begin        | fork        | posedge   | table    |
@@ -2509,6 +2590,7 @@ ListOfPathDelays = {either}
             {01,10,0Z,Z1,1Z,Z0,
                  0X,X1,1X,X0,XZ,ZX}
 ```
+
 #### **Where**
 
 module-<HERE>-endmodule
@@ -2516,7 +2598,7 @@ module-<HERE>-endmodule
 ## **Rules**
 
 - Paths must start at the module's inputs and end at the module's outputs, and must have only one driver inside the module.
-- Full (*>) or parallel (=>) connections may be described in a path declaration. A full connection indicates all possible paths from the inputs to the outputs. A parallel connection indicates paths from the bits of one named input to the corresponding bits of one named output.
+- Full (\*>) or parallel (=>) connections may be described in a path declaration. A full connection indicates all possible paths from the inputs to the outputs. A parallel connection indicates paths from the bits of one named input to the corresponding bits of one named output.
 - The optional polarity in module paths indicates whether a path is inverting (positive polarity) or not inverting (negative polarity); it does not affect simulation, but may be used by other tools such as timing verifiers.
 - The data expression in edge sensitive paths likewise does not affect simulation.
 - State dependent path delay (SDPD) expressions may reference only ports, constants and locally defined registers or nets. A limited set of operators is valid in SDPD expressions: bitwise ( **~ & | ^ ^~ ~^** ), logical and equality ( **== != && || !** ), reduction ( **& | ^ ~& ~| ^~ ~^** ), concatenation, replication and conditional ( **{} {{}} ?:** ). The path delays only affect the paths if the conditional expression is true. (1, X and Z are all considered true in SDPD expressions.)
@@ -2572,6 +2654,7 @@ module M (F, G, Q, Qb, W, A, B, D, V, Clk, Rst, X, Z);
  Tsetup$Clk$D, Thold$Clk$D, Err);
  endspecify
 ```
+
 endmodule
 
 ## **See Also**
@@ -2587,6 +2670,7 @@ specparam Name = ConstantExpression,
  Name = ConstantExpression,
  ... ;
 ```
+
 ## **Where**
 
 specify-<HERE>-endspecify
@@ -2613,6 +2697,7 @@ specify
  (b *> f) = (tRise$b$f, tFall$b$f);
 endspecify
 ```
+
 ## **See Also**
 
 PATHPULSE$, Specify
@@ -2640,6 +2725,7 @@ Disable
 -> EventName; {Event trigger}
 TaskEnable
 ```
+
 ## **Where**
 
 ```
@@ -2656,6 +2742,7 @@ forever-<HERE>
 repeat()-<HERE>
 while()-<HERE>
 ```
+
 ## **See Also**
 
 Timing Control
@@ -2672,6 +2759,7 @@ In addition to a logic value, nets also have strength values, to allow more accu
 (Strength1) {pullup primitives only}
 (ChargeStrength) {trireg nets only}
 ```
+
 Strength0 = {either} supply0 strong0 pull0 weak0 highz0 Strength1 = {either} supply1 strong1 pull1 weak1 highz1 ChargeStrength= {either} large medium small
 
 #### **Where**
@@ -2683,24 +2771,24 @@ See Net, Instantiation and Continuous Assignment.
 - The Strength0 and Strength1 keywords specify the strength of net drivers when they are driving the values 0 and 1 respectively.
 - The strength specifications (highz0,highz1) and (highz1,highz0) are not allowed. highz0 and highz1 are not allowed in strength specifications for **pullup** and **pulldown** gates.
 - The default strength is (strong0,strong1), except for the following:
-	- **pullup** and **pulldown** gates, where the default is (pull1) and (pull0) respectively.
-	- **trireg** nets, where the default is (medium).
-	- **supply0** and **supply1** nets, which always have strength supply.
+  - **pullup** and **pulldown** gates, where the default is (pull1) and (pull0) respectively.
+  - **trireg** nets, where the default is (medium).
+  - **supply0** and **supply1** nets, which always have strength supply.
 - The strength of a net during simulation is derived from the strength of the dominant driver on that net (i.e. the instance or continuous assignment with the strongest value). If a net is not being driven, it has a high impedance value, except as follows:
-	- **tri0** and **tri1** nets have the values 0 and 1 respectively, and pull strength.
-	- **trireg** nets keep their last driven value.
-	- **supply0** and **supply1** nets have the values 0 and 1 respectively, and supply strength.
+  - **tri0** and **tri1** nets have the values 0 and 1 respectively, and pull strength.
+  - **trireg** nets keep their last driven value.
+  - **supply0** and **supply1** nets have the values 0 and 1 respectively, and supply strength.
 - The strength values have a "pecking order" ranging from supply (the strongest) to highz (the weakest). The relative position of two strength values is used when resolving the logic value and strength of a net, when there are conflicting drivers.
 
-| supply |  |
-|--------|--|
-| strong |  |
-| pull   |  |
-| large  |  |
-| weak   |  |
-| medium |  |
-| small  |  |
-| highz  |  |
+| supply |     |
+| ------ | --- |
+| strong |     |
+| pull   |     |
+| large  |     |
+| weak   |     |
+| medium |     |
+| small  |     |
+| highz  |     |
 
 ## **Synthesis**
 
@@ -2717,6 +2805,7 @@ assign (weak1, weak0) f = a + b;
 trireg (large) c1, c2;
 and (strong1, weak0) u1 (x,y,z);
 ```
+
 ## **See Also**
 
 Continuous Assignment, Instantiation, Net, $display
@@ -2737,7 +2826,7 @@ See Expression.
 - Strings may include the following escaped characters:
 
 | \n   | Newline           |
-|------|-------------------|
+| ---- | ----------------- |
 | \t   | Tab               |
 | \\   | Backslash         |
 | \"   | Double Quote      |
@@ -2771,6 +2860,7 @@ begin
  MonthName[12] = "Dec";
 end
 ```
+
 ### **See Also**
 
 Number, $display
@@ -2793,6 +2883,7 @@ Declaration = {either}
  Event
 Range = [ConstantExpression:ConstantExpression]
 ```
+
 #### **Where**
 
 module-<HERE>-endmodule
@@ -2836,6 +2927,7 @@ task Counter;
  Count = Count + 1;
 endtask
 ```
+
 The following example shows the use of tasks in a test fixture.
 
 ```
@@ -2916,6 +3008,7 @@ module TestRAM;
  endtask
 endmodule
 ```
+
 ## **See Also**
 
 Task Enable, Function
@@ -2957,6 +3050,7 @@ endtask
 always @(posedge Clock)
  Counter(Count, Reset);
 ```
+
 ## **See Also**
 
 Disable, Task, Function Call
@@ -2993,6 +3087,7 @@ EventExpression = {either}
  EventExpression or EventExpression
 WaitControl = wait (Expression)
 ```
+
 ## **Where**
 
 See Statement and Procedural Assignment (for Intra-assignment timing controls)
@@ -3034,12 +3129,14 @@ Intra-assignment delays can be used in RTL descriptions to overcome problems of 
 @(posedge clock or negedge reset)
 wait (!Reset)
 ```
+
 Delay a non-blocking assignment to overcome clock skew.
 
 ```
 always @(posedge Clock)
  Count <= #1 Count + 1;
 ```
+
 Assert Reset for one clock period on the fifth negative edge of Clock.
 
 ```
@@ -3049,6 +3146,7 @@ begin
  Reset = @(negedge Clock) 0;
 end
 ```
+
 ## **See Also**
 
 Procedural Assignment, Always, Repeat
@@ -3096,6 +3194,7 @@ OutputSymbol = {either} 0 1 x {not case sensitive}
 LevelSymbol = {either} 0 1 x ? b {not case sensitive}
 EdgeSymbol = {either} r f p n * {not case sensitive}
 ```
+
 #### **Where**
 
 UDPs, like modules, are declared outside any other modules or UDPs.
@@ -3109,7 +3208,7 @@ UDPs, like modules, are declared outside any other modules or UDPs.
 - The behaviour of a UDP is defined in a table. The rows in the table define the output values for various input conditions. For a combinational UDP, each row defines the output for one or more combinations of input values. For a sequential UDP each row also takes into account the current value of the output **reg**. A row may have at most one edge change entry. The row defines the value of the output for the input and current output **reg** values, when the specified edge occurs.
 
 | ?      | 0 1 or X            |
-|--------|---------------------|
+| ------ | ------------------- |
 | b or B | 0 or 1              |
 | -      | Output is unchanged |
 | (vw)   | Change from v to w  |
@@ -3117,7 +3216,7 @@ UDPs, like modules, are declared outside any other modules or UDPs.
 | f or F | (10)                |
 | p or P | (01) (0x) or (x1)   |
 | n or N | (10) (1x) or (x0)   |
-| *      | (??)                |
+| \*     | (??)                |
 
 - The special level and edge symbols used in tables have the following meanings:
 - Unspecified combinations of input values and edges result in the output being unknown (1'bX).
@@ -3166,6 +3265,7 @@ primitive Latch (Q, D, Ena);
  1 ? : 1 : 1;
  endtable
 ```
+
 endprimitive
 
 ```
@@ -3188,6 +3288,7 @@ primitive DFF (Q, Clk, D);
  ? * : - : -; // Ignore changes on D
  endtable
 ```
+
 endprimitive
 
 #### **See Also**
@@ -3202,6 +3303,7 @@ A loop statement that repeats a statement or block of statements as long as a co
 while (Expression)
  Statement
 ```
+
 ## **Where**
 
 See Statement.
@@ -3221,6 +3323,7 @@ begin
  Word = Word >> 1;
 end
 ```
+
 ## **See Also**
 
 For, Forever, Repeat
@@ -3256,6 +3359,7 @@ module Nand2 (...); // Nand2 is a 'cell'
 endmodule
 `endcelldefine
 ```
+
 #### **`default_nettype**
 
 Changes the default net type for implicit declarations. If this directive is not present, the default net type is **wire**.
@@ -3265,6 +3369,7 @@ Example:
 ```
 `default_nettype tri1 // All Verilog net types allowed
 ```
+
 #### **`define** and **`undef**
 
 `define defines a text macro. `undef cancels a macro definition.
@@ -3317,6 +3422,7 @@ Examples:
 `default_decay_time 50
 `default_decay_time infinite // Means it will not decay
 ```
+
 #### **`default_trireg_strength**
 
 Specifies the default strength for trireg nets, as an integer. The modelling of strengths using integers is a non-standard extension to the Verilog language.
@@ -3387,6 +3493,7 @@ module TopLevel ...
  ...
 endmodule
 ```
+
 This example shows a text macro with arguments.
 
 `define nand(delay) nand #(delay)
@@ -3408,6 +3515,7 @@ Conditionally compiles Verilog code, depending on whether or not a specified mac
  VerilogCode...]
 `endif
 ```
+
 ## **Where**
 
 Anywhere.
@@ -3435,6 +3543,7 @@ module Test;
  MyDesign_RTL UUT (...);
 `endif
 ```
+
 endmodule
 
 ## **See Also**
@@ -3452,6 +3561,7 @@ PrecisionUnit = Time Unit
 Time = {either} 1 10 100
 Unit = {either} s ms us ns ps fs
 ```
+
 #### **Where**
 
 <HERE>-module
@@ -3471,6 +3581,7 @@ Include a `timescale directive at the top of every module, even if there are no 
 ```
 `timescale 10ns / 1ps
 ```
+
 ## **See Also**
 
 $timeformat
@@ -3529,7 +3640,7 @@ If no argument is given, the time unit and precision for the module that called 
 
 $stop[(N
 
-#### )]; {*N* is 0, 1, or 2}
+#### )]; {_N_ is 0, 1, or 2}
 
 Causes simulation to suspend. The optional argument determines the type of diagnostic output produced. 0 gives the least amount, 1 gives more, and 2 gives the most amount of output.
 
@@ -3537,7 +3648,7 @@ Causes simulation to suspend. The optional argument determines the type of diagn
 
 $finish[(N
 
-)]; {*N* is 0, 1, or 2}
+)]; {_N_ is 0, 1, or 2}
 
 Causes the simulator to exit, passing control back to the operating system. If an argument is supplied, diagnostic messages are printed as follows:
 
@@ -3552,6 +3663,7 @@ $time;
 $stime;
 $realtime;
 ```
+
 System functions to return the current simulation time. The time returned has the units of the module from which the system function was called, as defined by `timescale.
 
 - $time returns a 64 bit unsigned value, rounded to the nearest unit.
@@ -3566,6 +3678,7 @@ Note that unlike any other functions in Verilog, these functions have no inputs.
 $realtobits(RealExpression) {returns a 64 bit value}
 $bitstoreal(BitValueExpression) {returns a real value}
 ```
+
 Convert between a real number and a bit level representation, so that a real number can be passed through the port of a module. (Ports are not allowed to be declared as **real**). For an example, see Module.
 
 #### **$rtoi** and **$itor**
@@ -3573,7 +3686,8 @@ Convert between a real number and a bit level representation, so that a real num
 ```
 $rtoi(RealExpression)$itor(IntegerExpression)
 ```
- {returns an integer} {returns a real number}
+
+{returns an integer} {returns a real number}
 
 Convert between a real number and an integer. $rtoi truncates the real number to form the integer.
 
@@ -3599,6 +3713,7 @@ $sync$nand$plane(MemoryName,{Inputs,...},{Outputs,...})
 $sync$or$plane(MemoryName,{Inputs,...},{Outputs,...})
 $sync$nor$plane(MemoryName,{Inputs,...},{Outputs,...})
 ```
+
 The first argument of each of these tasks is the name of a memory array, which stores the personality of the PLA being modelled. The array should be declared with ascending indices (E.g. reg [1:NInputs] Mem[1:NOutputs]). The personality can be changed dynamically.
 
 The asynchronous tasks are analogous to procedural continuous assignments. The outputs are updated whenever one of the inputs changes, or if the personality is changed. The synchronous tasks only update the outputs when the task is called.
@@ -3612,6 +3727,7 @@ $q_remove(q_id, job_id, inform_id, status);
 $q_full(q_id, status); {Returns an integer}
 $q_exam(q_id, q_stat_code, q_stat_value, status);
 ```
+
 Four system tasks and a system function to support stochastic modelling by enabling the creation and management of queues. For full details, see below.
 
 #### **Random Number Generation Functions**
@@ -3626,6 +3742,7 @@ $dist_poisson(Seed, Mean);
 $dist_t(Seed, DegreeOfFreedom);
 $dist_uniform(Seed, Start, End);
 ```
+
 Each of these system functions, when called repeatedly, returns a sequence of pseudo random numbers, according to various probability distributions. The sequence will always be the same for the same starting seed.
 
 Consult a text on statistics or probability theory for details of the distribution functions and their application.
@@ -3644,6 +3761,7 @@ $setuphold(ReferenceEvent, DataEvent,
 $skew(ReferenceEvent, DataEvent, Limit [, Notifier]);
 $width(ReferenceEvent, Limit [,Threshold [, Notifier]]);
 ```
+
 Special system tasks to perform common timing checks. These system tasks may only be called from specify blocks. For full details, see below.
 
 #### **Value Change Dump Tasks**
@@ -3657,6 +3775,7 @@ $dumpall;
 $dumplimit(FileSize);
 $dumpflush;
 ```
+
 A family of system tasks to store value changes in a Value Change Dump (VCD) file. A VCD file is a means of passing simulation stimulus or results to another program, for example a graphical waveform viewer. For full details, see below.
 
 ## **Non-Standard System Tasks And Functions**
@@ -3671,6 +3790,7 @@ Some of these tasks and functions concern the "interactive mode" of a Verilog si
 $countdrivers(Net, [IsForced, NoOfDrivers,
  NoOfDriversTo0, NoOfDriversTo1, NoOfDriversToX]);
 ```
+
 System function to show the number of drivers on a specified scalar net or bit select of a vector net. Drivers include outputs of primitives and continuous assignments, but not an active **force**. $countdrivers returns 0 if the net has more than one driver, and 1 otherwise. All the arguments, except the first, return integer values.
 
 - IsForcedreturns 1 if the net is forced, and 0 otherwise.
@@ -3682,6 +3802,7 @@ System function to show the number of drivers on a specified scalar net or bit s
 ```
 $list[(ModuleInstance)];
 ```
+
 Called interactively to list the source code for the current scope, or a specified scope in the design.
 
 #### **$input**
@@ -3689,6 +3810,7 @@ Called interactively to list the source code for the current scope, or a specifi
 ```
 $input("FileName");
 ```
+
 Reads interactive commands from a text file.
 
 #### **$scope** and **$showscopes**
@@ -3697,6 +3819,7 @@ Reads interactive commands from a text file.
 $scope(ModuleInstance);
 $showscopes[(N)];
 ```
+
 Interactive commands to set the current scope and show the scopes in the current scope, and below (if Nis present, and is non-zero).
 
 #### **$key**, **$nokey**, **$log** and **$nolog**
@@ -3707,6 +3830,7 @@ $nokey;
 $log[("FileName")];
 $nolog;
 ```
+
 The "key" file records commands that are entered interactively. The "log" file records all messages that are written to the standard output during a simulation run.
 
 $nokey and $nolog disable recording. With no argument, $key and $log re-enable recording. With a file name argument, they create new files.
@@ -3718,6 +3842,7 @@ $reset[(StopValue[, ResetValue[, DiagnosticsValue]]);
 $reset_count; {Returns an integer}
 $reset_value; {Returns an integer}
 ```
+
 $reset resets a simulator so that simulation can restart from the beginning.
 
 - A StopValue of 0 means that the simulator resets in its interactive mode, allowing the user to start and control simulation. A non-zero value means that simulation will automatically restart from the beginning.
@@ -3733,6 +3858,7 @@ $save("FileName");
 $incave("FileName");
 $restart("FileName");
 ```
+
 $save saves the complete state of the simulation to a file, so that it can be read using $restart.
 
 $incsave saves only what has changed since the last call to $save.
@@ -3752,6 +3878,7 @@ If no list of variables is given, information is displayed for all the nets and 
 ```
 $getpattern(MemoryElement);
 ```
+
 $getpattern is a system function which may only be used in a continuous assignment. The left hand side of the continuous assignment must be a concatenation of scalar nets. $getpattern is used together with $readmemb and $readmemh to apply test vectors from a text file. $getpattern provides fast processing when there are large numbers of scalar inputs involved.
 
 #### **$sreadmemb** and **$sreadmemh**
@@ -3777,6 +3904,7 @@ $write(Argument,...);
 $fwrite(Mcd, Argument,...);
 Mcd = Expression
 ```
+
 {Integer value}
 
 #### **Rules**
@@ -3787,21 +3915,21 @@ Mcd = Expression
 - Strings may also include the following escaped characters:
 
 | \n   | Newline                             |
-|------|-------------------------------------|
+| ---- | ----------------------------------- |
 | \t   | Tab                                 |
 | \"   | Double quote                        |
 | \\   | Back slash                          |
 | \nnn | ASCII value of<br>character (octal) |
 
 - Unknown and high impedance values are written as follows. Note that for octal and hexadecimal numbers, one digit represents either 3 or 4 bits, respectively. For decimal numbers, unknown and high impedance values are written as one digit.
-	- Lower-case x or z means all the bits represented by the digit are unknown.
-	- Upper-case X or Z means that some, but not all, of the bits represented by the digit are unknown.
+  - Lower-case x or z means all the bits represented by the digit are unknown.
+  - Upper-case X or Z means that some, but not all, of the bits represented by the digit are unknown.
 - If an argument list contains two adjacent commas, a space is written out at that point.
 
 ## **Format Specifiers**
 
 | %b %B             | Binary                |
-|-------------------|-----------------------|
+| ----------------- | --------------------- |
 | %o %O             | Octal                 |
 | $d $D             | Decimal               |
 | %h %H             | Hexadecimal           |
@@ -3826,6 +3954,7 @@ $display("Illegal opcode %h in %m at %t",
 $writeh("Register values (hex.): ",
  reg1,, reg2,, reg3,, reg4,"\n");
 ```
+
 ## **See Also**
 
 $monitor, $strobe
@@ -3838,6 +3967,7 @@ $fopen is a system function to open a file for writing, and $fclose is a system 
 $fopen("FileName"); {Returns an integer}
 $fclose(Mcd);
 ```
+
 Mcd = Expression
 
 {Integer value}
@@ -3882,6 +4012,7 @@ begin
  $fclose(DiagnosticsFile);
 end
 ```
+
 ## **See Also**
 
 $display, $monitor, $strobe
@@ -3897,6 +4028,7 @@ $monitoron; {turns monitor flag on}
 $monitoroff; {turns monitor flag off}
 Mcd = Expression {Integer value}
 ```
+
 #### **Rules**
 
 - The syntax of the arguments to these system tasks and the text they write is exactly the same as for the equivalent $display tasks.
@@ -3916,6 +4048,7 @@ Use $monitor in test fixtures for obtaining simulation results from any complian
 initial
  $monitor("%t : a = %b, f = %b", $realtime, a, f);
 ```
+
 ## **See Also**
 
 $display, $strobe, $fopen
@@ -3930,11 +4063,13 @@ Initializes a memory array with values from a text file. The contents of the tex
 $readmemb("File",MemoryName[,StartAddr[,FinishAddr]]);
 $readmemh("File",MemoryName[,StartAddr[,FinishAddr]]);
 ```
+
 {Text file}
 
 ```
 {either} WhiteSpace DataValue @Address
 ```
+
 WhiteSpace = {either} Space Tab Newline Formfeed DataValue = {either} BinaryDigit... {$readmemb} HexDigit... {$readmemh} Address = HexDigit...
 
 #### **Rules**
@@ -3983,6 +4118,7 @@ module Test;
 ```
 endmodule
 ```
+
 Prints a formatted line of text at the end of a time step, once all events at that time have been processed.
 
 #### **Syntax**
@@ -3991,6 +4127,7 @@ Prints a formatted line of text at the end of a time step, once all events at th
 $strobe(Argument,...);
 $fstrobe(Mcd, Argument,...);
 ```
+
 Mcd = Expression
 
 {Integer value}
@@ -4015,6 +4152,7 @@ begin
  a = 1; // ... because of this statement
 end
 ```
+
 ## **See Also**
 
 $display, $monitor, $write
@@ -4056,6 +4194,7 @@ $q_remove(q_id, job_id, inform_id, status);
 $q_full(q_id, status); {Returns an integer}
 $q_exam(q_id, q_stat_code, q_stat_value, status);
 ```
+
 ## **Where**
 
 See Statement.
@@ -4064,14 +4203,14 @@ See Statement.
 
 - All arguments to these system tasks and functions are integers.
 - Each of these system tasks and functions returns a status integer, which has one of the following values:
-	- 0 Okay
-	- 1 The queue is full: can't add the job ($q_add)
-	- 2 Undefined q_id
-	- 3 The queue is empty: can't remove the job ($q_remove)
-	- 4 Unsupported queue type: can't create the queue ($q_initialize)
-	- 5 Maximum length is zero or less: can't create the queue ($q_initialize)
-	- 6 Duplicate q_id: can't create the queue ($q_initialize)
-	- 7 Insufficient memory: can't create the queue ($q_initialize)
+  - 0 Okay
+  - 1 The queue is full: can't add the job ($q_add)
+  - 2 Undefined q_id
+  - 3 The queue is empty: can't remove the job ($q_remove)
+  - 4 Unsupported queue type: can't create the queue ($q_initialize)
+  - 5 Maximum length is zero or less: can't create the queue ($q_initialize)
+  - 6 Duplicate q_id: can't create the queue ($q_initialize)
+  - 7 Insufficient memory: can't create the queue ($q_initialize)
 
 ## **$q_initialize**
 
@@ -4106,12 +4245,12 @@ Checks to see if a queue is full. The returned value is 1 when the queue is full
 Requests statistics about a queue. The times referred to in the following descriptions are based on when elements are added to the queue (arrival time), and the difference in time between when an element was added and when it was removed (wait time). The unit of time is the simulation precision.
 
 - q_stat_code (input) indicates the information requested:
-	- 1 Current queue length
-	- 2 Mean inter-arrival time
-	- 3 Maximum queue length
-	- 4 Shortest wait time ever
-	- 5 Longest wait time for jobs still in the queue
-	- 6 Average wait time in the queue.
+  - 1 Current queue length
+  - 2 Mean inter-arrival time
+  - 3 Maximum queue length
+  - 4 Shortest wait time ever
+  - 5 Longest wait time for jobs still in the queue
+  - 6 Average wait time in the queue.
 - q_stat_value (output) returns the requested information.
 
 #### **Example**
@@ -4151,6 +4290,7 @@ module Queues;
  $display("");
  end
 ```
+
 // Queue should now be full
 
 ```
@@ -4159,7 +4299,8 @@ module Queues;
  Error("Couldn't see if queue is full");
  if ( !IsFull )
 ```
- Error("Queue is NOT full"); // Remove jobs repeat ( 10 ) begin #5 $q_remove(Queue, Job, Info, Status); if ( Status ) Error("Couldn't remove from the queue"); $display("Removed Job %0d, Info = %0d", Job,Info); $write("Statistics: "); for ( Code = 1; Code <= 6; Code = Code + 1 ) begin $q_exam(Queue, Code, Value, Status); if ( Status ) Error("Couldn't examine the queue"); $write("%8d", Value); end $display(""); end
+
+Error("Queue is NOT full"); // Remove jobs repeat ( 10 ) begin #5 $q_remove(Queue, Job, Info, Status); if ( Status ) Error("Couldn't remove from the queue"); $display("Removed Job %0d, Info = %0d", Job,Info); $write("Statistics: "); for ( Code = 1; Code <= 6; Code = Code + 1 ) begin $q_exam(Queue, Code, Value, Status); if ( Status ) Error("Couldn't examine the queue"); $write("%8d", Value); end $display(""); end
 
 end
 
@@ -4201,6 +4342,7 @@ Condition = {either}
  ScalarExpression != ScalarConstant
  ScalarExpression !== ScalarConstant
 ```
+
 ## **Rules**
 
 - A transition on the reference event establishes the reference time for the timing check. Reference events must be referenced to a module input or inout.
@@ -4240,6 +4382,7 @@ specify
  $width(negedge Clk, Tpulse, Tspike);
 endspecify
 ```
+
 ## **See Also**
 
 Specify, Specparam
@@ -4257,6 +4400,7 @@ $dumpall; {dump a checkpoint}
 $dumplimit(FileSize);
 $dumpflush; {update the dump file}
 ```
+
 ## **Where**
 
 See Statement.
@@ -4279,6 +4423,7 @@ module Test;
  $dumpvars(1, Test);
  end
 ```
+
 - // Perform periodic checkpointing of the design.
 
 ```
@@ -4286,6 +4431,7 @@ module Test;
  forever
  #10000 $dumpall;
 ```
+
 endmodule
 
 # The Verilog Golden Reference Guide
@@ -4319,7 +4465,7 @@ delays. You cannot mix minimum, typical and maximum delays in the same simulatio
 Verilog simulators cannot check for misspelled 'plus' arguments. This is because the user can define his own 'plus' arguments. Therefore you must be extra careful to spell options such as "+maxdelays" correctly.
 
 | Always                              | 12  |
-|-------------------------------------|-----|
+| ----------------------------------- | --- |
 | And                                 |     |
 | Gate                                | 42  |
 | Argument                            |     |
@@ -4367,7 +4513,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 |                                     |     |
 
 | Deassign              |     |
-|-----------------------|-----|
+| --------------------- | --- |
 | Continuous Assignment | 21  |
 | Decay Time            |     |
 | Delay                 | 24  |
@@ -4416,7 +4562,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 |                       |     |
 
 | Forever    |                        | 37       |
-|------------|------------------------|----------|
+| ---------- | ---------------------- | -------- |
 | Fork       |                        | 38       |
 | Function   |                        | 39       |
 |            | Function Call          | 41       |
@@ -4461,58 +4607,58 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 |            | Forever                | 37       |
 |            |                        |          |
 
-| Repeat                  | 82  |  |
-|-------------------------|-----|--|
-| While                   | 107 |  |
-| Macro                   |     |  |
-| `define                 | 113 |  |
-| Macromodule             |     |  |
-| Module                  | 54  |  |
-| Memory                  |     |  |
-| Register                | 80  |  |
-| MinTypMaxExpression     |     |  |
-| Expression              | 31  |  |
-| Module                  | 54  |  |
-| Name                    | 57  |  |
-|                         |     |  |
-| Named Block<br>Begin    | 14  |  |
-| Fork                    | 38  |  |
-| Disable                 | 27  |  |
-|                         |     |  |
-| Named Event<br>Event    | 29  |  |
-|                         |     |  |
-| Nand                    |     |  |
-| Gate                    | 42  |  |
-| Net                     | 60  |  |
-| Nmos                    |     |  |
-| Gate                    | 42  |  |
-| Non-Blocking Assignment |     |  |
-| Procedural Assignment   | 74  |  |
-| Nor                     |     |  |
-| Gate                    | 42  |  |
-| Not                     |     |  |
-| Gate                    | 42  |  |
-| Notif0                  |     |  |
-| Gate                    | 42  |  |
-| Notif1                  |     |  |
-| Gate                    | 42  |  |
-|                         |     |  |
-| Number                  | 63  |  |
-| Operators               | 66  |  |
-| Or                      |     |  |
-| Gate                    | 42  |  |
-| Output                  |     |  |
-| Port                    | 72  |  |
-| Task                    | 94  |  |
-| Function                | 39  |  |
-| User Defined Primitive  | 103 |  |
-| Overriding Parameters   |     |  |
-| Defparam                | 23  |  |
-| Instantiation           | 51  |  |
-|                         |     |  |
+| Repeat                  | 82  |     |
+| ----------------------- | --- | --- |
+| While                   | 107 |     |
+| Macro                   |     |     |
+| `define                 | 113 |     |
+| Macromodule             |     |     |
+| Module                  | 54  |     |
+| Memory                  |     |     |
+| Register                | 80  |     |
+| MinTypMaxExpression     |     |     |
+| Expression              | 31  |     |
+| Module                  | 54  |     |
+| Name                    | 57  |     |
+|                         |     |     |
+| Named Block<br>Begin    | 14  |     |
+| Fork                    | 38  |     |
+| Disable                 | 27  |     |
+|                         |     |     |
+| Named Event<br>Event    | 29  |     |
+|                         |     |     |
+| Nand                    |     |     |
+| Gate                    | 42  |     |
+| Net                     | 60  |     |
+| Nmos                    |     |     |
+| Gate                    | 42  |     |
+| Non-Blocking Assignment |     |     |
+| Procedural Assignment   | 74  |     |
+| Nor                     |     |     |
+| Gate                    | 42  |     |
+| Not                     |     |     |
+| Gate                    | 42  |     |
+| Notif0                  |     |     |
+| Gate                    | 42  |     |
+| Notif1                  |     |     |
+| Gate                    | 42  |     |
+|                         |     |     |
+| Number                  | 63  |     |
+| Operators               | 66  |     |
+| Or                      |     |     |
+| Gate                    | 42  |     |
+| Output                  |     |     |
+| Port                    | 72  |     |
+| Task                    | 94  |     |
+| Function                | 39  |     |
+| User Defined Primitive  | 103 |     |
+| Overriding Parameters   |     |     |
+| Defparam                | 23  |     |
+| Instantiation           | 51  |     |
+|                         |     |     |
 
 | Parallel Block                    |          |
-|-----------------------------------|----------|
+| --------------------------------- | -------- |
 | Fork                              | 38<br>69 |
 | Parameter                         |          |
 | Part Select<br>Expression         | 31       |
@@ -4550,7 +4696,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 | Register                          | 80       |
 
 | Release                 |     |
-|-------------------------|-----|
+| ----------------------- | --- |
 | Force                   | 35  |
 | Repeat                  | 82  |
 | Repeat Control          |     |
@@ -4595,7 +4741,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 |                         |     |
 
 | Text Macro             |     |
-|------------------------|-----|
+| ---------------------- | --- |
 | `define                | 113 |
 | Time                   |     |
 | Register               | 80  |
@@ -4641,7 +4787,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 | Name                   | 57  |
 
 | Wire        |                                             |     |
-|-------------|---------------------------------------------|-----|
+| ----------- | ------------------------------------------- | --- |
 |             | Net                                         | 60  |
 | Wor         |                                             |     |
 |             | Net                                         | 60  |
@@ -4688,7 +4834,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 |             |                                             |     |
 
 | $async$and$array Etc.            |     |
-|----------------------------------|-----|
+| -------------------------------- | --- |
 | System Tasks And<br>Functions    | 118 |
 | $bitstoreal                      |     |
 | System Tasks And<br>Functions    | 118 |
@@ -4731,7 +4877,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 |                                  |     |
 
 |           | $dumpvars                     |     |
-|-----------|-------------------------------|-----|
+| --------- | ----------------------------- | --- |
 |           | System Tasks And              |     |
 |           | Functions                     | 118 |
 | $fclose   |                               |     |
@@ -4780,7 +4926,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 |           | Functions                     | 118 |
 
 | $nolog      |                               |     |
-|-------------|-------------------------------|-----|
+| ----------- | ----------------------------- | --- |
 |             | System Tasks And              |     |
 |             | Functions                     | 118 |
 | $period     |                               |     |
@@ -4826,7 +4972,7 @@ Verilog simulators cannot check for misspelled 'plus' arguments. This is because
 |             | Functions                     | 118 |
 
 | $save      |                      |     |
-|------------|----------------------|-----|
+| ---------- | -------------------- | --- |
 |            | System Tasks And     |     |
 |            | Functions            | 118 |
 | $scale     |                      |     |

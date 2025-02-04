@@ -188,7 +188,7 @@
               hooks = {
                 prettier = {
                   enable = true;
-                  args = ["--ignore-path .gitignore"];
+                  args = ["--ignore-path=.gitignore"];
                 };
               };
             };

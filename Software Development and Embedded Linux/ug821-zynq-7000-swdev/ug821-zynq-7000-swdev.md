@@ -15,7 +15,7 @@ The information disclosed to you hereunder (the "Materials") is provided solely 
 The following table shows the revision history for this document.
 
 | Date     | Version | Revision                                                                                                                                                                                                                                                           |
-|----------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 03/20/13 | v4.0    | Added Hardware Design Tools. Added notes about early access on IP integrator.<br>Added RSA_SUPPORT. Added FSBL Multiboot. Expanded the definition.<br>Added FSBL Hooks. Added DDR ECC Enable                                                                       |
 |          |         | Added Secure Boot Support. Added Authentication Certificate.<br>Added Table 3-1 and Table 3-2. Changed: Figure 3-14, Boot Image Format.                                                                                                                            |
 |          |         | Changed Figure 3-15.                                                                                                                                                                                                                                               |
@@ -31,69 +31,69 @@ The following table shows the revision history for this document.
 |          |         | Added additional BIF options to the table of BIF File Attributes, page 52.                                                                                                                                                                                         |
 |          |         | Removed Bootgen Command options -intstyle, -split. Added <filename> to UDP option.<br/>Changed verbiage and figures in FSBL Fallback Feature, page 32.</filename>                                                                                                  |
 
-|  |  |  |  |  |  |  | Revision History 2 |  |
-|--|--|--|--|--|--|--|--------------------|--|
-|  |  |  |  |  |  |  |                    |  |
+|     |     |     |     |     |     |     | Revision History 2 |     |
+| --- | --- | --- | --- | --- | --- | --- | ------------------ | --- |
+|     |     |     |     |     |     |     |                    |     |
 
 ### **Chapter 1: [Introduction](#page-4-0)**
 
-| 1.1 | Overview 3                             |  |
-|-----|----------------------------------------|--|
-| 1.2 | Introduction 3                         |  |
-| 1.3 | Architectural Decisions. 4             |  |
-| 1.4 | Operating System (OS) Considerations 6 |  |
+| 1.1 | Overview 3                             |     |
+| --- | -------------------------------------- | --- |
+| 1.2 | Introduction 3                         |     |
+| 1.3 | Architectural Decisions. 4             |     |
+| 1.4 | Operating System (OS) Considerations 6 |     |
 
 ### **Chapter 2: [Software Application Development Flows](#page-8-0)**
 
-| 2.1 | Introduction 7                           |  |
-|-----|------------------------------------------|--|
-| 2.2 | Software Tools Overview 8                |  |
-| 2.3 | Bare-Metal Device Driver Architecture 14 |  |
-| 2.4 | Bare-Metal Application Development 16    |  |
-| 2.5 | Linux Application Development 20         |  |
-| 2.6 | Additional Information. 24               |  |
+| 2.1 | Introduction 7                           |     |
+| --- | ---------------------------------------- | --- |
+| 2.2 | Software Tools Overview 8                |     |
+| 2.3 | Bare-Metal Device Driver Architecture 14 |     |
+| 2.4 | Bare-Metal Application Development 16    |     |
+| 2.5 | Linux Application Development 20         |     |
+| 2.6 | Additional Information. 24               |     |
 
 ### **Chapter 3: [Boot and Configuration](#page-26-0)**
 
 | Boot Stages 26           |                |
-|--------------------------|----------------|
+| ------------------------ | -------------- |
 | Boot Image Creation. 44  |                |
 | BootRom Header Format 47 |                |
 |                          | Boot Modes. 26 |
 
 ### **[Chapter](#page-49-0) 4: Linux**
 
-| 4.1 | Introduction 48                |  |
-|-----|--------------------------------|--|
-| 4.2 | Git Server and Gitk Command 48 |  |
-| 4.3 | Linux BSP Contents 49          |  |
-| 4.4 | U-Boot 50                      |  |
+| 4.1 | Introduction 48                |     |
+| --- | ------------------------------ | --- |
+| 4.2 | Git Server and Gitk Command 48 |     |
+| 4.3 | Linux BSP Contents 49          |     |
+| 4.4 | U-Boot 50                      |     |
 
 ## **Appendix A: [Using Bootgen](#page-52-0)**
 
-| A.1 | Introduction 51                                    |  |
-|-----|----------------------------------------------------|--|
-| A.2 | BIF File Syntax. 51                                |  |
-| A.3 | Initialization Pairs and the INT File Attribute 53 |  |
-| A.4 | Encryption Overview 55                             |  |
+| A.1 | Introduction 51                                    |     |
+| --- | -------------------------------------------------- | --- |
+| A.2 | BIF File Syntax. 51                                |     |
+| A.3 | Initialization Pairs and the INT File Attribute 53 |     |
+| A.4 | Encryption Overview 55                             |     |
 
-|     | A.5 Authentication Overview. 55 |  |
-|-----|---------------------------------|--|
-| A.6 | Bootgen Command Options 56      |  |
-| A.7 | Image Header Table 57           |  |
-| A.8 | Image Header 59                 |  |
+|     | A.5 Authentication Overview. 55 |     |
+| --- | ------------------------------- | --- |
+| A.6 | Bootgen Command Options 56      |     |
+| A.7 | Image Header Table 57           |     |
+| A.8 | Image Header 59                 |     |
 
 ### **Appendix B: [Additional Resources](#page-62-0)**
 
-| 6.1 | Solution Centers 61          |  |
-|-----|------------------------------|--|
-| 6.2 | Xilinx Documentation. 61     |  |
-| 6.3 | References. 61               |  |
-| B.4 | Third Party Documentation 63 |  |
+| 6.1 | Solution Centers 61          |     |
+| --- | ---------------------------- | --- |
+| 6.2 | Xilinx Documentation. 61     |     |
+| 6.3 | References. 61               |     |
+| B.4 | Third Party Documentation 63 |     |
 
 ![](_page_4_Picture_0.jpeg)
 
-# *Chapter 1*
+# _Chapter 1_
 
 # <span id="page-4-0"/>Introduction
 
@@ -115,7 +115,7 @@ This document contains the following content:
 
 The addition of hardware programmability to the hardware and software interface imposes new requirements on design flows.
 
-Certain hardware features are unique to Xilinx, such as hardware co-simulation and co-debug functionality that make it possible to verify custom logic implemented on Zynq-7000 AP SoC devices or in a logic simulation environment while applications execute on a Zynq-7000 AP SoC processor on a physical board or an emulator. See [Software Tools](#page-9-1)  [Overview, page](#page-9-1) 8.
+Certain hardware features are unique to Xilinx, such as hardware co-simulation and co-debug functionality that make it possible to verify custom logic implemented on Zynq-7000 AP SoC devices or in a logic simulation environment while applications execute on a Zynq-7000 AP SoC processor on a physical board or an emulator. See [Software Tools](#page-9-1) [Overview, page](#page-9-1) 8.
 
 Chapter [2, Software Application Development Flows](#page-8-2), describes software application development, beginning with an overview of the Xilinx-provided tools for developing and debugging applications for Zynq-7000 AP SoC devices. The chapter also provides the typical steps to develop bare-metal applications (using the Xilinx SDK tool), and lists the typical steps to develop an embedded Linux application.
 
@@ -127,11 +127,11 @@ Chapter [3, Boot and Configuration](#page-26-2), describes the boot process for 
 
 Appendix [B, Additional Resources](#page-62-4), lists all relevant documentation, and provides links to that documentation (where available).
 
-For a step-by-step explanation on designing a Zynq-based Embedded System using EDK, see the *Zynq-7000 All Programmable SoC Concepts, Tools, and Techniques Guide (UG873)*  [\[Ref](#page-63-0) 7]*.*
+For a step-by-step explanation on designing a Zynq-based Embedded System using EDK, see the _Zynq-7000 All Programmable SoC Concepts, Tools, and Techniques Guide (UG873)_ [\[Ref](#page-63-0) 7]_._
 
-For a step-by-step explanation on designing a Zynq-based Embedded System using the Vivado® Design Suite see the *Vivado Design Suite Tutorial: Embedded Processor Hardware Design (UG940)* [\[Ref](#page-63-1) 12]. The *Vivado Design Suite User Guide: Embedded Hardware Design* (UG898) [\[Ref](#page-63-2) 11] describes the process of embedded hardware design.
+For a step-by-step explanation on designing a Zynq-based Embedded System using the Vivado® Design Suite see the _Vivado Design Suite Tutorial: Embedded Processor Hardware Design (UG940)_ [\[Ref](#page-63-1) 12]. The _Vivado Design Suite User Guide: Embedded Hardware Design_ (UG898) [\[Ref](#page-63-2) 11] describes the process of embedded hardware design.
 
-**IMPORTANT:** *The Vivado IP integrator is the replacement for Xilinx Platform Studio (XPS) for embedded processor designs, including designs targeting Zynq-7000 devices and MicroBlaze processors. XPS only supports designs targeting MicroBlaze™ processors, not Zynq-7000 devices. Both IP integrator and XPS are available from the Vivado IDE.*
+**IMPORTANT:** _The Vivado IP integrator is the replacement for Xilinx Platform Studio (XPS) for embedded processor designs, including designs targeting Zynq-7000 devices and MicroBlaze processors. XPS only supports designs targeting MicroBlaze™ processors, not Zynq-7000 devices. Both IP integrator and XPS are available from the Vivado IDE._
 
 See <http://www.xilinx.com/products/silicon-devices/soc/zynq-7000/smarter-system.html> for quick-take videos on the Zynq-7000 AP SoC devices.
 
@@ -178,7 +178,7 @@ This is an efficient processing model when the selected single operating system 
 
 # <span id="page-7-1"/>**1.4.1 Bare-Metal System**
 
-*Bare-metal* refers to a software system without an operating system. This software system typically does not need many features (such as networking) that are provided by an operating system. An operating system consumes some small amount of processor throughput and tends to be less deterministic than simple software systems. Some system designs might not allow the overhead and lack of determinism of an operating system. As processing speed has continued to increase for embedded processing, the overhead of an operating system has become mostly negligible in many system designs. Some designers choose not to use an operating system due to system complexity.
+_Bare-metal_ refers to a software system without an operating system. This software system typically does not need many features (such as networking) that are provided by an operating system. An operating system consumes some small amount of processor throughput and tends to be less deterministic than simple software systems. Some system designs might not allow the overhead and lack of determinism of an operating system. As processing speed has continued to increase for embedded processing, the overhead of an operating system has become mostly negligible in many system designs. Some designers choose not to use an operating system due to system complexity.
 
 # **1.4.2 Operating System: Linux**
 
@@ -188,7 +188,7 @@ It is a full-featured operating system that takes advantage of the Memory Manage
 
 # **1.4.3 Real-Time Operating System**
 
-Some system designers use a *Real-Time Operating System* (RTOS) from Xilinx third party partners.
+Some system designers use a _Real-Time Operating System_ (RTOS) from Xilinx third party partners.
 
 An RTOS offers the deterministic and predictable responsiveness required by timing sensitive applications and systems.
 
@@ -218,7 +218,7 @@ Figure 2-1, page 8 shows a block diagram of the Zynq-7000 AP SoC processor.
 
 ![](_page_9_Figure_2.jpeg)
 
-*Figure 2-1:* **Zynq-7000 AP SoC Processor System High-Level Diagram**
+_Figure 2-1:_ **Zynq-7000 AP SoC Processor System High-Level Diagram**
 
 # <span id="page-9-1"/><span id="page-9-0"/>**2.2 Software Tools Overview**
 
@@ -263,9 +263,9 @@ Xilinx provides hardware configuration tools, as follows:
 
 - ISE® Design Suite Embedded Development Kit (EDK) Xilinx Platform Studio (XPS) which capture information about the PS and peripherals, including configuration settings, the register memory map, and the bitstream for PL initialization.
 - Vivado IP integrator lets you use a block diagram to configure IP that is related to the PL and the Zynq-7000 processor.
-**IMPORTANT:** *The Vivado IP integrator is the replacement for Xilinx Platform Studio (XPS) for embedded processor designs, including designs targeting Zynq-7000 devices and MicroBlaze processors. XPS only supports designs targeting MicroBlaze processors, not Zynq-7000 devices. Both IP integrator and XPS are available from the Vivado IDE.* 
+  **IMPORTANT:** _The Vivado IP integrator is the replacement for Xilinx Platform Studio (XPS) for embedded processor designs, including designs targeting Zynq-7000 devices and MicroBlaze processors. XPS only supports designs targeting MicroBlaze processors, not Zynq-7000 devices. Both IP integrator and XPS are available from the Vivado IDE._
 
-**IMPORTANT:** *When either XPS or the IP integrator tool is applicable, this document refers to both as the Xilinx hardware configuration tools.* 
+**IMPORTANT:** _When either XPS or the IP integrator tool is applicable, this document refers to both as the Xilinx hardware configuration tools._
 
 # **Xilinx Platform Studio**
 
@@ -273,7 +273,7 @@ XPS captures hardware platform information in XML format along with other data f
 
 ![](_page_11_Figure_7.jpeg)
 
-*Figure 2-2:* **XPS Hardware Handoff to Software Tools**
+_Figure 2-2:_ **XPS Hardware Handoff to Software Tools**
 
 # **Vivado IP Integrator**
 
@@ -281,10 +281,10 @@ The Vivado Design Suite IP integrator provides a block diagram for the Zynq-7000
 
 For more information, see the following documents:
 
-- *Vivado Design User Guide: Embedded Processor Hardware Design (UG898)* [\[Ref](#page-63-2) 11]
-- *Vivado Design Suite Tutorial: Embedded Hardware Design* (UG940) [\[Ref](#page-63-1) 12]
-- *Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator* (UG994) [\[Ref](#page-63-3) 14]
-- *Vivado Design Suite User Guide: Using the Vivado IDE* (UG893) [\[Ref](#page-63-4) 13]
+- _Vivado Design User Guide: Embedded Processor Hardware Design (UG898)_ [\[Ref](#page-63-2) 11]
+- _Vivado Design Suite Tutorial: Embedded Hardware Design_ (UG940) [\[Ref](#page-63-1) 12]
+- _Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator_ (UG994) [\[Ref](#page-63-3) 14]
+- _Vivado Design Suite User Guide: Using the Vivado IDE_ (UG893) [\[Ref](#page-63-4) 13]
 
 ## **2.2.2 Software Development Kit**
 
@@ -303,13 +303,13 @@ SDK is available from any Xilinx design tool that can pass hardware information 
 
 You can launch SDK from Vivado when you export a hardware definition, as shown in [Figure](#page-13-0) 2-3.
 
-*Figure 2-3:* **Export Hardware for SDK Dialog Box**
+_Figure 2-3:_ **Export Hardware for SDK Dialog Box**
 
 ## <span id="page-13-0"/>**2.2.3 Microprocessor Debugger**
 
 The Xilinx Microprocessor Debugger (XMD) is a JTAG debugger that can be invoked on the command line to download, debug, and verify programs. It includes a Tool Command Language (Tcl) interface that supports scripting for repetitive or complex tasks. XMD is not a source-level debugger, but serves as the GDB server for GDB and SDK when debugging bare-metal applications.
 
-When debugging Linux applications, SDK interacts with a GDB server running on the target. Debuggers can connect to XMD running on the same host computer or on a remote computer on the network. For more information, see the *Embedded System Tools Reference Manual (UG111)* [\[Ref](#page-63-5) 16].
+When debugging Linux applications, SDK interacts with a GDB server running on the target. Debuggers can connect to XMD running on the same host computer or on a remote computer on the network. For more information, see the _Embedded System Tools Reference Manual (UG111)_ [\[Ref](#page-63-5) 16].
 
 # **2.2.4 Sourcery CodeBench Lite Edition for Xilinx Cortex-A9 Compiler Toolchain**
 
@@ -321,17 +321,18 @@ The Xilinx Sourcery CodeBench Lite toolchain in SDK contains the same GNU tools,
 - Bare-metal (EABI) start up support and default linker scripts for the Xilinx Cortex-A9 processors
 
 - Vector Floating Point (VFP) and NEON™ optimized libraries
+
 ## **2.2.5 Analysis Tools**
 
 ### **ChipScope Pro Analyzer**
 
 The ChipScope™ Pro analyzer inserts logic analyzer, system analyzer, and virtual I/O cores into custom logic in your PL design, so you can view any internal signal or node.
 
-Signals are captured at the speed of operation and you can display and analyze those signals using the ChipScope debugging tool. Events (changes) in the custom logic can trigger breakpoints in the software debugger, halting a program running the processor, and vice versa. Many co-debugging flows are supported using SDK, ChipScope Pro Analyzer, and other Xilinx tools. See the *ChipScope Pro Software and Cores User Guide* [(UG029)](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.6;d=chipscope_pro_sw_cores_ug029.pdf) for more information about debugging an ISE Design Suite project.
+Signals are captured at the speed of operation and you can display and analyze those signals using the ChipScope debugging tool. Events (changes) in the custom logic can trigger breakpoints in the software debugger, halting a program running the processor, and vice versa. Many co-debugging flows are supported using SDK, ChipScope Pro Analyzer, and other Xilinx tools. See the _ChipScope Pro Software and Cores User Guide_ [(UG029)](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.6;d=chipscope_pro_sw_cores_ug029.pdf) for more information about debugging an ISE Design Suite project.
 
 ## **Vivado Lab Tool**
 
-The Vivado IDE has integrated debugging capability. See *Vivado Design Suite User Guide: Programming and Debugging* (UG908) [\[Ref](#page-63-6) 17] for more information.
+The Vivado IDE has integrated debugging capability. See _Vivado Design Suite User Guide: Programming and Debugging_ (UG908) [\[Ref](#page-63-6) 17] for more information.
 
 ### **2.2.6 System Generator for DSP**
 
@@ -361,7 +362,7 @@ The following subsections describe the layers.
 
 ![](_page_15_Figure_10.jpeg)
 
-*Figure 2-4:* **Bare-Metal Drivers Architecture** 
+_Figure 2-4:_ **Bare-Metal Drivers Architecture**
 
 # <span id="page-16-0"/>**2.3.1 Layer 2 (RTOS Adapter)**
 
@@ -428,7 +429,7 @@ Using the hardware platform data and bare-metal BSP, you can develop, debug, and
 
 ![](_page_18_Figure_3.jpeg)
 
-*Figure 2-5:* **Bare-Metal Application Development Overview**
+_Figure 2-5:_ **Bare-Metal Application Development Overview**
 
 <span id="page-18-0"/>To develop bare-metal applications using SDK, typical steps include:
 
@@ -441,7 +442,7 @@ Using the hardware platform data and bare-metal BSP, you can develop, debug, and
 - 7. [Adding Custom IP Driver Support](#page-20-1)
 - 8. [Deploying the Application](#page-20-2)
 
-The following subsections summarize these SDK development flow steps. See the SDK online help, and the *Zynq EDK Concept, Tools, and Techniques Guide (UG873)* [\[Ref](#page-63-0) 7] for more details and examples of SDK tool usage.
+The following subsections summarize these SDK development flow steps. See the SDK online help, and the _Zynq EDK Concept, Tools, and Techniques Guide (UG873)_ [\[Ref](#page-63-0) 7] for more details and examples of SDK tool usage.
 
 ## <span id="page-18-1"/>**2.4.1 Importing Hardware Platform Information**
 
@@ -454,7 +455,7 @@ Xilinx hardware configuration tools create hardware platform data you can export
 
 # <span id="page-19-0"/>**2.4.2 Creating Bare-Metal BSP**
 
-After you create the hardware platform project, you can use SDK to create a bare-metal BSP project. Source files for drivers and libraries are staged, parameterized based on the hardware platform (processor, IP feature set, hardware configuration settings) to create header file parameter definitions, and compiled. The BSP reflects IP enabled in the PS, including Multiplexed I/O (MIO) configuration, and custom logic in the PL. You can modify and re-generate BSP settings. See the *Standalone BSP (UG652)* [\[Ref](#page-63-0) 7], which is included in the *OS and Libraries Document Collection (UG643)* [\[Ref](#page-63-7) 8]*.* 
+After you create the hardware platform project, you can use SDK to create a bare-metal BSP project. Source files for drivers and libraries are staged, parameterized based on the hardware platform (processor, IP feature set, hardware configuration settings) to create header file parameter definitions, and compiled. The BSP reflects IP enabled in the PS, including Multiplexed I/O (MIO) configuration, and custom logic in the PL. You can modify and re-generate BSP settings. See the _Standalone BSP (UG652)_ [\[Ref](#page-63-0) 7], which is included in the _OS and Libraries Document Collection (UG643)_ [\[Ref](#page-63-7) 8]_._
 
 # **2.4.3 Creating Bare-Metal BSP Using Third-Party Tools**
 
@@ -498,7 +499,7 @@ You can also create library projects to manage and build custom driver source fi
 
 As the Hardware Platform changes you might want to configure the Custom IP driver. To customize the software drivers, a Microprocessor Driver Definition (MDD) file along with a Tcl file is used.
 
-The driver parameters to be configured are specified in the MDD file. The procedure to generate the .h or .c files is present in the Tcl file. For more information, see the *Platform Specification Format Reference Manual, (UG642)* [\[Ref](#page-63-8) 9].
+The driver parameters to be configured are specified in the MDD file. The procedure to generate the .h or .c files is present in the Tcl file. For more information, see the _Platform Specification Format Reference Manual, (UG642)_ [\[Ref](#page-63-8) 9].
 
 # <span id="page-20-2"/>**2.4.9 Deploying the Application**
 
@@ -519,7 +520,7 @@ Xilinx embedded design tools create a set of hardware platform data files that i
 
 Linux is an open-source operating system. The Xilinx open source solution includes support for a single processor and Symmetric Multiprocessing (SMP). XIlinx provides drivers for the peripherals in the Processor System (PS). (You can add drivers for custom logic in the PL.)
 
-See the *Standalone BSP (UG652)* that is included in the *OS and Libraries Document Collection (UG643)* [\[Ref](#page-63-7) 8] for information about the Bare-Metal BSP.
+See the _Standalone BSP (UG652)_ that is included in the _OS and Libraries Document Collection (UG643)_ [\[Ref](#page-63-7) 8] for information about the Bare-Metal BSP.
 
 See [Chapter](#page-49-3) 4, Linux for a description of the Linux the U-Boot bootloader, and for links to the Xilinx Open Source Wiki that provide more information.
 
@@ -541,9 +542,9 @@ The flowchart in [Figure](#page-22-2) 2-6 provides an overview of the flow for L
 
 ![](_page_22_Figure_3.jpeg)
 
-*Figure 2-6:* **Linux Application Development**
+_Figure 2-6:_ **Linux Application Development**
 
-<span id="page-22-2"/>The following subsections describe the steps in this flow. See the *Zynq EDK Concept, Tools, and Techniques Guide (UG873)* [\[Ref](#page-63-0) 7], for more details and examples of SDK tool usage.
+<span id="page-22-2"/>The following subsections describe the steps in this flow. See the _Zynq EDK Concept, Tools, and Techniques Guide (UG873)_ [\[Ref](#page-63-0) 7], for more details and examples of SDK tool usage.
 
 ## <span id="page-22-0"/>**2.5.1 Booting Linux**
 
@@ -590,7 +591,7 @@ This debug perspective should be familiar if you have used Eclipse-based IDEs wi
 
 SDK supports Linux BSP generation for peripherals in the PS as well as custom IP in the PL. When generating a Linux BSP, SDK produces a device tree, which is a data structure describing the hardware system that is passed to the Kernel at boot time. Device drivers are available as part of the Kernel or as separate modules, and the device tree defines the set of hardware functions available and features enabled.
 
-Additionally, you can add dynamic, loadable drivers. The Linux driver supports these drivers. See the *Zynq-7000 All Programmable Soc Concepts, Tool, and Tools Techniques User Guide (UG821)* [\[Ref](#page-63-0) 7].
+Additionally, you can add dynamic, loadable drivers. The Linux driver supports these drivers. See the _Zynq-7000 All Programmable Soc Concepts, Tool, and Tools Techniques User Guide (UG821)_ [\[Ref](#page-63-0) 7].
 
 Custom IP in the PL are highly configurable, and the device tree parameters define both the set of IP available in the system and the hardware features enabled in each IP.
 
@@ -616,7 +617,7 @@ See [Chapter](#page-49-3) 4, Linux, for a description of the Linux U-Boot bootlo
 
 # <span id="page-25-0"/>**2.6 Additional Information**
 
-For additional information related to topics mentioned in this chapter, consult the references listed in the introduction. For further reading, review the following the *Zynq-7000 All Programmable SoC Concept, Tools, and Techniques Guide, (UG873)* [\[Ref](#page-63-0) 7].
+For additional information related to topics mentioned in this chapter, consult the references listed in the introduction. For further reading, review the following the _Zynq-7000 All Programmable SoC Concept, Tools, and Techniques Guide, (UG873)_ [\[Ref](#page-63-0) 7].
 
 - "Embedded System Design Using the Zynq Processing System"
 - "Adding IPs in Fabric to Zynq PS"
@@ -630,7 +631,7 @@ For additional information related to topics mentioned in this chapter, consult 
 You can boot or configure Zynq®-7000 All Programmable SoC devices in secure mode using static memories only (JTAG disabled) or in non-secure mode using either JTAG or static memories.
 
 - JTAG mode is primarily used for development and debug.
-- NAND, parallel NOR, Serial NOR (Quad-SPI), and Secure Digital (SD) flash memories are used for booting the device. *The Zynq-7000 AP SoC Technical Reference Manual (UG585)* [\[Ref](#page-62-6) 6] provides the details of these boot modes.
+- NAND, parallel NOR, Serial NOR (Quad-SPI), and Secure Digital (SD) flash memories are used for booting the device. _The Zynq-7000 AP SoC Technical Reference Manual (UG585)_ [\[Ref](#page-62-6) 6] provides the details of these boot modes.
 
 The processor system boot is a two-stage process:
 
@@ -638,13 +639,13 @@ The processor system boot is a two-stage process:
 - The FSBL boot code is typically stored in one of the flash memories, or can be downloaded through JTAG. BootROM code copies the FSBL boot code from the chosen flash memory to On-Chip Memory (OCM). The size of the FSBL loaded into OCM is limited to 192 kilobyte. The full 256 kilobyte is available after the FSBL begins executing.
 - Another boot mode supported through FSBL is eMMC boot mode. This boot mode is possible only when the primary boot mode (set through the boot mode pins) is QSPI. This is used when you have a small QSPI flash and would like to store all the other partitions on a larger flash memory like eMMC. In this case, place the FSBL on the QSPI flash, and all the other partitions on eMMC flash.
 
-The FSBL boot code is completely under user control and is referred to as *user boot code*. This provides you with the flexibility to implement whatever boot code is required for your system.
+The FSBL boot code is completely under user control and is referred to as _user boot code_. This provides you with the flexibility to implement whatever boot code is required for your system.
 
 Xilinx® provides sample FSBL boot code that you can tailor to your own needs. The FSBL boot code includes initialization code for the peripherals in the processing system (PS), see the FSBL code provided with SDK for details on the FSBL initialization sequence of the FSBL. The boot image can contain a bitstream for the programmable logic (PL).
 
 The PL is not required to be configured at this stage, because the PS is fully operational when the PL is not configured. You can customize the FSBL boot code to use other PS peripherals such as Ethernet, USB, or STDIO to boot and/or configure the PL.
 
-*Note: DDR and SCU are not enabled by the BootROM. See the Zynq-7000 AP SoC Technical Reference Manual (UG585) [\[Ref](#page-62-6) 6] for details.* 
+_Note: DDR and SCU are not enabled by the BootROM. See the Zynq-7000 AP SoC Technical Reference Manual (UG585) [\[Ref](#page-62-6) 6] for details._
 
 # <span id="page-27-0"/>**3.2 Boot Modes**
 
@@ -654,7 +655,7 @@ The following boot modes are available:
 - PS Master Secure Boot
 - JTAG/PJTAG Boot
 
-For details on these boot modes, see "Boot and Configuration" in the *Zynq-7000 AP SoC Technical Reference Manual (UG585)* [\[Ref](#page-62-6) 6].
+For details on these boot modes, see "Boot and Configuration" in the _Zynq-7000 AP SoC Technical Reference Manual (UG585)_ [\[Ref](#page-62-6) 6].
 
 # <span id="page-27-1"/>**3.3 Boot Stages**
 
@@ -666,13 +667,13 @@ Zynq-7000 AP SoC devices support secure and non-secure boot processes, as follow
 
 # <span id="page-27-2"/>**3.3.1 Stage-0 Boot (BootROM)**
 
-See the section on "BootROM" in the *Zynq-7000 AP SoC Technical Reference Manual (UG585)* [\[Ref](#page-62-6) 6].
+See the section on "BootROM" in the _Zynq-7000 AP SoC Technical Reference Manual (UG585)_ [\[Ref](#page-62-6) 6].
 
 Figure [3-1, page](#page-28-1) 27 shows the flow of FSBL loading in OCM by the BootROM code.
 
 ![](_page_28_Figure_2.jpeg)
 
-*Figure 3-1:* **Boot Flow** 
+_Figure 3-1:_ **Boot Flow**
 
 <span id="page-28-1"/>[FSBL Fallback Feature, page](#page-33-1) 32 contains more information on the BootROM flow when a valid image is not found.
 
@@ -687,7 +688,7 @@ The FSBL is responsible for:
 - Loading second stage bootloader or bare-metal application code into DDR memory
 - Handoff to the second stage bootloader or bare-metal application
 
-*Note: Before handoff to the second stage bootloader or bare-metal application, the FSBL invalidates the instruction cache and disables the cache and MMU, because U-Boot assumes it is disabled upon start.*
+_Note: Before handoff to the second stage bootloader or bare-metal application, the FSBL invalidates the instruction cache and disables the cache and MMU, because U-Boot assumes it is disabled upon start._
 
 See the FSBL code provided with SDK for details on the initialization sequence of the FSBL.
 
@@ -695,7 +696,7 @@ Figure [3-2, page](#page-29-1) 28 shows an example FSBL flow.
 
 ![](_page_29_Figure_2.jpeg)
 
-<span id="page-29-1"/><span id="page-29-0"/>*Figure 3-2:* **Example FSBL Flow**
+<span id="page-29-1"/><span id="page-29-0"/>_Figure 3-2:_ **Example FSBL Flow**
 
 The bitstream for the PL and the second stage bootloader or bare-metal application data, as well as other code and data used by the second stage bootloader, Linux (or other operating system), or bare-metal application are grouped into partitions in the flash image. See section 3.4.2 [Boot Image Format](#page-45-1), for a description of how they are organized.
 
@@ -703,26 +704,26 @@ The FSBL traverses the partition header table to find the bitstream and second s
 
 See 3.4 [Boot Image Creation](#page-45-0), for details on how the boot image containing these partitions is constructed.
 
-You *stitch* the FSBL with the bitstream and an application using the Bootgen program. SDK has a Create Boot Image wizard option, shown in [Figure](#page-30-0) 3-3, to add the partition images and create a bootable image that you can then flash.
+You _stitch_ the FSBL with the bitstream and an application using the Bootgen program. SDK has a Create Boot Image wizard option, shown in [Figure](#page-30-0) 3-3, to add the partition images and create a bootable image that you can then flash.
 
-*Figure 3-3:* **Create Zynq Boot Image Wizard**
+_Figure 3-3:_ **Create Zynq Boot Image Wizard**
 
 <span id="page-30-0"/>The rules are:
 
 - The first partition must be the FSBL ELF followed by the bitstream partition and then the application ELF.
 - Bitstream is optional. FSBL does a handoff to the first application in the BIF order.
 
-**IMPORTANT:** *The order within the BIF file is important. Bitstream must be the partition after FSBL. Bitstream is not mandatory. The bitstream is required only if the PL must be programmed.*
+**IMPORTANT:** _The order within the BIF file is important. Bitstream must be the partition after FSBL. Bitstream is not mandatory. The bitstream is required only if the PL must be programmed._
 
 FSBL does not remap the DDR; consequently, DDR that is lower than 1Mb cannot be used.
 
-**IMPORTANT:** *The application ELF must have an execution address of greater than 1Mb.*
+**IMPORTANT:** _The application ELF must have an execution address of greater than 1Mb._
 
 <span id="page-31-1"/>[Figure](#page-31-1) 3-4 shows a simple FSBL flow diagram:
 
 ![](_page_31_Figure_5.jpeg)
 
-*Figure 3-4:* **FSBL Flow Diagram** 
+_Figure 3-4:_ **FSBL Flow Diagram**
 
 # <span id="page-31-0"/>**eMMC Flash Devices**
 
@@ -731,7 +732,7 @@ Zynq-7000 devices support eMMC flash devices in MLC and SLC configuration as a s
 To enable and use this boot mode:
 
 - 1. Enable the MMC_SUPPORT flag through SDK and build FSBL.
-The FSBL image build (fsbl.elf) now has eMMC support.
+     The FSBL image build (fsbl.elf) now has eMMC support.
 
 - 2. Stitch the boot image with FSBL as the only partition (using Bootgen).
 - 3. Place the boot image in the QSPI flash.
@@ -753,15 +754,15 @@ U-Boot handles loading the rest of the partitions from the eMMC flash. The limit
 
 Compilation flags can be set using the C/C++ settings in SDK FSBL project, as shown in [Figure](#page-33-2) 3-5.
 
-- *Note: There is no need to change any of the FSBL source files or header files to include these flags.*
-![](_page_33_Figure_2.jpeg)
+- _Note: There is no need to change any of the FSBL source files or header files to include these flags._
+  ![](_page_33_Figure_2.jpeg)
 
-*Figure 3-5:* **SDK FSBL Properties Settings**
+_Figure 3-5:_ **SDK FSBL Properties Settings**
 
 <span id="page-33-2"/>The FSBL compilation flags are:
 
 | FSBL_DEBUG                    | Set this flag to enable the logs and message prints.                                                                                                                                                      |
-|-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | FSBL_DEBUG_INFO               | Set this flag to obtain more detailed logs like<br>register and partition header dumps.                                                                                                                   |
 | NON_PS_INSTANTIATED_BITSTREAM | Set this flag when the bitstream does not have a PS<br>component. Then the FSBL does not enable level<br>shifters.                                                                                        |
 | RSA_SUPPORT                   | Set this flag to enable authentication feature in<br>FSBL.                                                                                                                                                |
@@ -769,30 +770,30 @@ Compilation flags can be set using the C/C++ settings in SDK FSBL project, as sh
 
 ## <span id="page-33-1"/><span id="page-33-0"/>**FSBL Fallback Feature**
 
-To recover from an error condition, FSBL does a *Fallback* and enables BootROM to load another bootable image (the *golden* image that was originally present and in a known good state) if that image is present in the flash memory. FSBL updates a multiboot register and does a soft reset so that Boot ROM executes and loads the next present, valid image.
+To recover from an error condition, FSBL does a _Fallback_ and enables BootROM to load another bootable image (the _golden_ image that was originally present and in a known good state) if that image is present in the flash memory. FSBL updates a multiboot register and does a soft reset so that Boot ROM executes and loads the next present, valid image.
 
 In the secure boot scenario, with the AES key stored in eFUSE, the Fallback scenario is handled by FSBL without going through a soft reset. The following subsections describe the details.
 
-For more information about eFUSE, see the *LibXil SKey for Zynq-7000 AP SoC Devices (UG996)*, which is located in the *OS and Libraries Document Collection (UG643)* [\[Ref](#page-63-7) 8].
+For more information about eFUSE, see the _LibXil SKey for Zynq-7000 AP SoC Devices (UG996)_, which is located in the _OS and Libraries Document Collection (UG643)_ [\[Ref](#page-63-7) 8].
 
 ### **Fallback in Non-Secure Cases**
 
 In a FSBL non-secure flow, the following actions occur:
 
 - After Power on Reset (POR), BootROM executes and validates the Image 1 Boot header.
-	- ° If there is no corruption, BootROM hands over control to the FSBL, which then loads the other partitions in the image.
-	- ° If there is corruption in the boot header, BootROM does a fallback search to find the next valid image. In the example shown in [Figure](#page-34-0) 3-6, BootROM validates the Image 2 boot header, and, if no corruption, hands over the Image 2 to FSBL, which processes the rest of the partitions in Image 2.
-	- ° In non-secure images, corruption in FSBL and other images is not recognized.
+  - ° If there is no corruption, BootROM hands over control to the FSBL, which then loads the other partitions in the image.
+  - ° If there is corruption in the boot header, BootROM does a fallback search to find the next valid image. In the example shown in [Figure](#page-34-0) 3-6, BootROM validates the Image 2 boot header, and, if no corruption, hands over the Image 2 to FSBL, which processes the rest of the partitions in Image 2.
+  - ° In non-secure images, corruption in FSBL and other images is not recognized.
 
 ![](_page_34_Figure_8.jpeg)
 
-<span id="page-34-0"/>*Figure 3-6:* **Power on Reset Fallback** 
+<span id="page-34-0"/>_Figure 3-6:_ **Power on Reset Fallback**
 
 [Figure](#page-35-0) 3-7 represents the Flash image format for non-secure cases.
 
 ![](_page_35_Figure_3.jpeg)
 
-<span id="page-35-0"/>*Figure 3-7:* **Non-Secure Fallback Image Format**
+<span id="page-35-0"/>_Figure 3-7:_ **Non-Secure Fallback Image Format**
 
 ## **Fallback Flow for RSA Only**
 
@@ -807,7 +808,7 @@ In the case of non-secure Fallback with RSA authentication enabled, the followin
 
 ![](_page_36_Figure_9.jpeg)
 
-<span id="page-36-0"/>*Figure 3-8:* **RSA-Only Fallback Flow** 
+<span id="page-36-0"/>_Figure 3-8:_ **RSA-Only Fallback Flow**
 
 ;
 
@@ -815,73 +816,73 @@ In the case of non-secure Fallback with RSA authentication enabled, the followin
 
 ![](_page_37_Figure_3.jpeg)
 
-*Figure 3-9:* **Fallback Partitions for RSA Only**
+_Figure 3-9:_ **Fallback Partitions for RSA Only**
 
 ### <span id="page-37-0"/>**Secure Fallback Flow with BBRAM**
 
 In the secure Fallback flow using BBRAM, the following actions occur:
 
 - BootROM executes and decrypts the FSBL1 and authenticates if RSA is enabled.
-	- ° If the validation is successful, the BootROM hands over the control to FSBL, which then loads, decrypts, and authenticates (if enabled) the other partitions, then hands the control to the OS, U-Boot, and/or application.
-	- ° If the boot header of Image1 is corrupted, BootROM searches for the Image2, decrypts the FSBL, and hands off the decryption to FSBL in Image2. Then the FSBL does any required decryption and authentication (if enabled) of the rest of the partitions and hands over to the U-Boot, OS, or Standalone application. In this process, if FSBL finds any image to be corrupted, then it initiates a Fallback.
+  - ° If the validation is successful, the BootROM hands over the control to FSBL, which then loads, decrypts, and authenticates (if enabled) the other partitions, then hands the control to the OS, U-Boot, and/or application.
+  - ° If the boot header of Image1 is corrupted, BootROM searches for the Image2, decrypts the FSBL, and hands off the decryption to FSBL in Image2. Then the FSBL does any required decryption and authentication (if enabled) of the rest of the partitions and hands over to the U-Boot, OS, or Standalone application. In this process, if FSBL finds any image to be corrupted, then it initiates a Fallback.
 
 ### [Figure](#page-38-0) 3-10 shows the secure Fallback flow with BBRAM.
 
 ![](_page_38_Figure_3.jpeg)
 
-<span id="page-38-0"/>*Figure 3-10:* **BBRAM Secure Fallback** 
+<span id="page-38-0"/>_Figure 3-10:_ **BBRAM Secure Fallback**
 
 ![](_page_39_Figure_2.jpeg)
 
 [Figure](#page-39-0) 3-11 shows the Flash partitions for secure boot in BBRAM.
 
-*Figure 3-11:* **Flash BBRAM Partitions**
+_Figure 3-11:_ **Flash BBRAM Partitions**
 
 ### <span id="page-39-0"/>**Secure Fallback Flow with eFUSE**
 
 The secure Fallback flow with eFUSE during Power on Reset (POR) is as follows: In this case FSBL handles the Fallback without going through a soft reset.
 
 - BootROM executes, decrypts the FSBL*, authenticates (if enabled), and passes control back to the FSBL*.
-- The FSBL* then:
-	- ° Handles the Encrypted Fallback scenario
-	- ° Finds no other partitions; consequently, does a Fallback, searching for the next valid image.
-		- Finds Image 2, and validates the boot header of the Image 2.
-		- If valid, skips over the FSBL in Image2 and processes all the other partitions in Image 2, then hands over control to the application in Image 2.
+- The FSBL\* then:
+  - ° Handles the Encrypted Fallback scenario
+  - ° Finds no other partitions; consequently, does a Fallback, searching for the next valid image.
+    - Finds Image 2, and validates the boot header of the Image 2.
+    - If valid, skips over the FSBL in Image2 and processes all the other partitions in Image 2, then hands over control to the application in Image 2.
 
 If there is header corruption in Image 2:
 
-- FSBL* to error out with a message to indicate that the Image 2 is corrupt. (FSBL in Image 1 still controls the files and performs Fallback to search for the next Image.)
-- FSBL* searches for loads Image 3, then:
-	- ° Validates the boot header
+- FSBL\* to error out with a message to indicate that the Image 2 is corrupt. (FSBL in Image 1 still controls the files and performs Fallback to search for the next Image.)
+- FSBL\* searches for loads Image 3, then:
+  - ° Validates the boot header
 - ° Authenticates any files if RSA is enabled
 - ° Skips over the FSBL in Image 3 and processes the rest of the partitions in Image 3.
 
 ![](_page_40_Picture_4.jpeg)
 
-**RECOMMENDED:** *Use Authentication for secure images.*
+**RECOMMENDED:** _Use Authentication for secure images._
 
 [Figure](#page-40-0) 3-12 shows the secure Fallback flow with eFuse.
 
-* This is the FSBL that must be used for Fallback with Encryption
+- This is the FSBL that must be used for Fallback with Encryption
 
 ![](_page_40_Figure_8.jpeg)
 
-<span id="page-40-0"/>*Figure 3-12:* **Secure Fallback Flow with eFUSE**
+<span id="page-40-0"/>_Figure 3-12:_ **Secure Fallback Flow with eFUSE**
 
 ![](_page_41_Picture_2.jpeg)
 
-- If the FSBL* (FSBL in Image 1) fails authentication, the BootROM goes into a secure lockdown; consequently, you must ensure that Image 1 is not corrupted.
+- If the FSBL\* (FSBL in Image 1) fails authentication, the BootROM goes into a secure lockdown; consequently, you must ensure that Image 1 is not corrupted.
 - If the boot header of Image 1 is not valid, the BootROM jumps to Image 2 and the FSBL in Image 2 executes.
 
 ![](_page_41_Picture_5.jpeg)
 
-**RECOMMENDED:** *It is recommended in secure mode that you configure Watchdog timers for Interrupt and not SRST. You can route the Watchdog Interrupt to do POR through a GPIO.*
+**RECOMMENDED:** _It is recommended in secure mode that you configure Watchdog timers for Interrupt and not SRST. You can route the Watchdog Interrupt to do POR through a GPIO._
 
-[Figure](#page-41-0) 3-13 shows the FSBL* partitions for Secure Boot with eFUSE.
+[Figure](#page-41-0) 3-13 shows the FSBL\* partitions for Secure Boot with eFUSE.
 
 ![](_page_41_Figure_8.jpeg)
 
-<span id="page-41-0"/>*Figure 3-13:* **Flash Partitions for Secure Boot with eFUSE**
+<span id="page-41-0"/>_Figure 3-13:_ **Flash Partitions for Secure Boot with eFUSE**
 
 ## **FSBL Multiboot**
 
@@ -907,7 +908,7 @@ The sequence is:
 - 1. Set the Boot mode to NAND using bootstrap pins.
 - 2. Add the API provided in FSBL to the application that is invoking MultiBoot.
 - 3. From the application that is invoking MultiBoot, call the calculate_multiboot() API to calculate the MultiBoot address.
-- 4. Update the MultiBoot address to the MultiBoot address register, (which is described in Section 6.4.6 of the *Zynq-7000 AP SoC Technical Reference Manual,* (UG585) [\[Ref](#page-62-6) 6]) and trigger a soft reset.
+- 4. Update the MultiBoot address to the MultiBoot address register, (which is described in Section 6.4.6 of the _Zynq-7000 AP SoC Technical Reference Manual,_ (UG585) [\[Ref](#page-62-6) 6]) and trigger a soft reset.
 
 # <span id="page-42-1"/>**QSPI Boot Mode**
 
@@ -946,18 +947,18 @@ DDR starts from 1Mb because FSBL does not remap DDR; consequently, the applicati
 FSBL provides support for the following secure boot features:
 
 - Advanced Encryption Standard
-	- ° AES-CBC with 256-bit key
-	- ° Encryption key stored on-chip in either eFuse or Battery-backed RAM (BBRAM)
+  - ° AES-CBC with 256-bit key
+  - ° Encryption key stored on-chip in either eFuse or Battery-backed RAM (BBRAM)
 - Keyed-hashed message authentication code (HMAC)
-	- ° SHA-256 authentication engine (FIPS180-2)
+  - ° SHA-256 authentication engine (FIPS180-2)
 - RSA public key authentication
-	- ° 2048-bit public key
+  - ° 2048-bit public key
 
 FSBL operates in the secure mode, based upon what secure features you enable.
 
 If RSA authentication is enabled, the FSBL uses the public key to authenticate the FSBL before it is decrypted or executed. You can enable the RSA authentication by providing this as an option to Bootgen while generating the bootable image. Based upon the configuration provided in the partition header (Authentication/Encryption/Both), the FSBL performs the required authentication of the image and then the decryption.
 
-For more details about RSA authentication, see the *Zynq-7000 AP SoC Technical Reference Manual (UG585)* [\[Ref](#page-62-6) 6].
+For more details about RSA authentication, see the _Zynq-7000 AP SoC Technical Reference Manual (UG585)_ [\[Ref](#page-62-6) 6].
 
 # <span id="page-44-1"/>**Zynq PS Configuration**
 
@@ -966,10 +967,10 @@ Using the Zynq-7000 configuration interface, the Xilinx hardware configuration t
 - ps7_init.c and ps7_init.h, which can be used to initialize CLK, DDR, and MIO. The initialization performed by the ps7_init.tcl is the same as by the code in ps7_init.c.
 - ps7_init.tcl file, which can be used to initialize CLK, DDR, and MIO. The initialization performed in the ps7_init.tcl is the same as the initialization performed by the code in ps7_init.c.
 
-*Note:* The Tcl file is helpful while debugging an application using XMD. For example, you can run the ps7_init.tcl file and then can load your application to DDR and debug. There is no need to run the FSBL in this case.
+_Note:_ The Tcl file is helpful while debugging an application using XMD. For example, you can run the ps7_init.tcl file and then can load your application to DDR and debug. There is no need to run the FSBL in this case.
 
 - ps7_init.html, which describes the initialization data.
-- *Note: The Xilinx hardware configuration tools maintain synchronization between the PL bitstream and this initialization data. It is not advisable to change these settings manually.*
+- _Note: The Xilinx hardware configuration tools maintain synchronization between the PL bitstream and this initialization data. It is not advisable to change these settings manually._
 
 # <span id="page-44-0"/>**3.3.3 Second Stage Bootloader (Optional)**
 
@@ -977,9 +978,9 @@ Using the Zynq-7000 configuration interface, the Xilinx hardware configuration t
 
 # <span id="page-45-0"/>**3.4 Boot Image Creation**
 
-A utility program called *Bootgen* is provided to create a single boot image file suitable for ROM or flash memory programming. It creates the image by building the required boot header, appending tables that describe the following partitions, and processing the input data files (ELF files, FPGA bitstreams, and other binary files) to partitions. It has features for assigning specific destination memory addresses or imposing alignment requirements for each partition. It also supports the encryption, authentication or performing checksums on each partition.
+A utility program called _Bootgen_ is provided to create a single boot image file suitable for ROM or flash memory programming. It creates the image by building the required boot header, appending tables that describe the following partitions, and processing the input data files (ELF files, FPGA bitstreams, and other binary files) to partitions. It has features for assigning specific destination memory addresses or imposing alignment requirements for each partition. It also supports the encryption, authentication or performing checksums on each partition.
 
-The utility is driven by a configuration file known as the Boot Image Format (BIF) file with a file extension of *.bif. The BIF file lists the input files to the boot image, along with optional attributes for addressing and optional encryption, authentication or checksums. The format of the BIF file is provided in
+The utility is driven by a configuration file known as the Boot Image Format (BIF) file with a file extension of \*.bif. The BIF file lists the input files to the boot image, along with optional attributes for addressing and optional encryption, authentication or checksums. The format of the BIF file is provided in
 
 For advanced authentication flows, Bootgen can be used to output intermediate hash files that can be signed offline. Otherwise, Bootgen uses the provided private keys to sign the authentication certificates included in the boot image.
 
@@ -1006,11 +1007,11 @@ The boot image format consists of the following:
 
 [Figure](#page-46-0) 3-14 shows the layout of the boot image format.
 
-*Note: Encryption is optional in the FSBL.*
+_Note: Encryption is optional in the FSBL._
 
 ![](_page_46_Figure_4.jpeg)
 
-<span id="page-46-0"/>*Figure 3-14:* **Zynq Secure Boot Image Format**
+<span id="page-46-0"/>_Figure 3-14:_ **Zynq Secure Boot Image Format**
 
 # **3.4.3 Authentication Certificate**
 
@@ -1019,7 +1020,7 @@ The Authentication Certificate is appended to the end of each authenticated part
 [Table](#page-47-3) 3-1 lists the Offset, Size, Field, and Notes for Authentication Certificate.
 
 | Offset | Length | Field                             | Notes                   |
-|--------|--------|-----------------------------------|-------------------------|
+| ------ | ------ | --------------------------------- | ----------------------- |
 | 0x0    | 0x4    | Authentication Certificate Header | See Table 3-2.          |
 | 0x04   | 0x4    | Authentication Certificate Length |                         |
 | 0x008  | 0x3C   | User Defined Field                | 56 bytes                |
@@ -1034,14 +1035,14 @@ The Authentication Certificate is appended to the end of each authenticated part
 | 0x4C4  | 0x     | SPK Signature                     |                         |
 | 0x5C4  |        | Partition Signature               |                         |
 
-<span id="page-47-3"/><span id="page-47-0"/>*Table 3-1:* **Authentication Certificate** 
+<span id="page-47-3"/><span id="page-47-0"/>_Table 3-1:_ **Authentication Certificate**
 
 To reduce overhead on the FSBL, BootGen precalculates the modulus extenstion which is used in the Montgomery reduction for modular exponentiation. These values are stored in the certificate after the modulus fields. [Table](#page-47-2) 3-2 shows the Authentication Certificate Bits, Field, and Values.
 
-<span id="page-47-2"/><span id="page-47-1"/>*Table 3-2:* **Bit Authenticating Certificate Header**
+<span id="page-47-2"/><span id="page-47-1"/>_Table 3-2:_ **Bit Authenticating Certificate Header**
 
 | Bits  | Field                              | Value            |
-|-------|------------------------------------|------------------|
+| ----- | ---------------------------------- | ---------------- |
 | 31:16 | Reserved                           | 0s               |
 | 15:14 | Authentication Certificate Format  | 00: PKCS #1 v1.5 |
 | 13:12 | Authentication Certificate Version | 00: Current AC   |
@@ -1056,11 +1057,11 @@ To reduce overhead on the FSBL, BootGen precalculates the modulus extenstion whi
 
 ![](_page_48_Figure_3.jpeg)
 
-*Figure 3-15:* **Zynq-7000 AP SoC Example Linux Boot Image Partitions**
+_Figure 3-15:_ **Zynq-7000 AP SoC Example Linux Boot Image Partitions**
 
 # <span id="page-48-1"/><span id="page-48-0"/>**3.5 BootRom Header Format**
 
-See table 6-3 in the *Zynq-7000 AP SoC Technical Reference Manual, (*UG585) *[\[Ref](#page-62-6) 6]* for the BootROM header format.
+See table 6-3 in the *Zynq-7000 AP SoC Technical Reference Manual, (*UG585) _[\[Ref](#page-62-6) 6]_ for the BootROM header format.
 
 ![](_page_49_Picture_0.jpeg)
 
@@ -1076,14 +1077,14 @@ More information about Xilinx Zynq Linux and other Xilinx open source projects i
 
 Xilinx provides a public git server that contains a Linux Kernel, a BSP for Xilinx boards, and drivers for selected IP, which allows third parties to build embedded Linux distributions for Xilinx hardware. In essence, the git server also allows companies who have Linux expertise to develop their own Linux rather than buying a distribution.
 
-*Note:* Not all Xilinx IP are supported.
+_Note:_ Not all Xilinx IP are supported.
 
 # <span id="page-49-2"/>**4.2 Git Server and Gitk Command**
 
 Xilinx uses Git to allow easier interaction with the Linux open source community. For example, patches can be pushed out to the Kernel mainline or patches can be received back from users against the Git tree. Moreover, Git provides some configuration management where the you can see each change to the Kernel.
 
 - The public Git tree is located at <http://git.xilinx.com>, along with the directions for how to snapshot the repository. You can browse the code from the website.
-The main branch of the public repository is the master branch. This is considered the most stable and tested code from Xilinx.
+  The main branch of the public repository is the master branch. This is considered the most stable and tested code from Xilinx.
 
 - General information on Git is available at <http://git-scm.com>
 - Git basics are documented at: <http://git-scm.com/documentation>
@@ -1095,7 +1096,7 @@ The gitk tool provides a graphical display of a git tree. It can be helpful for 
 
 ![](_page_50_Figure_4.jpeg)
 
-*Figure 4-1:* **Gitk**
+_Figure 4-1:_ **Gitk**
 
 # <span id="page-50-1"/><span id="page-50-0"/>**4.3 Linux BSP Contents**
 
@@ -1103,13 +1104,13 @@ The gitk tool provides a graphical display of a git tree. It can be helpful for 
 
 The Linux Kernel is the Kernel itself together with the Board Support Package (BSP) for boards and the drivers for the system. The Kernel requires a file system, and you must provide a file system to boot the Kernel.
 
-*Note:* The directory containing the Kernel is referred to as a "Kernel tree." It is assumed that the reader is familiar with the Linux Kernel directory structure.
+_Note:_ The directory containing the Kernel is referred to as a "Kernel tree." It is assumed that the reader is familiar with the Linux Kernel directory structure.
 
 Figure [4-2, page](#page-51-2) 50 shows a high order Linux Kernel diagram to help visualize how the different functions relate to the different layers.
 
 ![](_page_51_Figure_2.jpeg)
 
-*Figure 4-2:* **Linux Kernel**
+_Figure 4-2:_ **Linux Kernel**
 
 ### <span id="page-51-2"/>**4.3.2 Drivers**
 
@@ -1117,17 +1118,17 @@ Figure [4-2, page](#page-51-2) 50 shows a high order Linux Kernel diagram to hel
 
 # <span id="page-51-0"/>**4.4 U-Boot**
 
-Microprocessors can execute code that reside in memory, while operating systems normally reside in large-capacity devices such as hard disks, CD-ROMs, USB disks, network servers, and other permanent storage media. When the processor is powered on, the memory does not contain an operating system, so special software is needed to bring the OS into memory from the media on which it resides. This software is normally a small piece of code called the *bootloader*.
+Microprocessors can execute code that reside in memory, while operating systems normally reside in large-capacity devices such as hard disks, CD-ROMs, USB disks, network servers, and other permanent storage media. When the processor is powered on, the memory does not contain an operating system, so special software is needed to bring the OS into memory from the media on which it resides. This software is normally a small piece of code called the _bootloader_.
 
-U-Boot is an open source bootloader that is frequently used in the Linux community, and used by Xilinx for the MicroBlaze™ processor and the Zynq-7000 AP processor for Linux. A bootloader initializes hardware that the Linux Kernel does not necessarily initialize (such as the serial port and DDR). System providers often put U-Boot into flash memory. U-Boot is an example of a Second Stage Bootloader, as described in 3.3.3 [Second Stage Bootloader](#page-44-2)  [(Optional)](#page-44-2).
+U-Boot is an open source bootloader that is frequently used in the Linux community, and used by Xilinx for the MicroBlaze™ processor and the Zynq-7000 AP processor for Linux. A bootloader initializes hardware that the Linux Kernel does not necessarily initialize (such as the serial port and DDR). System providers often put U-Boot into flash memory. U-Boot is an example of a Second Stage Bootloader, as described in 3.3.3 [Second Stage Bootloader](#page-44-2) [(Optional)](#page-44-2).
 
 This gives it many useful features, including the ability to load and execute images from Ethernet, flash memory, and USB, the ability to start a Kernel image from memory, and the availability of a command interpreter with many commands such as: reading and writing to/from memory, and network operations, such as the ping command.
 
-See [http://wiki.xilinx.com/zynq-uboot](http://wiki.xilinx.com/zynq-uboot ) for the most current information.
+See [http://wiki.xilinx.com/zynq-uboot](http://wiki.xilinx.com/zynq-uboot) for the most current information.
 
 ![](_page_52_Picture_0.jpeg)
 
-# *Appendix A*
+# _Appendix A_
 
 # <span id="page-52-3"/><span id="page-52-0"/>Using Bootgen
 
@@ -1146,6 +1147,7 @@ BIF file syntax takes the following form:
 ```
 name ":" "{" "["attributes"]" datafile... "}"
 ```
+
 - The name and the {...} grouping brackets the files that are to be made into partitions in the ROM image. One or more data files are listed in the {...} brackets.
 - The type of image data (ELF, BIT, RBT, or INT data files with the [init] attribute) is inferred from the file extension, and any special preparations needed are applied based on the file type.
 - Data files can have an optional set of attributes preceding the data file name with the syntax ["attributes"].
@@ -1154,7 +1156,8 @@ name ":" "{" "["attributes"]" datafile... "}"
 - You can also add a filepath to the file name if the file is not in the current directory. How you list the files is free form; either all on one line (separated by any white space, and at least one space), or on separate lines.
 - White space is ignored, and can be added for readability.
 
-- You can use C-style block comments of /*...*/, or C++ line comments of //...
+- You can use C-style block comments of /_..._/, or C++ line comments of //...
+
 # **BIF File Examples**
 
 The following code snippet is an example of a simple BIF file:
@@ -1170,31 +1173,33 @@ the_ROM_image:
  Partition2.elf
  }
 ```
+
 The following example is of a BIF file where partitions are encrypted and authenticated:
 
 ```
-image { 
-[aeskeyfile]secretkey.nky /* this is the key file used for AES */ 
-[pskfile]primarykey.pem /* primary secret key file for authen.*/ 
-[sskfile]secondarykey.pem /* secondary secret key file for authen.*/ 
-[bootloader,authentication=rsa] fsbl.elf /*first stage bootloader */ 
-[authentication=rsa]uboot.elf /* second stage bootloader */ 
-linux.gz /* OS image (compressed)*/ 
+image {
+[aeskeyfile]secretkey.nky /* this is the key file used for AES */
+[pskfile]primarykey.pem /* primary secret key file for authen.*/
+[sskfile]secondarykey.pem /* secondary secret key file for authen.*/
+[bootloader,authentication=rsa] fsbl.elf /*first stage bootloader */
+[authentication=rsa]uboot.elf /* second stage bootloader */
+linux.gz /* OS image (compressed)*/
 }
 ```
+
 # **BIF File Attributes**
 
 The BIF has two attribute types:
 
 - bootloader: Identifies an ELF data file as the FSBL.
-	- ° Only ELF files can have these attributes
-	- ° Only one file can be designated as the FSBL
+  - ° Only ELF files can have these attributes
+  - ° Only one file can be designated as the FSBL
 - init: Identifies an INT a data file with the [init] attribute, as a register initialization file.
 
 The following table lists BIF file attributes and attribute types.
 
 | Identifier                                                    | Description                                                                                      |
-|---------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | init                                                          | Register Initialization Block                                                                    |
 | booloader                                                     | Partition that contains FSBL                                                                     |
 | alignment = <value></value>                                   | Sets byte alignment                                                                              |
@@ -1203,10 +1208,10 @@ The following table lists BIF file attributes and attribute types.
 | encryption = <value></value>                                  | Specify encryption as none or aes.                                                               |
 | authentication = <value></value>                              | Reserves a total amount of memory for this partition. The<br>partition is padded to this amount. |
 
-<span id="page-53-0"/>: *Table A-1:* **BIF File Attributes** 
+<span id="page-53-0"/>: _Table A-1:_ **BIF File Attributes**
 
 | Identifier                       | Description                                                                                                                             |
-|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | pskfile                          | Primary secret key (PSK) used to sign the partition                                                                                     |
 | psksignature                     | SPK signature created using the PSK                                                                                                     |
 | sskfile                          | Secondary Secret Key (SSK) file using to sign partitions                                                                                |
@@ -1216,12 +1221,12 @@ The following table lists BIF file attributes and attribute types.
 | presign = <filename></filename>  | Imports signed partition                                                                                                                |
 | udf_data = <filename></filename> | Imports a file containing up to 56 bytes o fdata to be copied<br>to the User Defined Field record of the authentication<br>certificate. |
 
-*Table A-1:* **BIF File Attributes** *(Cont'd)*
+_Table A-1:_ **BIF File Attributes** _(Cont'd)_
 
 The following table lists the Bootgen supported files.
 
 | Extension | Description   | Notes                       |
-|-----------|---------------|-----------------------------|
+| --------- | ------------- | --------------------------- |
 | bin       | binary        | Raw binary file             |
 | .bit/.rbt | bitstream     | Strips the BIT file header  |
 | .dtb      | binary        | Raw binary file             |
@@ -1231,7 +1236,7 @@ The following table lists the Bootgen supported files.
 | .nky      | AES key       |                             |
 | .pk1      | RSA key       |                             |
 
-*Table A-2:* **Bootgen Supported Files**
+_Table A-2:_ **Bootgen Supported Files**
 
 # <span id="page-54-0"/>**A.3 Initialization Pairs and the INT File Attribute**
 
@@ -1247,7 +1252,7 @@ The data format consists of an operation directive followed by:
 - an = character
 
 - a data value
-The line is terminated with a semicolon (;). This is one .set. operation directive; for example:
+  The line is terminated with a semicolon (;). This is one .set. operation directive; for example:
 
 .set. 0xE0000018 = 0x00000411; // This is the 9600 uart setting.
 
@@ -1270,6 +1275,7 @@ Bootgen provides a full expression evaluator (including nested parenthesis to en
 | = binary or
 ^ = binary nor
 ```
+
 The numbers can be hex (0x), octal (0o), or decimal digits. Number expressions are maintained as 128-bit fixed-point integers. You can add white space around any of the expression operators for readability.
 
 The preprocessor allows parameterization of BIF and INT files, or BIF and INT files that contain multiple configurations to be selectable from the command line. It would be convenient to use an include file with INT files that would allow for symbolic usage instead of naked values.
@@ -1280,6 +1286,7 @@ For example:
 #include "register_defs.h"
 .set. kBAUD_RATE_REG = ( k9600BAUD | kDOUBLE_RATE ) << BAUD_BITS;
 ```
+
 Values can also be set on the Bootgen command line with the -D option. The -D option acts just like a #define command in an include file. For example:
 
 -D kCURRENT_RATE = 10
@@ -1310,6 +1317,7 @@ image: {
  linux.gz
 }
 ```
+
 # <span id="page-56-1"/>**A.5 Authentication Overview**
 
 Zynq-7000 RSA authentication uses primary and secondary keys. the primary keys authenticate the secondary keys. The secondary keys authenticate partitions.
@@ -1340,38 +1348,40 @@ image {
  linux.gz
 }
 ```
+
 ## **Using Bootgen on the Command Line Example**
 
 ```
-bootgen -image bootimage.bif -o i my.mcs -efuseppkbits efuseppkbits.txt -encrypt 
+bootgen -image bootimage.bif -o i my.mcs -efuseppkbits efuseppkbits.txt -encrypt
 bbram developer.nky -p xc7z020clg484 -w on
 ```
+
 # <span id="page-57-0"/>**A.6 Bootgen Command Options**
 
 The following table describes the Bootgen command line options.
 
-*Table A-3:* **Bootgen Command Line Options** 
+_Table A-3:_ **Bootgen Command Line Options**
 
-| Argument                                                                                                                                                                      | Description                                                                                                                                                                                    |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| -efuseppkbits <filename></filename>                                                                                                                                           | Specifies the name of the efuse file to be written to contain the PPK<br>hash.                                                                                                                 |
-| -encrypt [bbram   efuse]<br>[StartCBC= <hex_string>]<br/>[Key0=<hex_string>]<br/>[HMAC=<hex_string>]<br/>[<filename>[.nky]]</filename></hex_string></hex_string></hex_string> | Specifies how to do encryption.<br>Note: Arguments in italics are not recommended for new<br>designs, as the key information is now specified in the BIF file.                                 |
-| -f <filename>[.opt]</filename>                                                                                                                                                | Name of an option file.<br>If the file extension is missing, an .opt file extension is assumed.<br>These options are identical to the command line options.<br>Newlines are treated as spaces. |
-| -fill [ <hex_byte>]</hex_byte>                                                                                                                                                | Specifies the byte to use for fill.                                                                                                                                                            |
-| -generate_hashes                                                                                                                                                              | Specifies to outputting SHA256 hash files.                                                                                                                                                     |
-| -h                                                                                                                                                                            | Prints out a help summary.                                                                                                                                                                     |
-| -image <filename>[.bif]</filename>                                                                                                                                            | Names the input Boot Image File (*bif).                                                                                                                                                        |
-| -log <filename>[.log</filename>                                                                                                                                               | Outputs human readable text to a file instead of stdout and stderr. If no<br>extension is given, a .log extension is added.                                                                    |
+| Argument                                                                                                                                                                    | Description                                                                                                                                                                                    |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| -efuseppkbits <filename></filename>                                                                                                                                         | Specifies the name of the efuse file to be written to contain the PPK<br>hash.                                                                                                                 |
+| -encrypt [bbram efuse]<br>[StartCBC= <hex_string>]<br/>[Key0=<hex_string>]<br/>[HMAC=<hex_string>]<br/>[<filename>[.nky]]</filename></hex_string></hex_string></hex_string> | Specifies how to do encryption.<br>Note: Arguments in italics are not recommended for new<br>designs, as the key information is now specified in the BIF file.                                 |
+| -f <filename>[.opt]</filename>                                                                                                                                              | Name of an option file.<br>If the file extension is missing, an .opt file extension is assumed.<br>These options are identical to the command line options.<br>Newlines are treated as spaces. |
+| -fill [ <hex_byte>]</hex_byte>                                                                                                                                              | Specifies the byte to use for fill.                                                                                                                                                            |
+| -generate_hashes                                                                                                                                                            | Specifies to outputting SHA256 hash files.                                                                                                                                                     |
+| -h                                                                                                                                                                          | Prints out a help summary.                                                                                                                                                                     |
+| -image <filename>[.bif]</filename>                                                                                                                                          | Names the input Boot Image File (\*bif).                                                                                                                                                       |
+| -log <filename>[.log</filename>                                                                                                                                             | Outputs human readable text to a file instead of stdout and stderr. If no<br>extension is given, a .log extension is added.                                                                    |
 
 | Argument                            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|-------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | -o i <filename></filename>          | Specifies the output file.<br>The support output extensions are:<br>•<br>bin<br>•<br>mcs<br>If no extension is given, then bin is appended.                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | -p <partname></partname>            | Specifies the Xilinx part name. This is needed when generating a<br>encryption key, and the name is copied verbatim to the NKY file in the<br>"Device" line. It is otherwise not used by Bootgen.                                                                                                                                                                                                                                                                                                                                                                                              |
 | -q [s e w i                         | Disable the output of messages. The string following the option<br>indicates which messages types to disable. No spaces can separate the<br>message type characters, but can appear in any order.<br>As many, or as few message type characters can be used at once. The<br>message type string is optional.<br>Leaving the message type blank is equivalent to using -q s.<br>An uppercase letter enables the message type.<br>The message-type characters are:<br>s = Disable STATUS messages.<br>i = Disable INFO messages.<br>w = Disable WARNING messages.<br>e = Disable ERROR messages. |
 | -spksignature <filename></filename> | Specifies the name of the spk signature file to write. Must be specified<br>with the pskfile and spkfile options in the BIF file.                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | -w [on off]                         | Specifies what to do if output files exist. –w on means to overwrite.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-*Table A-3:* **Bootgen Command Line Options** *(Cont'd)*
+_Table A-3:_ **Bootgen Command Line Options** _(Cont'd)_
 
 # <span id="page-58-0"/>**A.7 Image Header Table**
 
@@ -1379,23 +1389,23 @@ Typically the Image Header Table appears immediately after the fixed size Boot H
 
 The image header table does not need to be contiguous, but it is generated contiguously by bootgen. Each Image header is linked to the next Image header through NextEntryOffset.
 
-*Note:* Offsets are specified in word - not byte offsets. To convert, multiply the word offset by 4 to get the byte offset.
+_Note:_ Offsets are specified in word - not byte offsets. To convert, multiply the word offset by 4 to get the byte offset.
 
 | Offset | Name                                | Notes      |
-|--------|-------------------------------------|------------|
+| ------ | ----------------------------------- | ---------- |
 | 0x0    | Version                             | 0x01010000 |
 | 0x4    | Count of Image Headers              |            |
 | 0x8    | Word Offset to the Partition Header |            |
 
-| Table A-4: |  | Image Header Table Header |  |  |
-|------------|--|---------------------------|--|--|
+| Table A-4: |     | Image Header Table Header |     |     |
+| ---------- | --- | ------------------------- | --- | --- |
 
 | Offset | Name                              | Notes                                      |
-|--------|-----------------------------------|--------------------------------------------|
+| ------ | --------------------------------- | ------------------------------------------ |
 | 0xC    | Word Offset to first Image Header |                                            |
 | 0x10   | Padding                           | Filled with 0xFFFFFFFF to 64 byte boundary |
 
-*Table A-4:* **Image Header Table Header** *(Cont'd)*
+_Table A-4:_ **Image Header Table Header** _(Cont'd)_
 
 The Image Header Table Header is followed by a sequential list of Image Headers when generated by bootgen, although the specification of the boot image can allow the Image Headers to be scattered throughout the boot image.
 
@@ -1403,10 +1413,10 @@ The Image Header Table Header is followed by a sequential list of Image Headers 
 
 The partition header table is an array of structures containing the data described in the following table. There is one structure for each partition, including the FSBL partition. The last structure in the table is marked by all NULL values (except the checksum).
 
-*Table A-4:* **Partition Header Table**
+_Table A-4:_ **Partition Header Table**
 
 | Offset | Name                                                                    | Description                                                                 |
-|--------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| ------ | ----------------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | 0x0    | Partition Data Word Length                                              | Unencrypted partition data length.                                          |
 | 0x4    | Extracted Data Word Length                                              | The encrypted data length.                                                  |
 | 0x8    | Total Partition Word Length<br>(Includes Authentication<br>Certificate) | The total encrypted + padding + expansion +authentication length.           |
@@ -1423,16 +1433,16 @@ The partition header table is an array of structures containing the data describ
 | 0x34   | unused                                                                  | Must be 0x00000000                                                          |
 
 | Offset | Name            | Description                                          |
-|--------|-----------------|------------------------------------------------------|
+| ------ | --------------- | ---------------------------------------------------- |
 | 0x38   | unused          | Must be 0x00000000                                   |
 | 0x3C   | Header Checksum | A sum of the previous words in the Partition Header. |
 
-### *Table A-4: (Cont'd)***Partition Header Table** *(Cont'd)*
+### \*Table A-4: (Cont'd)**\*Partition Header Table** _(Cont'd)_
 
 # **A.7.2 Partition Attribute Bits**
 
 | Bit Field | Description           | Notes                                                                                                                                                                          |
-|-----------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 31:16     | Data Attributes       | Not implemented                                                                                                                                                                |
 | 15        | RSA Signature Present | 0 – No RSA Authentication Certificate<br>1 – RSA Authentication Certificate                                                                                                    |
 | 14:12     | Checksum Type         | b000 = 0 = No checksum<br>b001 = 1 = RFU (Reserved for Future Use)<br>b010 = 2 = RFU<br>b011 = 3 = RFU<br>b100 = 4 = RFU<br>b101 = 5 = RFU<br>b110 = 6 = RFU<br>b111 = 7 = RFU |
@@ -1441,33 +1451,33 @@ The partition header table is an array of structures containing the data describ
 | 3:2       | Head Alignment        |                                                                                                                                                                                |
 | 1:0       | Tail Alignment        |                                                                                                                                                                                |
 
-| Table A-5: Partition Attribute Bits |  |  |  |
-|-------------------------------------|--|--|--|
-|                                     |  |  |  |
+| Table A-5: Partition Attribute Bits |     |     |     |
+| ----------------------------------- | --- | --- | --- |
+|                                     |     |     |     |
 
 # <span id="page-60-0"/>**A.8 Image Header**
 
-### *Table A-6:* **Image Header**
+### _Table A-6:_ **Image Header**
 
 | Offset | Name                                 | Notes                                              |
-|--------|--------------------------------------|----------------------------------------------------|
+| ------ | ------------------------------------ | -------------------------------------------------- |
 | 0x0    | Word Offset to Next Image Header     | Link to next Image Header. 0 if last Image Header. |
 | 0x4    | Word Offse to First Partition Header | Link to first associated PartitionHeader.          |
 | 0x8    | Partition Count                      | Always 0                                           |
 | 0xC    | Image Name Length                    | Value of the actual partition count.               |
 
 | Offset    | Name        | Notes                                                                                                                                                                               |
-|-----------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 0x10 to N | Image name  | Packed in big-endian order. To reconstruct the string,<br>unpack 4 bytes at a time, reverse the order, and<br>concatenated.                                                         |
 |           |             | For example, the string "FSBL10.ELF" is packed as<br>0x10: 'L','B','S','F',<br>0x14: 'E','.','0','1',<br>0x18: '\0','\0','F','L'<br>The packed image name is a multiple of 4 bytes. |
 | varies    | 0x00000000  | String terminator.                                                                                                                                                                  |
 | varies    | 0xFFFFFFFFF | Repeated padding to 64 byte boundary.                                                                                                                                               |
 
-*Table A-6:* **Image Header** *(Cont'd)*
+_Table A-6:_ **Image Header** _(Cont'd)_
 
 ![](_page_62_Picture_0.jpeg)
 
-# *Appendix B*
+# _Appendix B_
 
 # <span id="page-62-4"/><span id="page-62-0"/>Additional Resources
 
@@ -1481,30 +1491,30 @@ See the [Xilinx Solution Centers](http://www.xilinx.com/support/solcenters.htm) 
 - **•** [Xilinx Glossary:](http://www.xilinx.com/cgi-bin/docs/ndoc?l=en;t=glossary) http://www.xilinx.com/company/terms.htm
 - Device User Guides: [http://www.xilinx.com/support/documentation/user_guides.htm](http://www.xilinx.com/cgi-bin/docs/ndoc?l=en;t=user+guide)
 - <span id="page-62-5"/>1. Xilinx Forums and Wiki Links:
-	- ° <http://forums.xilinx.com>
-	- ° <http://wiki.xilinx.com>
-	- ° [http://wiki.xilinx.com/zynq-linux](: http://wiki.xilinx.com/zynq-linux)
-	- ° <http://wiki.xilinx.com/zynq-uboot>
-- Xilinx git websites: [http://git.xilinx.com](http://git.xilinx.com )
+  - ° <http://forums.xilinx.com>
+  - ° <http://wiki.xilinx.com>
+  - ° [http://wiki.xilinx.com/zynq-linux](: http://wiki.xilinx.com/zynq-linux)
+  - ° <http://wiki.xilinx.com/zynq-uboot>
+- Xilinx git websites: [http://git.xilinx.com](http://git.xilinx.com)
 - 2. Xilinx Ecosystem Partners websites: http://www.xilinx.com/products/silicon-devices/soc/zynq-7000/ecosystem/index.htm
-- 3. *Vivado Design Suite User Guide: Release Notes, Installation, and Licensing* ([UG973)](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;t=vivado+release+notes)
-- 4. *Xilinx Design Tools: Installation and Licensing Guide,* [(UG798)](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.5;d=iil.pdf)
-- 5. *Xilinx Design Tools: Release Notes Guide,* [(UG631)](URL http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.5;d=irn.pdf)
+- 3. _Vivado Design Suite User Guide: Release Notes, Installation, and Licensing_ ([UG973)](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;t=vivado+release+notes)
+- 4. _Xilinx Design Tools: Installation and Licensing Guide,_ [(UG798)](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.5;d=iil.pdf)
+- 5. _Xilinx Design Tools: Release Notes Guide,_ [(UG631)](URL http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.5;d=irn.pdf)
 
 # <span id="page-62-3"/>**6.3 References**
 
 - Zynq Landing page: <http://www.xilinx.com/products/silicon-devices/soc/zynq-7000/>
-- <span id="page-62-6"/>6. *Zynq-7000 AP SoC Technical Reference Manual, (*[UG585)](http://www.xilinx.com/support/documentation/user_guides/ug585-zynq-7000-ap-trm.pdf)
+- <span id="page-62-6"/>6. _Zynq-7000 AP SoC Technical Reference Manual, (_[UG585)](http://www.xilinx.com/support/documentation/user_guides/ug585-zynq-7000-ap-trm.pdf)
 
 # **6.3.1 PL Documents - Device and Boards**
 
 - Xilinx 7 Series Support Page: <http://www.xilinx.com/support/documentation/7_series.htm>
-To learn more about the PL resources, see the 7 Series FPGA User Guides.
+  To learn more about the PL resources, see the 7 Series FPGA User Guides.
 
 # **6.3.2 Software Documentation**
 
-- <span id="page-63-0"/>7. *Zynq-7000 All Programmable SoC Concepts, Tools, and Techniques Guide,* [(](http://www.xilinx.com/support/documentation/sw_manuals/xilinx14_6/ug873-zynq-ctt.pdf)UG873)*:*
-The source drivers for standalone and FSBL are provided as part of the Xilinx IDE Design Suite Embedded Edition. The Linux drivers are provided in the Xilinx Open Source Wiki at <http://wiki.xilinx.com>.
+- <span id="page-63-0"/>7. _Zynq-7000 All Programmable SoC Concepts, Tools, and Techniques Guide,_ [(](http://www.xilinx.com/support/documentation/sw_manuals/xilinx14_6/ug873-zynq-ctt.pdf)UG873)_:_
+  The source drivers for standalone and FSBL are provided as part of the Xilinx IDE Design Suite Embedded Edition. The Linux drivers are provided in the Xilinx Open Source Wiki at <http://wiki.xilinx.com>.
 
 Xilinx Alliance Program partners provide system software solutions for IP, middleware, operating systems, and so forth. See the Zynq-7000 landing page: <http://www.xilinx.com/products/silicon-devices/soc/zynq-7000/>
 
@@ -1516,50 +1526,50 @@ Xilinx Alliance Program partners provide system software solutions for IP, middl
 
 ## **6.3.4 Design Tools Documents**
 
-- *ChipScope Pro Software and Cores User Guide* [(UG029)](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.6;d=chipscope_pro_sw_cores_ug029.pdf):
+- _ChipScope Pro Software and Cores User Guide_ [(UG029)](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.6;d=chipscope_pro_sw_cores_ug029.pdf):
 - EDK Documentation: [http://www.xilinx.com/support/documentation/dt_edk_edk14-6.htm](http://www.xilinx.com/cgi-bin/docs/ndoc?l=en;t=edk)
-- <span id="page-63-7"/>*8. OS and Libraries Document Collection [(](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.6;d=oslib_rm.pdf)UG643)*
-- <span id="page-63-8"/>*9. Platform Specification Format Reference Manual,* [(](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.6;d=psf_rm.pdf)UG642)
-- *10. Vivado Design Suite User Guide: Release Notes, Installation, and Licensing* ([UG973)](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;t=vivado+release+notes)
-- <span id="page-63-2"/>*11. Vivado Design Suite User Guide: Embedded Hardware Design* ([UG898](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug898-vivado-embedded-design.pdf))
-- <span id="page-63-1"/>*12. Vivado Design Suite Tutorial: Embedded Hardware Design* ([UG940](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug940-vivado-tutorial-embedded-design.pdf))
-- <span id="page-63-4"/>13. *Vivado Design Suite User Guide: Using the Vivado IDE* ([UG893](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug893-vivado-ide.pdf))
-- <span id="page-63-3"/>*14. Vivado Design Suite Tutorial: Designing IP Subsystems Using IP Integrator* ([UG995](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug995-vivado-ip-subsystems-tutorial.pdf))
-- *15. Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator* ([UG994)](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug994-vivado-ip-subsystems.pdf)
-- <span id="page-63-5"/>*16. Embedded System Tools Reference Manual* ([UG111](http://www.xilinx.com/support/documentation/sw_manuals/xilinx14_6/est_rm.pdf))
-- <span id="page-63-6"/>*17. Vivado Design Suite User Guide: Programming and Debugging* ([UG908](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.1;d=ug908-vivado-programming-debugging.pdf))
+- <span id="page-63-7"/>_8. OS and Libraries Document Collection [(](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.6;d=oslib_rm.pdf)UG643)_
+- <span id="page-63-8"/>_9. Platform Specification Format Reference Manual,_ [(](http://www.xilinx.com/cgi-bin/docs/rdoc?l=en;v=14.6;d=psf_rm.pdf)UG642)
+- _10. Vivado Design Suite User Guide: Release Notes, Installation, and Licensing_ ([UG973)](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;t=vivado+release+notes)
+- <span id="page-63-2"/>_11. Vivado Design Suite User Guide: Embedded Hardware Design_ ([UG898](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug898-vivado-embedded-design.pdf))
+- <span id="page-63-1"/>_12. Vivado Design Suite Tutorial: Embedded Hardware Design_ ([UG940](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug940-vivado-tutorial-embedded-design.pdf))
+- <span id="page-63-4"/>13. _Vivado Design Suite User Guide: Using the Vivado IDE_ ([UG893](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug893-vivado-ide.pdf))
+- <span id="page-63-3"/>_14. Vivado Design Suite Tutorial: Designing IP Subsystems Using IP Integrator_ ([UG995](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug995-vivado-ip-subsystems-tutorial.pdf))
+- _15. Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator_ ([UG994)](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.2;d=ug994-vivado-ip-subsystems.pdf)
+- <span id="page-63-5"/>_16. Embedded System Tools Reference Manual_ ([UG111](http://www.xilinx.com/support/documentation/sw_manuals/xilinx14_6/est_rm.pdf))
+- <span id="page-63-6"/>_17. Vivado Design Suite User Guide: Programming and Debugging_ ([UG908](http://www.xilinx.com/cgi-bin/docs/rdoc?v=2013.1;d=ug908-vivado-programming-debugging.pdf))
 
 # <span id="page-64-0"/>**B.4 Third Party Documentation**
 
 To learn about functional details related to vendor IP cores contained in Zynq-7000 devices or related international interface standards, refer the following documents:
 
-*Note:* ARM documents can be found at <http://infocenter.arm.com/help/index.jsp>
+_Note:_ ARM documents can be found at <http://infocenter.arm.com/help/index.jsp>
 
-- *ARM AMBA Level 2 Cache Controller (L2C-310) Technical Reference Manual* (also called PL310)
-- *ARM AMBA Specification Revision 2.0, 1999 (IHI 0011A)*
-- *ARM Architecture Reference Manual* (Requires registration with ARM)
-- *ARM Cortex-A Series Programmer's Guide*
-- *ARM Cortex-A9 Technical Reference Manual*
+- _ARM AMBA Level 2 Cache Controller (L2C-310) Technical Reference Manual_ (also called PL310)
+- _ARM AMBA Specification Revision 2.0, 1999 (IHI 0011A)_
+- _ARM Architecture Reference Manual_ (Requires registration with ARM)
+- _ARM Cortex-A Series Programmer's Guide_
+- _ARM Cortex-A9 Technical Reference Manual_
 - *ARM Cortex-A9 MPCore Technical Reference Manual (*DDI0407F): Includes descriptions for Accelerator Coherency Port (ACP), CPU private timers and watchdogs (AWDT), Event Bus, General Interrupt Controller (GIC), Global Timer (GTC), Private Timer and Watchdog Timer (AWDT), and Snoop Control Unit (SCU)
-- *ARM Cortex-A9 NEON Media Processing Engine Technical Reference Manual*
-- *• ARM Cortex-A9 Floating-Point Unit Technical Reference Manual*
-- *ARM CoreSight v1.0 Architecture Specification*: Includes descriptions for ATB Bus, and Authentication
-- *ARM CoreSight Program Flow Trace Architecture Specification*
-- *ARM Debug Interface v5.1Architecture Specification*
-- *• ARM Debug Interface v5.1 Architecture Specification Supplement*
-- *ARM CoreSight Components Technical Reference Manual*: *Includes descriptions for Embedded Cross Trigger (ECT), Embedded Trace Buffer (ETB), Instrumentation Trace Macrocell (ITM), Debug Access Port (DAP), and Trace Port Interface Unit (TPIU)*
-- *ARM CoreSight PTM-A9 Technical Reference Manual*
-- *ARM CoreSight Trace Memory Controller Technical Reference Manual*
-- *ARM Generic Interrupt Controller v1.0 Architecture Specification (IHI 0048B)*
-- *ARM Generic Interrupt Controller PL390 Technical Reference Manual (DDI0416B)*
-- *ARM PrimeCell DMA Controller (PL330) Technical Reference Manual*
-- *ARM Application Note 239: Example programs for CoreLink DMA Controller DMA-330*
-- *ARM PrimeCell Static Memory Controller (PL350 series) Technical Reference Manual, Revision r2p1, 12 October 2007 (ARM DDI 0380G)*
-- *BOSCH, CAN Specification Version 2.0 PART A and PART B, 1991*
-- *Cadence, Watchdog Timer (SWDT) Specification*
-- *IEEE 802.3-2008 IEEE Standard for Information technology-Specific requirements Part 3:*
-- *Carrier Sense Multiple Access with Collision Detection (CSMA/CD) Access Method and Physical Layer Specifications, 2008*
-- Intel Corp., *Enhanced Host Controller Interface Specification for Universal Serial Bus*, v1.0, 2002
+- _ARM Cortex-A9 NEON Media Processing Engine Technical Reference Manual_
+- _• ARM Cortex-A9 Floating-Point Unit Technical Reference Manual_
+- _ARM CoreSight v1.0 Architecture Specification_: Includes descriptions for ATB Bus, and Authentication
+- _ARM CoreSight Program Flow Trace Architecture Specification_
+- _ARM Debug Interface v5.1Architecture Specification_
+- _• ARM Debug Interface v5.1 Architecture Specification Supplement_
+- _ARM CoreSight Components Technical Reference Manual_: _Includes descriptions for Embedded Cross Trigger (ECT), Embedded Trace Buffer (ETB), Instrumentation Trace Macrocell (ITM), Debug Access Port (DAP), and Trace Port Interface Unit (TPIU)_
+- _ARM CoreSight PTM-A9 Technical Reference Manual_
+- _ARM CoreSight Trace Memory Controller Technical Reference Manual_
+- _ARM Generic Interrupt Controller v1.0 Architecture Specification (IHI 0048B)_
+- _ARM Generic Interrupt Controller PL390 Technical Reference Manual (DDI0416B)_
+- _ARM PrimeCell DMA Controller (PL330) Technical Reference Manual_
+- _ARM Application Note 239: Example programs for CoreLink DMA Controller DMA-330_
+- _ARM PrimeCell Static Memory Controller (PL350 series) Technical Reference Manual, Revision r2p1, 12 October 2007 (ARM DDI 0380G)_
+- _BOSCH, CAN Specification Version 2.0 PART A and PART B, 1991_
+- _Cadence, Watchdog Timer (SWDT) Specification_
+- _IEEE 802.3-2008 IEEE Standard for Information technology-Specific requirements Part 3:_
+- _Carrier Sense Multiple Access with Collision Detection (CSMA/CD) Access Method and Physical Layer Specifications, 2008_
+- Intel Corp., _Enhanced Host Controller Interface Specification for Universal Serial Bus_, v1.0, 2002
 - ISO 11898 Standard USB Association, USB 2.0 Specification
 - Multimedia Card Association, MMC-System-Specification-v3.31
 - SD Association, Part A2 SD Host Controller Standard Specification Ver2.00 Final 070130

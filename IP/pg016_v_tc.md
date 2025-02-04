@@ -1,6 +1,6 @@
 # **Video Timing Controller v6.1**
 
-# *LogiCORE IP Product Guide*
+# _LogiCORE IP Product Guide_
 
 **PG016 October 4, 2017**
 
@@ -10,67 +10,67 @@
 
 #### **[Chapter](#page-4-0) [1:](#page-4-0) [Overview](#page-4-0)**
 
-| Feature Summary. 7       |  |
-|--------------------------|--|
-| Applications 7           |  |
-| Licensing and Ordering 8 |  |
+| Feature Summary. 7       |     |
+| ------------------------ | --- |
+| Applications 7           |     |
+| Licensing and Ordering 8 |     |
 
 ### **[Chapter](#page-8-0) [2:](#page-8-0) [Product Specification](#page-8-0)**
 
-| Standards 9                           |  |
-|---------------------------------------|--|
-| Performance. 9                        |  |
-| Resource Utilization. 10              |  |
-| Core Interfaces and Register Space 16 |  |
+| Standards 9                           |     |
+| ------------------------------------- | --- |
+| Performance. 9                        |     |
+| Resource Utilization. 10              |     |
+| Core Interfaces and Register Space 16 |     |
 
 #### **[Chapter](#page-43-0) [3:](#page-43-0) [Designing with the Core](#page-43-0)**
 
-| Basic Architecture 44         |  |
-|-------------------------------|--|
-| Control Signals and Timing 45 |  |
-| Use Model 58                  |  |
-| Clocking. 61                  |  |
-| Resets 62                     |  |
-| Protocol Description 63       |  |
+| Basic Architecture 44         |     |
+| ----------------------------- | --- |
+| Control Signals and Timing 45 |     |
+| Use Model 58                  |     |
+| Clocking. 61                  |     |
+| Resets 62                     |     |
+| Protocol Description 63       |     |
 
 #### **[Chapter](#page-63-0) [4:](#page-63-0) [Customizing and Generating the Core](#page-63-0)**
 
-| Vivado Integrated Design Environment (IDE) 64 |  |
-|-----------------------------------------------|--|
-| Graphical User Interface 64                   |  |
-| Output Generation. 72                         |  |
+| Vivado Integrated Design Environment (IDE) 64 |     |
+| --------------------------------------------- | --- |
+| Graphical User Interface 64                   |     |
+| Output Generation. 72                         |     |
 
 ### **[Chapter](#page-72-0) [5:](#page-72-0) [Constraining the Core](#page-72-0)**
 
-| Required Constraints 73 |  |
-|-------------------------|--|
-|                         |  |
+| Required Constraints 73 |     |
+| ----------------------- | --- |
+|                         |     |
 
-| Chapter<br>6:<br>Simulation                                      |  |
-|------------------------------------------------------------------|--|
-| Chapter<br>7:<br>Synthesis and Implementation                    |  |
-| Chapter<br>8:<br>Detailed Example Design                         |  |
-| Chapter<br>9:<br>Test Bench                                      |  |
-| Demonstration Test Bench 77                                      |  |
-| Appendix<br>A:<br>Verification, Compliance, and Interoperability |  |
-| Simulation 79                                                    |  |
-| Hardware Testing. 79                                             |  |
-| Appendix<br>B:<br>Upgrading                                      |  |
-| Migrating to the Vivado Design Suite. 81                         |  |
-| Upgrading in Vivado Design Suite. 81                             |  |
-| Appendix<br>C:<br>Debugging                                      |  |
-| Finding Help on Xilinx.com 83                                    |  |
-| Debug Tools 84                                                   |  |
-| Hardware Debug 85                                                |  |
-| Interface Debug 86                                               |  |
-| Appendix<br>D:<br>Additional Resources                           |  |
-| Xilinx Resources 88                                              |  |
-| Documentation Navigator and Design Hubs 88                       |  |
-| References 89                                                    |  |
-| Revision History 89                                              |  |
-| Notice of Disclaimer. 90                                         |  |
-|                                                                  |  |
-|                                                                  |  |
+| Chapter<br>6:<br>Simulation                                      |     |
+| ---------------------------------------------------------------- | --- |
+| Chapter<br>7:<br>Synthesis and Implementation                    |     |
+| Chapter<br>8:<br>Detailed Example Design                         |     |
+| Chapter<br>9:<br>Test Bench                                      |     |
+| Demonstration Test Bench 77                                      |     |
+| Appendix<br>A:<br>Verification, Compliance, and Interoperability |     |
+| Simulation 79                                                    |     |
+| Hardware Testing. 79                                             |     |
+| Appendix<br>B:<br>Upgrading                                      |     |
+| Migrating to the Vivado Design Suite. 81                         |     |
+| Upgrading in Vivado Design Suite. 81                             |     |
+| Appendix<br>C:<br>Debugging                                      |     |
+| Finding Help on Xilinx.com 83                                    |     |
+| Debug Tools 84                                                   |     |
+| Hardware Debug 85                                                |     |
+| Interface Debug 86                                               |     |
+| Appendix<br>D:<br>Additional Resources                           |     |
+| Xilinx Resources 88                                              |     |
+| Documentation Navigator and Design Hubs 88                       |     |
+| References 89                                                    |     |
+| Revision History 89                                              |     |
+| Notice of Disclaimer. 90                                         |     |
+|                                                                  |     |
+|                                                                  |     |
 
 ## **IP Facts**
 
@@ -93,38 +93,38 @@ The Xilinx LogiCORE™ IP Video Timing Controller core is a general purpose vide
 
 <span id="page-3-0"/>
 
-| LogiCORE IP Facts Table                       |                                                                                |  |  |  |  |  |  |  |  |
-|-----------------------------------------------|--------------------------------------------------------------------------------|--|--|--|--|--|--|--|--|
-| Core Specifics                                |                                                                                |  |  |  |  |  |  |  |  |
-| Supported<br>Device Family(1)                 | UltraScale+™ Families,<br>UltraScale™ Architecture, Zynq®-7000,<br>7 Series    |  |  |  |  |  |  |  |  |
-| Supported User<br>Interfaces                  | AXI4-Lite (2)                                                                  |  |  |  |  |  |  |  |  |
-| Resources<br>See Table 2-1 through Table 2-4. |                                                                                |  |  |  |  |  |  |  |  |
-|                                               | Provided with Core                                                             |  |  |  |  |  |  |  |  |
-| Documentation                                 | Product Guide                                                                  |  |  |  |  |  |  |  |  |
-| Design Files                                  | Encrypted RTL                                                                  |  |  |  |  |  |  |  |  |
-| Example Design                                | Not Provided                                                                   |  |  |  |  |  |  |  |  |
-| Test Bench                                    | Verilog                                                                        |  |  |  |  |  |  |  |  |
-| Constraints File                              | XDC                                                                            |  |  |  |  |  |  |  |  |
-| Simulation<br>Models                          | Encrypted RTL, VHDL or Verilog Structural                                      |  |  |  |  |  |  |  |  |
-| Supported<br>Software<br>Drivers (3)          | Standalone                                                                     |  |  |  |  |  |  |  |  |
-| Tested Design Flows (4)                       |                                                                                |  |  |  |  |  |  |  |  |
-| Design Entry<br>Tools                         | Vivado® Design Suite                                                           |  |  |  |  |  |  |  |  |
-| Simulation                                    | For supported simulators, see the Xilinx Design<br>Tools: Release Notes Guide. |  |  |  |  |  |  |  |  |
+| LogiCORE IP Facts Table                       |                                                                                |     |     |     |     |     |     |     |     |
+| --------------------------------------------- | ------------------------------------------------------------------------------ | --- | --- | --- | --- | --- | --- | --- | --- |
+| Core Specifics                                |                                                                                |     |     |     |     |     |     |     |     |
+| Supported<br>Device Family(1)                 | UltraScale+™ Families,<br>UltraScale™ Architecture, Zynq®-7000,<br>7 Series |     |     |     |     |     |     |     |     |
+| Supported User<br>Interfaces                  | AXI4-Lite (2)                                                                  |     |     |     |     |     |     |     |     |
+| Resources<br>See Table 2-1 through Table 2-4. |                                                                                |     |     |     |     |     |     |     |     |
+|                                               | Provided with Core                                                             |     |     |     |     |     |     |     |     |
+| Documentation                                 | Product Guide                                                                  |     |     |     |     |     |     |     |     |
+| Design Files                                  | Encrypted RTL                                                                  |     |     |     |     |     |     |     |     |
+| Example Design                                | Not Provided                                                                   |     |     |     |     |     |     |     |     |
+| Test Bench                                    | Verilog                                                                        |     |     |     |     |     |     |     |     |
+| Constraints File                              | XDC                                                                            |     |     |     |     |     |     |     |     |
+| Simulation<br>Models                          | Encrypted RTL, VHDL or Verilog Structural                                      |     |     |     |     |     |     |     |     |
+| Supported<br>Software<br>Drivers (3)          | Standalone                                                                     |     |     |     |     |     |     |     |     |
+| Tested Design Flows (4)                       |                                                                                |     |     |     |     |     |     |     |     |
+| Design Entry<br>Tools                         | Vivado® Design Suite                                                          |     |     |     |     |     |     |     |     |
+| Simulation                                    | For supported simulators, see the Xilinx Design<br>Tools: Release Notes Guide. |     |     |     |     |     |     |     |     |
 
 | Synthesis Tools |         | Vivado Synthesis |
-|-----------------|---------|------------------|
+| --------------- | ------- | ---------------- |
 |                 | Support |                  |
 
 Provided by Xilinx at the, Inc.
 
 - <span id="page-3-1"/>1. For a complete listing of supported devices, see the Vivado IP Catalog.
-- <span id="page-3-2"/>2. Refer to the *Video IP: AXI Feature Adoption* section of AXI Reference Guide [\[Ref](#page-88-2) [1\](#page-88-2).
+- <span id="page-3-2"/>2. Refer to the _Video IP: AXI Feature Adoption_ section of AXI Reference Guide [\[Ref](#page-88-2) [1\](#page-88-2).
 - <span id="page-3-3"/>3. Standalone driver details can be found in the SDK directory (<install_directory>/SDK/<release>/data/embeddedsw/doc/ xilinx_drivers.htm). Linux OS and driver support information is available from
 
 the [Xilinx Wiki page](http://wiki.xilinx.com).
 
-- <span id="page-3-4"/>4. For the supported versions of the tools, see the [Xilinx Design](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2017.3;t=vivado+release+notes)  [Tools: Release Notes Guide](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2017.3;t=vivado+release+notes).
-![_page_4_Picture_0](pg016_v_tc/_page_4_Picture_0.jpeg)
+- <span id="page-3-4"/>4. For the supported versions of the tools, see the [Xilinx Design](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2017.3;t=vivado+release+notes) [Tools: Release Notes Guide](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2017.3;t=vivado+release+notes).
+  ![_page_4_Picture_0](pg016_v_tc/_page_4_Picture_0.jpeg)
 
 # <span id="page-4-1"/><span id="page-4-0"/>Overview
 
@@ -136,13 +136,13 @@ The input side of this core automatically detects horizontal and vertical synchr
 
 ![_page_4_Picture_6](pg016_v_tc/_page_4_Picture_6.jpeg)
 
-**IMPORTANT:** *All signals are shown with active high polarity.* 
+**IMPORTANT:** _All signals are shown with active high polarity._
 
 X-Ref Target - Figure 1-1
 
 ![_page_5_Figure_1](pg016_v_tc/_page_5_Figure_1.jpeg)
 
-*Figure 1‐1:* **Example Video Frame and Timing Signals**
+_Figure 1‐1:_ **Example Video Frame and Timing Signals**
 
 <span id="page-5-0"/>A video frame can be completely described in terms of timing by only a few definitions. A video frame comprises active video and blanking periods. The vertical and horizontal synchronization signals describe the video frame timing, which includes active and blanking data. In addition, the frame synchronization signals can be used to synchronize video data from one component to another within a video system. There are additional signals that can also be used to control the video system, such as a signal to differentiate valid chroma samples.
 
@@ -168,11 +168,11 @@ The Video Timing Controller core supports up to 16 frame sync output signals. Th
 
 # <span id="page-7-0"/>**Licensing and Ordering**
 
-This Xilinx LogiCORE IP module is provided at no cost under the terms of the [Xilinx Core](https://www.xilinx.com/cgi-bin/docs/ipdoc?t=core+license)  [License Agreement.](https://www.xilinx.com/cgi-bin/docs/ipdoc?t=core+license) The module is shipped as part of the Vivado Design Suite. For full access to all core functionalities in simulation and in hardware, you must purchase a license for the core. Contact your [local Xilinx sales representative](https://www.xilinx.com/about/contact.html) for information about pricing and availability.
+This Xilinx LogiCORE IP module is provided at no cost under the terms of the [Xilinx Core](https://www.xilinx.com/cgi-bin/docs/ipdoc?t=core+license) [License Agreement.](https://www.xilinx.com/cgi-bin/docs/ipdoc?t=core+license) The module is shipped as part of the Vivado Design Suite. For full access to all core functionalities in simulation and in hardware, you must purchase a license for the core. Contact your [local Xilinx sales representative](https://www.xilinx.com/about/contact.html) for information about pricing and availability.
 
 For more information, visit the Video Timing Controller product web page.
 
-Information about other Xilinx LogiCORE IP modules is available at the [Xilinx Intellectual](https://www.xilinx.com/products/intellectual-property.html)  [Property](https://www.xilinx.com/products/intellectual-property.html) page. For information on pricing and availability of other Xilinx LogiCORE IP modules and tools, contact your [local Xilinx sales representative.](https://www.xilinx.com/about/contact.html)
+Information about other Xilinx LogiCORE IP modules is available at the [Xilinx Intellectual](https://www.xilinx.com/products/intellectual-property.html) [Property](https://www.xilinx.com/products/intellectual-property.html) page. For information on pricing and availability of other Xilinx LogiCORE IP modules and tools, contact your [local Xilinx sales representative.](https://www.xilinx.com/about/contact.html)
 
 ![_page_8_Picture_0](pg016_v_tc/_page_8_Picture_0.jpeg)
 
@@ -180,7 +180,7 @@ Information about other Xilinx LogiCORE IP modules is available at the [Xilinx I
 
 # <span id="page-8-1"/>**Standards**
 
-The Video Timing Controller core is compliant with the AXI4-Lite interconnect standards. Refer to the *Video IP: AXI Feature Adoption* section of the *Vivado AXI Reference Guide* (UG1037) [\[Ref](#page-88-2) [1\](#page-88-2) for additional information.
+The Video Timing Controller core is compliant with the AXI4-Lite interconnect standards. Refer to the _Video IP: AXI Feature Adoption_ section of the _Vivado AXI Reference Guide_ (UG1037) [\[Ref](#page-88-2) [1\](#page-88-2) for additional information.
 
 # <span id="page-8-2"/>**Performance**
 
@@ -210,7 +210,7 @@ For an accurate measure of the usage of primitives, slices, and CLBs for a parti
 The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table](#page-13-1) [2-4](#page-13-1) is a guide to the resource utilization and maximum clock frequency of the Video Timing Controller core for all input/ output width combinations for Virtex-7, Kintex-7, Artix-7, and Zynq-7000 families. UltraScale™ results are expected to be similar to 7 series results. The design was tested using Vivado with default tool options for characterization data.
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs  |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|------|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | ---- |
 | Yes                    | 256              | No                  | Yes                  | No            | Yes          | Yes             | No               | 1350 | 1233 |
 | Yes                    | 256              | No                  | Yes                  | Yes           | No           | Yes             | No               | 1332 | 1168 |
 | Yes                    | 256              | Yes                 | No                   | No            | Yes          | Yes             | No               | 1555 | 1341 |
@@ -232,10 +232,10 @@ The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table]
 | Yes                    | 2048             | Yes                 | No                   | Yes           | No           | Yes             | No               | 1765 | 1490 |
 | Yes                    | 4096             | No                  | Yes                  | No            | Yes          | No              | No               | 1550 | 1428 |
 
-<span id="page-9-2"/><span id="page-9-1"/>*Table 2‐1:* **Virtex-7 FPGA Performance**
+<span id="page-9-2"/><span id="page-9-1"/>_Table 2‐1:_ **Virtex-7 FPGA Performance**
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs  |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|------|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | ---- |
 | Yes                    | 4096             | No                  | Yes                  | No            | Yes          | Yes             | No               | 1578 | 1461 |
 | Yes                    | 4096             | No                  | Yes                  | Yes           | No           | Yes             | No               | 1556 | 1364 |
 | Yes                    | 4096             | Yes                 | No                   | No            | Yes          | Yes             | No               | 1855 | 1613 |
@@ -264,19 +264,19 @@ The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table]
 | No                     | 8192             | No                  | Yes                  | No            | Yes          | Yes             | No               | 126  | 124  |
 | No                     | 8192             | No                  | Yes                  | Yes           | No           | Yes             | No               | 107  | 119  |
 
-*Table 2‐1:* **Virtex-7 FPGA Performance** *(Cont'd)*
+_Table 2‐1:_ **Virtex-7 FPGA Performance** _(Cont'd)_
 
-*Table 2‐2:* **Kintex-7 FPGA and Zynq-7000 Devices with Kintex Based Programmable Logic Performance**
+_Table 2‐2:_ **Kintex-7 FPGA and Zynq-7000 Devices with Kintex Based Programmable Logic Performance**
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs  |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|------|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | ---- |
 | Yes                    | 256              | No                  | Yes                  | No            | Yes          | No              | No               | 1325 | 1208 |
 | Yes                    | 256              | No                  | Yes                  | No            | Yes          | Yes             | No               | 1351 | 1233 |
 | Yes                    | 256              | No                  | Yes                  | Yes           | No           | Yes             | No               | 1334 | 1168 |
 | Yes                    | 256              | Yes                 | No                   | No            | Yes          | Yes             | No               | 1554 | 1341 |
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs  |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|------|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | ---- |
 | Yes                    | 256              | Yes                 | No                   | Yes           | No           | Yes             | No               | 1518 | 1301 |
 | Yes                    | 512              | No                  | Yes                  | No            | Yes          | No              | No               | 1397 | 1263 |
 | Yes                    | 512              | No                  | Yes                  | No            | Yes          | Yes             | No               | 1425 | 1290 |
@@ -312,10 +312,10 @@ The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table]
 | No                     | 1024             | No                  | Yes                  | No            | Yes          | No              | No               | 109  | 87   |
 | No                     | 1024             | No                  | Yes                  | No            | Yes          | Yes             | No               | 128  | 103  |
 
-*Table 2‐2:* **Kintex-7 FPGA and Zynq-7000 Devices with Kintex Based Programmable Logic Performance** *(Cont'd)*
+_Table 2‐2:_ **Kintex-7 FPGA and Zynq-7000 Devices with Kintex Based Programmable Logic Performance** _(Cont'd)_
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|-----|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | --- |
 | No                     | 1024             | No                  | Yes                  | Yes           | No           | Yes             | No               | 116  | 98  |
 | No                     | 2048             | No                  | Yes                  | No            | Yes          | No              | No               | 123  | 92  |
 | No                     | 2048             | No                  | Yes                  | No            | Yes          | Yes             | No               | 138  | 110 |
@@ -327,14 +327,14 @@ The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table]
 | No                     | 8192             | No                  | Yes                  | No            | Yes          | Yes             | No               | 125  | 124 |
 | No                     | 8192             | No                  | Yes                  | Yes           | No           | Yes             | No               | 107  | 119 |
 
-*Table 2‐2:* **Kintex-7 FPGA and Zynq-7000 Devices with Kintex Based Programmable Logic Performance** *(Cont'd)*
+_Table 2‐2:_ **Kintex-7 FPGA and Zynq-7000 Devices with Kintex Based Programmable Logic Performance** _(Cont'd)_
 
 | Table 2‐3:  | Artix-7 FPGA and Zynq-7000 Device with Artix Based Programmable Logic |
-|-------------|-----------------------------------------------------------------------|
+| ----------- | --------------------------------------------------------------------- |
 | Performance |                                                                       |
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs  |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|------|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | ---- |
 | Yes                    | 256              | No                  | Yes                  | No            | Yes          | No              | No               | 1326 | 1208 |
 | Yes                    | 256              | No                  | Yes                  | No            | Yes          | Yes             | No               | 1349 | 1233 |
 | Yes                    | 256              | No                  | Yes                  | Yes           | No           | Yes             | No               | 1334 | 1168 |
@@ -357,7 +357,7 @@ The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table]
 | Yes                    | 2048             | Yes                 | No                   | Yes           | No           | Yes             | No               | 1769 | 1490 |
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs  |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|------|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | ---- |
 | Yes                    | 4096             | No                  | Yes                  | No            | Yes          | No              | No               | 1550 | 1428 |
 | Yes                    | 4096             | No                  | Yes                  | No            | Yes          | Yes             | No               | 1577 | 1461 |
 | Yes                    | 4096             | No                  | Yes                  | Yes           | No           | Yes             | No               | 1557 | 1364 |
@@ -387,22 +387,22 @@ The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table]
 | No                     | 8192             | No                  | Yes                  | No            | Yes          | Yes             | No               | 121  | 124  |
 | No                     | 8192             | No                  | Yes                  | Yes           | No           | Yes             | No               | 104  | 119  |
 
-*Table 2‐3:* **Artix-7 FPGA and Zynq-7000 Device with Artix Based Programmable Logic Performance** *(Cont'd)*
+_Table 2‐3:_ **Artix-7 FPGA and Zynq-7000 Device with Artix Based Programmable Logic Performance** _(Cont'd)_
 
 <span id="page-13-1"/><span id="page-13-0"/>
 
-| Table 2‐4: |  |  | Zynq-7000 Device Performance |
-|------------|--|--|------------------------------|
-|------------|--|--|------------------------------|
+| Table 2‐4:   |     |     | Zynq-7000 Device Performance   |
+| ------------ | --- | --- | ------------------------------ |
+| ------------ | --  | --  | ------------------------------ |
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs  |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|------|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | ---- |
 | Yes                    | 256              | No                  | Yes                  | No            | Yes          | No              | No               | 1327 | 1208 |
 | Yes                    | 256              | No                  | Yes                  | No            | Yes          | Yes             | No               | 1350 | 1233 |
 | Yes                    | 256              | No                  | Yes                  | Yes           | No           | Yes             | No               | 1331 | 1168 |
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs  |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|------|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | ---- |
 | Yes                    | 256              | Yes                 | No                   | No            | Yes          | Yes             | No               | 1563 | 1341 |
 | Yes                    | 256              | Yes                 | No                   | Yes           | No           | Yes             | No               | 1517 | 1301 |
 | Yes                    | 512              | No                  | Yes                  | No            | Yes          | No              | No               | 1396 | 1263 |
@@ -439,10 +439,10 @@ The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table]
 | No                     | 1024             | No                  | Yes                  | No            | Yes          | No              | No               | 108  | 87   |
 | No                     | 1024             | No                  | Yes                  | No            | Yes          | Yes             | No               | 128  | 103  |
 
-*Table 2‐4:* **Zynq-7000 Device Performance** *(Cont'd)*
+_Table 2‐4:_ **Zynq-7000 Device Performance** _(Cont'd)_
 
 | AXI4-Lite<br>Interface | Maximum<br>Lines | Detection<br>Enable | Generation<br>Enable | H/V<br>Blanks | H/V<br>Syncs | Active<br>Video | Active<br>Chroma | LUTs | FFs |
-|------------------------|------------------|---------------------|----------------------|---------------|--------------|-----------------|------------------|------|-----|
+| ---------------------- | ---------------- | ------------------- | -------------------- | ------------- | ------------ | --------------- | ---------------- | ---- | --- |
 | No                     | 1024             | No                  | Yes                  | Yes           | No           | Yes             | No               | 117  | 98  |
 | No                     | 2048             | No                  | Yes                  | No            | Yes          | No              | No               | 123  | 92  |
 | No                     | 2048             | No                  | Yes                  | No            | Yes          | Yes             | No               | 134  | 110 |
@@ -454,7 +454,7 @@ The information presented in [Table](#page-9-2) [2-1](#page-9-2) through [Table]
 | No                     | 8192             | No                  | Yes                  | No            | Yes          | Yes             | No               | 123  | 124 |
 | No                     | 8192             | No                  | Yes                  | Yes           | No           | Yes             | No               | 104  | 119 |
 
-*Table 2‐4:* **Zynq-7000 Device Performance** *(Cont'd)*
+_Table 2‐4:_ **Zynq-7000 Device Performance** _(Cont'd)_
 
 ## <span id="page-15-0"/>**Core Interfaces and Register Space**
 
@@ -468,7 +468,7 @@ X-Ref Target - Figure 2-1
 
 ![_page_16_Figure_2](pg016_v_tc/_page_16_Figure_2.jpeg)
 
-*Figure 2‐1:* **TC Core Top-Level Signaling Interface**
+_Figure 2‐1:_ **TC Core Top-Level Signaling Interface**
 
 #### <span id="page-16-0"/>**Core Interfaces**
 
@@ -480,48 +480,48 @@ Video systems commonly use an integrated processor system to dynamically control
 
 The signals not included in the AXI4-Lite interface are specified in [Table](#page-17-0) [2-5.](#page-17-0)
 
-#### <span id="page-17-0"/>*Table 2‐5:* **Common Port Descriptions**
+#### <span id="page-17-0"/>_Table 2‐5:_ **Common Port Descriptions**
 
-| Name        | Direction | Width | Description                                                                                                                                                                                                                                                                                                                                                             |  |
-|-------------|-----------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|
-| clk         | In        | 1     | Video Core Clock                                                                                                                                                                                                                                                                                                                                                        |  |
-| clken       | In        | 1     | Video Core Active High Clock Enable                                                                                                                                                                                                                                                                                                                                     |  |
-| det_clken   | In        | 1     | Video Timing Detection Core Active High Clock Enable                                                                                                                                                                                                                                                                                                                    |  |
-| gen_clken   | In        | 1     | Video Timing Generator Core Active High Clock Enable                                                                                                                                                                                                                                                                                                                    |  |
-| resetn      | In        | 1     | Video Core Active Low Synchronous Reset                                                                                                                                                                                                                                                                                                                                 |  |
-| irq         | Output    | 1     | Interrupt request output, active high edge                                                                                                                                                                                                                                                                                                                              |  |
-| intc_if     | Output    | 32    | OPTIONAL EXTERNAL INTERRUPT CONTROLLER INTERFACE<br>Available when the "Include INTC Interface" or C_HAS_INTC_IF has<br>been selected.<br>Bits [31:8] are the same as the bits [31:8] in the status register<br>(0x0004).<br>Bits [5:0] are the same as bits [21:16] of the error register (0x0008).<br>Bits [7:6] are reserved and are always 0.                       |  |
-|             |           |       | Detector Interface (Video Timing Input Interface)                                                                                                                                                                                                                                                                                                                       |  |
-| field_id_in | Input     | 1     | INPUT FIELD ID<br>Used to set the field_id polarity in the Detector Polarity Register<br>(Address Offset 0x002C).<br>Optional. Only valid when interlace support and field id are enabled.                                                                                                                                                                              |  |
-| hsync_in    | Input     | 1     | INPUT HORIZONTAL SYNCHRONIZATION<br>Used to set the DETECTOR HSYNC register.<br>Polarity is auto-detected.<br>Optional. Either horizontal blank or horizontal synchronization<br>signal inputs must be present. Both do not have to be present.<br>If the hsync_in input is not connected, then the "Horizontal Sync<br>Detection" option must be deselected.           |  |
-| hblank_in   | Input     | 1     | INPUT HORIZONTAL BLANK<br>Used to set the DETECTOR HSIZE register.<br>Polarity is auto-detected.<br>Optional. Either horizontal blank or horizontal synchronization<br>signal inputs must be present. Both do not have to be present.<br>If the hblank_in input is not connected, then the "Horizontal Blank<br>Detection" option must be deselected.                   |  |
-| vsync_in    | Input     | 1     | INPUT VERTICAL SYNCHRONIZATION<br>Used to set the DETECTOR F0_VSYNC_V and the F0_VSYNC_H<br>registers.<br>Polarity is auto-detected.<br>Optional. One of the following inputs must be present: active video,<br>vertical blank or vertical synchronization.<br>If the vsync_in input is not connected, then the "Vertical Sync<br>Detection" option must be deselected. |  |
+| Name        | Direction | Width | Description                                                                                                                                                                                                                                                                                                                                                             |     |
+| ----------- | --------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| clk         | In        | 1     | Video Core Clock                                                                                                                                                                                                                                                                                                                                                        |     |
+| clken       | In        | 1     | Video Core Active High Clock Enable                                                                                                                                                                                                                                                                                                                                     |     |
+| det_clken   | In        | 1     | Video Timing Detection Core Active High Clock Enable                                                                                                                                                                                                                                                                                                                    |     |
+| gen_clken   | In        | 1     | Video Timing Generator Core Active High Clock Enable                                                                                                                                                                                                                                                                                                                    |     |
+| resetn      | In        | 1     | Video Core Active Low Synchronous Reset                                                                                                                                                                                                                                                                                                                                 |     |
+| irq         | Output    | 1     | Interrupt request output, active high edge                                                                                                                                                                                                                                                                                                                              |     |
+| intc_if     | Output    | 32    | OPTIONAL EXTERNAL INTERRUPT CONTROLLER INTERFACE<br>Available when the "Include INTC Interface" or C_HAS_INTC_IF has<br>been selected.<br>Bits [31:8] are the same as the bits [31:8] in the status register<br>(0x0004).<br>Bits [5:0] are the same as bits [21:16] of the error register (0x0008).<br>Bits [7:6] are reserved and are always 0.                       |     |
+|             |           |       | Detector Interface (Video Timing Input Interface)                                                                                                                                                                                                                                                                                                                       |     |
+| field_id_in | Input     | 1     | INPUT FIELD ID<br>Used to set the field_id polarity in the Detector Polarity Register<br>(Address Offset 0x002C).<br>Optional. Only valid when interlace support and field id are enabled.                                                                                                                                                                              |     |
+| hsync_in    | Input     | 1     | INPUT HORIZONTAL SYNCHRONIZATION<br>Used to set the DETECTOR HSYNC register.<br>Polarity is auto-detected.<br>Optional. Either horizontal blank or horizontal synchronization<br>signal inputs must be present. Both do not have to be present.<br>If the hsync_in input is not connected, then the "Horizontal Sync<br>Detection" option must be deselected.           |     |
+| hblank_in   | Input     | 1     | INPUT HORIZONTAL BLANK<br>Used to set the DETECTOR HSIZE register.<br>Polarity is auto-detected.<br>Optional. Either horizontal blank or horizontal synchronization<br>signal inputs must be present. Both do not have to be present.<br>If the hblank_in input is not connected, then the "Horizontal Blank<br>Detection" option must be deselected.                   |     |
+| vsync_in    | Input     | 1     | INPUT VERTICAL SYNCHRONIZATION<br>Used to set the DETECTOR F0_VSYNC_V and the F0_VSYNC_H<br>registers.<br>Polarity is auto-detected.<br>Optional. One of the following inputs must be present: active video,<br>vertical blank or vertical synchronization.<br>If the vsync_in input is not connected, then the "Vertical Sync<br>Detection" option must be deselected. |     |
 
-*Table 2‐5:* **Common Port Descriptions** *(Cont'd)*
+_Table 2‐5:_ **Common Port Descriptions** _(Cont'd)_
 
-| Name             | Direction                                           | Width | Description                                                                                                                                                                                                                                                                                                                                              |  |  |  |  |
-|------------------|-----------------------------------------------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|--|
-| vblank_in        | Input                                               | 1     | INPUT VERTICAL BLANK<br>Used to set the DETECTOR_VSIZE and the F0_VBLANK_H registers.<br>Polarity is auto-detected.<br>Optional. One of the following inputs must be present: active video,<br>vertical blank or vertical synchronization.<br>If the vblank_in input is not connected, then the "Vertical Blank<br>Detection" option must be deselected. |  |  |  |  |
-| active_video_in  | Input                                               | 1     | INPUT ACTIVE VIDEO<br>Used to set the DETECTOR ACTIVE_SIZE register.<br>Polarity is auto-detected.<br>Optional. One of the following inputs must be present: active video,<br>vertical blank or vertical synchronization.<br>If the active_video_in input is not connected, then the "Active Video<br>Detection" option must be deselected.              |  |  |  |  |
-| active_chroma_in | Input                                               | 1     | INPUT ACTIVE CHROMA<br>Used to set the VIDEO_FORMAT and the CHROMA_PARITY bits in the<br>Detector Encoding Register.<br>Polarity is auto-detected.<br>Optional.<br>If the active_chroma_in input is not connected, then the "Active<br>Chroma Detection" option must be deselected.                                                                      |  |  |  |  |
-|                  | Generator Interface (Video Timing Output Interface) |       |                                                                                                                                                                                                                                                                                                                                                          |  |  |  |  |
-| field_id_out     | Output                                              | 1     | OUTPUT FIELD ID<br>Generated field id signal. Polarity configured by the Generator<br>Polarity Register (Address Offset 0x006C)<br>Optional. Only enabled when interlaced support and field id<br>generation is enabled.                                                                                                                                 |  |  |  |  |
-| hsync_out        | Output                                              | 1     | OUTPUT HORIZONTAL SYNCHRONIZATION<br>Generated horizontal synchronization signal. Polarity configured by<br>the control register. Asserted active during the cycle set by the<br>HSYNC_START bits and deasserted during the cycle set by the<br>HSYNC_END bits in the GENERATOR HSYNC register.                                                          |  |  |  |  |
-| hblank_out       | Output                                              | 1     | OUTPUT HORIZONTAL BLANK<br>Generated horizontal blank signal. Polarity configured by the control<br>register. Asserted active during the cycle set by ACTIVE_HSIZE and<br>deasserted during the cycle set by the FRAME_HSIZE bits in the<br>GENERATOR HSIZE register.                                                                                    |  |  |  |  |
-| vsync_out        | Output                                              | 1     | OUTPUT VERTICAL SYNCHRONIZATION<br>Generated vertical synchronization signal. Polarity configured by the<br>control register. Asserted active during the line set by the<br>F#_VSYNC_VSTART bits and deasserted during the line set by the<br>F#_VSYNC_VEND bits in the GENERATOR F#_VSYNC_V registers.                                                  |  |  |  |  |
+| Name             | Direction                                           | Width | Description                                                                                                                                                                                                                                                                                                                                              |     |     |     |     |
+| ---------------- | --------------------------------------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- |
+| vblank_in        | Input                                               | 1     | INPUT VERTICAL BLANK<br>Used to set the DETECTOR_VSIZE and the F0_VBLANK_H registers.<br>Polarity is auto-detected.<br>Optional. One of the following inputs must be present: active video,<br>vertical blank or vertical synchronization.<br>If the vblank_in input is not connected, then the "Vertical Blank<br>Detection" option must be deselected. |     |     |     |     |
+| active_video_in  | Input                                               | 1     | INPUT ACTIVE VIDEO<br>Used to set the DETECTOR ACTIVE_SIZE register.<br>Polarity is auto-detected.<br>Optional. One of the following inputs must be present: active video,<br>vertical blank or vertical synchronization.<br>If the active_video_in input is not connected, then the "Active Video<br>Detection" option must be deselected.              |     |     |     |     |
+| active_chroma_in | Input                                               | 1     | INPUT ACTIVE CHROMA<br>Used to set the VIDEO_FORMAT and the CHROMA_PARITY bits in the<br>Detector Encoding Register.<br>Polarity is auto-detected.<br>Optional.<br>If the active_chroma_in input is not connected, then the "Active<br>Chroma Detection" option must be deselected.                                                                      |     |     |     |     |
+|                  | Generator Interface (Video Timing Output Interface) |       |                                                                                                                                                                                                                                                                                                                                                          |     |     |     |     |
+| field_id_out     | Output                                              | 1     | OUTPUT FIELD ID<br>Generated field id signal. Polarity configured by the Generator<br>Polarity Register (Address Offset 0x006C)<br>Optional. Only enabled when interlaced support and field id<br>generation is enabled.                                                                                                                                 |     |     |     |     |
+| hsync_out        | Output                                              | 1     | OUTPUT HORIZONTAL SYNCHRONIZATION<br>Generated horizontal synchronization signal. Polarity configured by<br>the control register. Asserted active during the cycle set by the<br>HSYNC_START bits and deasserted during the cycle set by the<br>HSYNC_END bits in the GENERATOR HSYNC register.                                                          |     |     |     |     |
+| hblank_out       | Output                                              | 1     | OUTPUT HORIZONTAL BLANK<br>Generated horizontal blank signal. Polarity configured by the control<br>register. Asserted active during the cycle set by ACTIVE_HSIZE and<br>deasserted during the cycle set by the FRAME_HSIZE bits in the<br>GENERATOR HSIZE register.                                                                                    |     |     |     |     |
+| vsync_out        | Output                                              | 1     | OUTPUT VERTICAL SYNCHRONIZATION<br>Generated vertical synchronization signal. Polarity configured by the<br>control register. Asserted active during the line set by the<br>F#\_VSYNC_VSTART bits and deasserted during the line set by the<br>F#\_VSYNC_VEND bits in the GENERATOR F#\_VSYNC_V registers.                                               |     |     |     |     |
 
-| Table 2‐5: | Common Port Descriptions (Cont'd) |
-|------------|-----------------------------------|
-|------------|-----------------------------------|
+| Table 2‐5:   | Common Port Descriptions (Cont'd)   |
+| ------------ | ----------------------------------- |
+| ------------ | ----------------------------------- |
 
-| Name                            | Direction | Width                     | Description                                                                                                                                                                                                                                                                                                                           |  |  |
-|---------------------------------|-----------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|
-| vblank_out                      | Output    | 1                         | OUTPUT VERTICAL BLANK<br>Generated vertical blank signal. Polarity configured by the control<br>register. Asserted active during the line set by the ACTIVE_VSIZE bits<br>and deasserted during the line set by the GENERATOR VSIZE<br>register.                                                                                      |  |  |
-| active_video_out                | Output    | 1                         | OUTPUT ACTIVE VIDEO<br>Generated active video signal. Polarity configured by the control<br>register. Active for non blanking lines. Asserted active during the<br>first cycle of the field/frame and deasserted during the cycle set by<br>the GENERATOR ACTIVE_SIZE register                                                        |  |  |
-| active_chroma_out               | Output    | 1                         | OUTPUT ACTIVE CHROMA<br>Generated active chroma signal. Denotes which lines contain valid<br>chroma samples (used for YUV 4:2:0). Polarity configured by the<br>GENERATOR POLARITY register. Active for non-blanking lines<br>configured y the VIDEO_FORMAT and the CHROMA_PARITY bits in<br>the GENERATOR Encoding Register.         |  |  |
-| Frame Synchronization Interface |           |                           |                                                                                                                                                                                                                                                                                                                                       |  |  |
-| fsync_out                       | Output    | [Frame<br>Syncs -<br>1:0] | FRAME SYNCHRONIZATION OUTPUT<br>Each Frame Synchronization bit toggles for only one clock cycle<br>during each frame. The number of bits is configured with the Frame<br>Syncs GUI parameter.<br>Each bit is independently configured for horizontal and vertical<br>clock cycle position with the Frame Sync 0-15 Config registers). |  |  |
-| fsync_in<br>Input               |           | 1                         | FRAME SYNCHRONIZATION INPUT<br>This is a one clock cycle pulse (active high) input. The video timing<br>generator will be synchronized to the input if used.                                                                                                                                                                          |  |  |
+| Name                            | Direction | Width                     | Description                                                                                                                                                                                                                                                                                                                           |     |     |
+| ------------------------------- | --------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+| vblank_out                      | Output    | 1                         | OUTPUT VERTICAL BLANK<br>Generated vertical blank signal. Polarity configured by the control<br>register. Asserted active during the line set by the ACTIVE_VSIZE bits<br>and deasserted during the line set by the GENERATOR VSIZE<br>register.                                                                                      |     |     |
+| active_video_out                | Output    | 1                         | OUTPUT ACTIVE VIDEO<br>Generated active video signal. Polarity configured by the control<br>register. Active for non blanking lines. Asserted active during the<br>first cycle of the field/frame and deasserted during the cycle set by<br>the GENERATOR ACTIVE_SIZE register                                                        |     |     |
+| active_chroma_out               | Output    | 1                         | OUTPUT ACTIVE CHROMA<br>Generated active chroma signal. Denotes which lines contain valid<br>chroma samples (used for YUV 4:2:0). Polarity configured by the<br>GENERATOR POLARITY register. Active for non-blanking lines<br>configured y the VIDEO_FORMAT and the CHROMA_PARITY bits in<br>the GENERATOR Encoding Register.         |     |     |
+| Frame Synchronization Interface |           |                           |                                                                                                                                                                                                                                                                                                                                       |     |     |
+| fsync_out                       | Output    | [Frame<br>Syncs -<br>1:0] | FRAME SYNCHRONIZATION OUTPUT<br>Each Frame Synchronization bit toggles for only one clock cycle<br>during each frame. The number of bits is configured with the Frame<br>Syncs GUI parameter.<br>Each bit is independently configured for horizontal and vertical<br>clock cycle position with the Frame Sync 0-15 Config registers). |     |     |
+| fsync_in<br>Input               |           | 1                         | FRAME SYNCHRONIZATION INPUT<br>This is a one clock cycle pulse (active high) input. The video timing<br>generator will be synchronized to the input if used.                                                                                                                                                                          |     |     |
 
 #### **Notes:**
 
@@ -547,7 +547,7 @@ The det_clken pin is an Active-High, synchronous clock-enable pertaining to the 
 
 ![_page_20_Figure_5](pg016_v_tc/_page_20_Figure_5.jpeg)
 
-*Figure 2‐2:* **Detector Internal Clock Enable Logic**
+_Figure 2‐2:_ **Detector Internal Clock Enable Logic**
 
 #### <span id="page-20-1"/>**The gen_clken Pin**
 
@@ -555,7 +555,7 @@ The gen_clken pin is an Active-High, synchronous clock-enable pertaining to the 
 
 ![_page_20_Figure_9](pg016_v_tc/_page_20_Figure_9.jpeg)
 
-*Figure 2‐3:* **Generator Internal Clock Enable Logic**
+_Figure 2‐3:_ **Generator Internal Clock Enable Logic**
 
 X-Ref Target - Figure 2-4
 
@@ -569,50 +569,50 @@ The fsync_in pin is an Active-High input. The video timing generator is synchron
 
 ![_page_21_Figure_6](pg016_v_tc/_page_21_Figure_6.jpeg)
 
-*Figure 2‐4:* **Video Timing Controller Internal fsync Logic**
+_Figure 2‐4:_ **Video Timing Controller Internal fsync Logic**
 
 #### <span id="page-21-0"/>**AXI4-Lite Interface**
 
 The AXI4-Lite interface creates a core that can be easily added to an Vivado Project as a processor peripheral. This section describes the I/O signals associated with the Video Timing Controller AXI4-Lite interface.
 
-| Pin Name                             | Dir | Width | Description                        |  |  |  |
-|--------------------------------------|-----|-------|------------------------------------|--|--|--|
-| AXI Write Address Channel Signals(1) |     |       |                                    |  |  |  |
-| s_axi_aclk                           | I   | 1     | AXI4-Lite Clock                    |  |  |  |
-| s_axi_aclken                         | I   | 1     | AXI4-Lite Active High Clock Enable |  |  |  |
+| Pin Name                             | Dir | Width | Description                        |     |     |     |
+| ------------------------------------ | --- | ----- | ---------------------------------- | --- | --- | --- |
+| AXI Write Address Channel Signals(1) |     |       |                                    |     |     |     |
+| s_axi_aclk                           | I   | 1     | AXI4-Lite Clock                    |     |     |     |
+| s_axi_aclken                         | I   | 1     | AXI4-Lite Active High Clock Enable |     |     |     |
 
-#### *Table 2‐6:* **AXI4-Lite Signals**
+#### _Table 2‐6:_ **AXI4-Lite Signals**
 
-#### *Table 2‐6:* **AXI4-Lite Signals** *(Cont'd)*
+#### _Table 2‐6:_ **AXI4-Lite Signals** _(Cont'd)_
 
-| s_axi_aresetn                       | I | 1                          | AXI4-Lite Active Low Synchronous Reset                                                                                                                                                                                      |  |  |
-|-------------------------------------|---|----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|
-| s_axi_awaddr                        | I | [(c_s_axi_addr_width-1):0] | AXI4-Lite Write Address Bus. The write address bus gives<br>the address of the write transaction.                                                                                                                           |  |  |
-| s_axi_awvalid                       | I | 1                          | AXI4-Lite Write Address Channel Write Address Valid. This<br>signal indicates that valid write address is available.<br>1 = Write address is valid.<br>0 = Write address is not valid.                                      |  |  |
-| s_axi_awready                       | O | 1                          | AXI4-Lite Write Address Channel Write Address Ready.<br>Indicates core is ready to accept the write address.<br>1 = Ready to accept address.<br>0 = Not ready to accept address.                                            |  |  |
-|                                     |   |                            | AXI Write Data Channel Signals(1)                                                                                                                                                                                           |  |  |
-| s_axi_wdata                         | I | [(c_s_axi_data_width-1):0] | AXI4-Lite Write Data Bus.                                                                                                                                                                                                   |  |  |
-| s_axi_wstrb                         | I | [c_s_axi_data_width/8-1:0] | AXI4-Lite Write Strobes. This signal indicates which byte<br>lanes to update in memory.                                                                                                                                     |  |  |
-| s_axi_wvalid                        | I | 1                          | AXI4-Lite Write Data Channel Write Data Valid. This signal<br>indicates that valid write data and strobes are available.<br>1 = Write data/strobes are valid.<br>0 = Write data/strobes are not valid.                      |  |  |
-| s_axi_wready                        | O | 1                          | AXI4-Lite Write Data Channel Write Data Ready. Indicates<br>core is ready to accept the write data.<br>1 = Ready to accept data.<br>0 = Not ready to accept data.                                                           |  |  |
-| s_axi_wready                        | O | 1                          | AXI4-Lite Write Data Channel Write Data Ready. Indicates<br>core is ready to accept the write data.<br>1 = Ready to accept data.<br>0 = Not ready to accept data.                                                           |  |  |
-|                                     |   |                            | AXI Write Response Channel Signals(1)                                                                                                                                                                                       |  |  |
-| s_axi_bresp(2)                      | O | [1:0]                      | AXI4-Lite Write Response Channel. Indicates results of the<br>write transfer.<br>00b = OKAY - Normal access has been successful.<br>01b = EXOKAY - Not supported.<br>10b = SLVERR - Error.<br>11b = DECERR - Not supported. |  |  |
-| s_axi_bvalid                        | O | 1                          | AXI4-Lite Write Response Channel Response Valid.<br>Indicates response is valid.<br>1 = Response is valid.<br>0 = Response is not valid.                                                                                    |  |  |
-| s_axi_bready                        | I | 1                          | AXI4-Lite Write Response Channel Ready. Indicates Master<br>is ready to receive response.<br>1 = Ready to receive response.<br>0 = Not ready to receive response.                                                           |  |  |
-| AXI Read Address Channel Signals(1) |   |                            |                                                                                                                                                                                                                             |  |  |
+| s_axi_aresetn                       | I   | 1                          | AXI4-Lite Active Low Synchronous Reset                                                                                                                                                                                      |     |     |
+| ----------------------------------- | --- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+| s_axi_awaddr                        | I   | [(c_s_axi_addr_width-1):0] | AXI4-Lite Write Address Bus. The write address bus gives<br>the address of the write transaction.                                                                                                                           |     |     |
+| s_axi_awvalid                       | I   | 1                          | AXI4-Lite Write Address Channel Write Address Valid. This<br>signal indicates that valid write address is available.<br>1 = Write address is valid.<br>0 = Write address is not valid.                                      |     |     |
+| s_axi_awready                       | O   | 1                          | AXI4-Lite Write Address Channel Write Address Ready.<br>Indicates core is ready to accept the write address.<br>1 = Ready to accept address.<br>0 = Not ready to accept address.                                            |     |     |
+|                                     |     |                            | AXI Write Data Channel Signals(1)                                                                                                                                                                                           |     |     |
+| s_axi_wdata                         | I   | [(c_s_axi_data_width-1):0] | AXI4-Lite Write Data Bus.                                                                                                                                                                                                   |     |     |
+| s_axi_wstrb                         | I   | [c_s_axi_data_width/8-1:0] | AXI4-Lite Write Strobes. This signal indicates which byte<br>lanes to update in memory.                                                                                                                                     |     |     |
+| s_axi_wvalid                        | I   | 1                          | AXI4-Lite Write Data Channel Write Data Valid. This signal<br>indicates that valid write data and strobes are available.<br>1 = Write data/strobes are valid.<br>0 = Write data/strobes are not valid.                      |     |     |
+| s_axi_wready                        | O   | 1                          | AXI4-Lite Write Data Channel Write Data Ready. Indicates<br>core is ready to accept the write data.<br>1 = Ready to accept data.<br>0 = Not ready to accept data.                                                           |     |     |
+| s_axi_wready                        | O   | 1                          | AXI4-Lite Write Data Channel Write Data Ready. Indicates<br>core is ready to accept the write data.<br>1 = Ready to accept data.<br>0 = Not ready to accept data.                                                           |     |     |
+|                                     |     |                            | AXI Write Response Channel Signals(1)                                                                                                                                                                                       |     |     |
+| s_axi_bresp(2)                      | O   | [1:0]                      | AXI4-Lite Write Response Channel. Indicates results of the<br>write transfer.<br>00b = OKAY - Normal access has been successful.<br>01b = EXOKAY - Not supported.<br>10b = SLVERR - Error.<br>11b = DECERR - Not supported. |     |     |
+| s_axi_bvalid                        | O   | 1                          | AXI4-Lite Write Response Channel Response Valid.<br>Indicates response is valid.<br>1 = Response is valid.<br>0 = Response is not valid.                                                                                    |     |     |
+| s_axi_bready                        | I   | 1                          | AXI4-Lite Write Response Channel Ready. Indicates Master<br>is ready to receive response.<br>1 = Ready to receive response.<br>0 = Not ready to receive response.                                                           |     |     |
+| AXI Read Address Channel Signals(1) |     |                            |                                                                                                                                                                                                                             |     |     |
 
-#### *Table 2‐6:* **AXI4-Lite Signals** *(Cont'd)*
+#### _Table 2‐6:_ **AXI4-Lite Signals** _(Cont'd)_
 
-| s_axi_araddr                     | I | [(C_S_AXI_ADDR_WIDTH-1):0<br>] | AXI4-Lite Read Address Bus. The read address bus gives the<br>address of a read transaction.                                                                                                                                       |  |  |
-|----------------------------------|---|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|
-| s_axi_arvalid                    | I | 1                              | AXI4-Lite Read Address Channel Read Address Valid.<br>1 = Read address is valid.<br>0 = Read address is not valid.                                                                                                                 |  |  |
-| s_axi_arready                    | O | 1                              | AXI4-Lite Read Address Channel Read Address Ready.<br>Indicates core is ready to accept the read address.<br>1 = Ready to accept address.<br>0 = Not ready to accept address.                                                      |  |  |
-| AXI Read Data Channel Signals(1) |   |                                |                                                                                                                                                                                                                                    |  |  |
-| s_axi_rdata                      | O | [(C_S_AXI_DATA_WIDTH-1):0]     | AXI4-Lite Read Data Bus.                                                                                                                                                                                                           |  |  |
-| s_axi_rresp(2)                   | O | [1:0]                          | AXI4-Lite Read Response Channel Response. Indicates<br>results of the read transfer.<br>00b = OKAY - Normal access has been successful.<br>01b = EXOKAY - Not supported.<br>10b = SLVERR - Error.<br>11b = DECERR - Not supported. |  |  |
-| s_axi_rvalid                     | O | 1                              | AXI4-Lite Read Data Channel Read Data Valid. This signal<br>indicates that the required read data is available and the<br>read transfer can complete.<br>1 = Read data is valid.<br>0 = Read data is not valid.                    |  |  |
-| s_axi_rready                     | I | 1                              | AXI4-Lite Read Data Channel Read Data Ready. Indicates<br>master is ready to accept the read data.<br>1 = Ready to accept data.<br>0 = Not ready to accept data.                                                                   |  |  |
+| s_axi_araddr                     | I   | [(C_S_AXI_ADDR_WIDTH-1):0<br>] | AXI4-Lite Read Address Bus. The read address bus gives the<br>address of a read transaction.                                                                                                                                       |     |     |
+| -------------------------------- | --- | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+| s_axi_arvalid                    | I   | 1                              | AXI4-Lite Read Address Channel Read Address Valid.<br>1 = Read address is valid.<br>0 = Read address is not valid.                                                                                                                 |     |     |
+| s_axi_arready                    | O   | 1                              | AXI4-Lite Read Address Channel Read Address Ready.<br>Indicates core is ready to accept the read address.<br>1 = Ready to accept address.<br>0 = Not ready to accept address.                                                      |     |     |
+| AXI Read Data Channel Signals(1) |     |                                |                                                                                                                                                                                                                                    |     |     |
+| s_axi_rdata                      | O   | [(C_S_AXI_DATA_WIDTH-1):0]     | AXI4-Lite Read Data Bus.                                                                                                                                                                                                           |     |     |
+| s_axi_rresp(2)                   | O   | [1:0]                          | AXI4-Lite Read Response Channel Response. Indicates<br>results of the read transfer.<br>00b = OKAY - Normal access has been successful.<br>01b = EXOKAY - Not supported.<br>10b = SLVERR - Error.<br>11b = DECERR - Not supported. |     |     |
+| s_axi_rvalid                     | O   | 1                              | AXI4-Lite Read Data Channel Read Data Valid. This signal<br>indicates that the required read data is available and the<br>read transfer can complete.<br>1 = Read data is valid.<br>0 = Read data is not valid.                    |     |     |
+| s_axi_rready                     | I   | 1                              | AXI4-Lite Read Data Channel Read Data Ready. Indicates<br>master is ready to accept the read data.<br>1 = Ready to accept data.<br>0 = Not ready to accept data.                                                                   |     |     |
 
 1. The function and timing of these signals are defined in the AMBA AXI Protocol Version: 2.0 Specification.
 
@@ -623,16 +623,16 @@ The AXI4-Lite interface creates a core that can be easily added to an Vivado Pro
 <span id="page-23-0"/>The AXI4-Lite Interface provides a memory mapped interface for all programmable registers within the core. All registers default to the values specified in Page 2 of the core GUI. All other bits default to 0x00000000 on Power-on/Reset unless otherwise noted.
 
 | Address<br>Offset | Name                   | Access<br>Type | Double<br>Buffered | Default<br>Value | Description                                                      |
-|-------------------|------------------------|----------------|--------------------|------------------|------------------------------------------------------------------|
+| ----------------- | ---------------------- | -------------- | ------------------ | ---------------- | ---------------------------------------------------------------- |
 | 0x0000            | CONTROL<br>(XVTC_CTL)  | R/W            | Yes                | 0                | General Control                                                  |
 | 0x0004            | STATUS<br>(XVTC_STATS) | R/W            | No                 | 0                | Core/Interrupt Status<br>All Status bits are<br>write-1-to-clear |
 
-*Table 2‐7:* **AXI4-Lite Address Map**
+_Table 2‐7:_ **AXI4-Lite Address Map**
 
-*Table 2‐7:* **AXI4-Lite Address Map** *(Cont'd)*
+_Table 2‐7:_ **AXI4-Lite Address Map** _(Cont'd)_
 
 | Address<br>Offset | Name                                         | Access<br>Type | Double<br>Buffered | Default<br>Value | Description                                                                       |
-|-------------------|----------------------------------------------|----------------|--------------------|------------------|-----------------------------------------------------------------------------------|
+| ----------------- | -------------------------------------------- | -------------- | ------------------ | ---------------- | --------------------------------------------------------------------------------- |
 | 0x0008            | ERROR<br>(XVTC_ERROR)                        | R/W            | No                 | 0                | Additional Status & Error<br>Conditions<br>All Error bits are<br>write-1-to-clear |
 | 0x000C            | IRQ_ENABLE<br>(XVTC_IER)                     | R/W            | No                 | 0                | Interrupt Enable/Clear                                                            |
 | 0x0010            | VERSION<br>(XVTC_VER)                        | R              | N/A                | 0x06010001       | Core Hardware Version                                                             |
@@ -651,10 +651,10 @@ The AXI4-Lite interface creates a core that can be easily added to an Vivado Pro
 | 0x0048            | DETECTOR<br>F1_VBLANK_H<br>(XVTC_DVBHOFF_F1) | R              | N/A                | 0                | Start and end cycle index of<br>VBlank for field 1.                               |
 | 0x004C            | DETECTOR<br>F1_VSYNC_V<br>(XVTC_DVSYNC_F1)   | R              | N/A                | 0                | Start and end line index of<br>VSync for field 1.                                 |
 
-*Table 2‐7:* **AXI4-Lite Address Map** *(Cont'd)*
+_Table 2‐7:_ **AXI4-Lite Address Map** _(Cont'd)_
 
 | Address<br>Offset | Name                                          | Access<br>Type | Double<br>Buffered | Default<br>Value     | Description                                              |
-|-------------------|-----------------------------------------------|----------------|--------------------|----------------------|----------------------------------------------------------|
+| ----------------- | --------------------------------------------- | -------------- | ------------------ | -------------------- | -------------------------------------------------------- |
 | 0x0050            | DETECTOR<br>F1_VSYNC_H<br>(XVTC_DVSHOFF_F1)   | R              | N/A                | 0                    | Start and end cycle index of<br>VSync for field 1.       |
 | 0x0060            | GENERATOR<br>ACTIVE_SIZE<br>(XVTC_GASIZE)     | R/W            | Yes                | Specified via<br>GUI | Horizontal and Vertical Frame<br>Size (without blanking) |
 | 0x0064            | GENERATOR<br>TIMING_STATUS<br>(XVTC_GTSTAT)   | R              | No                 | Specified via<br>GUI | Timing Measurement Status                                |
@@ -672,25 +672,25 @@ The AXI4-Lite interface creates a core that can be easily added to an Vivado Pro
 | 0x0094            | RESERVED                                      | R              | N/A                | 0                    | RESERVED                                                 |
 | …<br>0x00FC       |                                               |                |                    |                      |                                                          |
 
-#### *Table 2‐7:* **AXI4-Lite Address Map** *(Cont'd)*
+#### _Table 2‐7:_ **AXI4-Lite Address Map** _(Cont'd)_
 
 | Address<br>Offset     | Name                                                      | Access<br>Type | Double<br>Buffered | Default<br>Value | Description                                                               |
-|-----------------------|-----------------------------------------------------------|----------------|--------------------|------------------|---------------------------------------------------------------------------|
+| --------------------- | --------------------------------------------------------- | -------------- | ------------------ | ---------------- | ------------------------------------------------------------------------- |
 | 0x0100<br>…<br>0x013c | FRAME SYNC 0 - 15<br>CONFIG<br>(XVTC_FS00 -<br>XVTC_FS15) | R/W            | Yes                | 0                | Horizontal start clock and<br>vertical start line of Frame<br>Sync 0 - 15 |
 | 0x0140                | GENERATOR GLOBAL<br>DELAY<br>(XVTC_GGD)                   | R/W            | Yes                | 0                | Horizontal cycle and vertical<br>line delay of generator.                 |
 
-| Table 2‐8: | Control Register (Address Offset 0x0000) |  |  |  |
-|------------|------------------------------------------|--|--|--|
-|------------|------------------------------------------|--|--|--|
+| Table 2‐8:   | Control Register (Address Offset 0x0000)   |     |     |     |
+| ------------ | ------------------------------------------ | --- | --- | --- |
+| ------------ | ------------------------------------------ | --  | --  | --  |
 
 | 0x0000                    | CONTROL | Read/Write                                                                                                                                                                  |
-|---------------------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name                      | B its   | Description                                                                                                                                                                 |
 | SW_RESET                  | 31      | Core reset.<br>Writing a '1' resets the core. This bit automatically clears when<br>reset complete.                                                                         |
 | FSYNC_RESET               | 30      | Frame Sync Core reset.<br>Writing a '1' resets the core after the start of the next input<br>frame. This bit automatically clears when reset complete.                      |
 | RESERVED                  | 29:27   | Reserved                                                                                                                                                                    |
 | FIELD_ID_POL_SRC          | 26      | Field ID Polarity Source Select<br>0: selects generated polarity from detection register (0x002c)<br>1: selects generated polarity from generators register (0x006c)        |
-| ACTIVE_CHROMA_POL_<br>SRC | 25      | Active Chroma Polarity Source Select<br>0: selects generated polarity from detection register (0x002c)<br>1: selects generated polarity from generator register (0x006c)    |
+| ACTIVE*CHROMA_POL*<br>SRC | 25      | Active Chroma Polarity Source Select<br>0: selects generated polarity from detection register (0x002c)<br>1: selects generated polarity from generator register (0x006c)    |
 | ACTIVE_VIDEO_POL_SRC      | 24      | Active Video Polarity Source Select<br>0: selects generated polarity from detection register (0x002c)<br>1: selects generated polarity from generator register (0x006c)     |
 | HSYNC_POL_SRC             | 23      | Horizontal Sync Polarity Source Select<br>0: selects generated polarity from detection register (0x002c)<br>1: selects generated polarity from generator register (0x006c)  |
 | VSYNC_POL_SRC             | 22      | Vertical Sync Polarity Source Select<br>0: selects generated polarity from detection register (0x002c)<br>1: selects generated polarity from generator register (0x006c)    |
@@ -698,10 +698,10 @@ The AXI4-Lite interface creates a core that can be easily added to an Vivado Pro
 | VBLANK_POL_SRC            | 20      | Vertical Blank Polarity Source Select<br>.0: selects generated polarity from detection register (0x002c)<br>1: selects generated polarity from generator register (0x006c)  |
 | RESERVED                  | 19      | RESERVED                                                                                                                                                                    |
 
-#### *Table 2‐8:* **Control Register (Address Offset 0x0000)** *(Cont'd)*
+#### _Table 2‐8:_ **Control Register (Address Offset 0x0000)** _(Cont'd)_
 
 | 0x0000           | CONTROL | Read/Write                                                                                                                                                                                                                                                                                          |
-|------------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name             | B its   | Description                                                                                                                                                                                                                                                                                         |
 | CHROMA_SRC       | 18      | Generator Chroma Polarity and Encoding Source Select<br>0: selects Polarity and encoding from detection registers 0x0028<br>and 0x002C.<br>1: selects Polarity and encoding from generator registers 0x0068<br>and 0x006C.                                                                          |
 | VBLANK_HOFF_SRC  | 17      | Generator Vertical Blank Offset Source Select<br>0: selects F0_VBLANK_HSTART from detection register (0x003c)<br>selects F0_VBLANK_HEND from detection register (0x003c)<br>1: selects F0_VBLANK_HSTART from generator register (0x007c)<br>selects F0_VBLANK_HEND from generator register (0x007c) |
@@ -716,12 +716,12 @@ The AXI4-Lite interface creates a core that can be easily added to an Vivado Pro
 | FRAME_HSIZE_SRC  | 8       | Generator Horizontal Frame Size Source Select<br>0: selects FRAME_HSIZE from detection register (0x0030)<br>1: selects FRAME_HSIZE from generator register (0x0070)                                                                                                                                 |
 | RESERVED         | 7:6     | Reserved                                                                                                                                                                                                                                                                                            |
 
-| Table 2‐8: | Control Register (Address Offset 0x0000) (Cont'd) |
-|------------|---------------------------------------------------|
-|------------|---------------------------------------------------|
+| Table 2‐8:   | Control Register (Address Offset 0x0000) (Cont'd)   |
+| ------------ | --------------------------------------------------- |
+| ------------ | --------------------------------------------------- |
 
 | 0x0000      | CONTROL | Read/Write                                                                                                                                                                                                                                                                                                                                                                              |
-|-------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name        | B its   | Description                                                                                                                                                                                                                                                                                                                                                                             |
 | SYNC_ENABLE | 5       | Generator Synchronization Enable.<br>Enables the generator to synchronize to the Detector or to the<br>fsync_in pin.<br>1: Generator synchronizes to the Detector or to fsync_in<br>0: Generator does not synchronize.                                                                                                                                                                  |
 | RESERVED    | 4       | Reserved                                                                                                                                                                                                                                                                                                                                                                                |
@@ -738,22 +738,22 @@ X-Ref Target - Figure 2-6
 
 ![_page_29_Figure_2](pg016_v_tc/_page_29_Figure_2.jpeg)
 
-*Figure 2‐5:* **Detector Internal Enable Logic**
+_Figure 2‐5:_ **Detector Internal Enable Logic**
 
 <span id="page-29-0"/>The internal generator enable is a logical "OR" between the GEN_ENABLE and SW_ENABLE bits in the control register. The internal logic that controls the generator sub-core enable is shown in [Figure](#page-29-1) [2-6.](#page-29-1)
 
 ![_page_29_Figure_5](pg016_v_tc/_page_29_Figure_5.jpeg)
 
-*Figure 2‐6:* **Generator Internal Enable Logic**
+_Figure 2‐6:_ **Generator Internal Enable Logic**
 
 <span id="page-29-1"/>
 
-| Table 2‐9: | Status Register (Address Offset 0x0004) |  |  |  |
-|------------|-----------------------------------------|--|--|--|
-|------------|-----------------------------------------|--|--|--|
+| Table 2‐9:   | Status Register (Address Offset 0x0004)   |     |     |     |
+| ------------ | ----------------------------------------- | --- | --- | --- |
+| ------------ | ----------------------------------------- | --  | --  | --  |
 
 | 0x0004           | STATUS | Read/Write                                                                                                                                                                                               |
-|------------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------------- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name             | B its  | Description                                                                                                                                                                                              |
 | FSYNC            | 31:16  | Frame Synchronization Interrupt Status. Bits 16-31 are set high<br>when frame syncs<br>0-15 are set respectively.                                                                                        |
 | RESERVED         | 15:14  | Reserved                                                                                                                                                                                                 |
@@ -763,20 +763,20 @@ X-Ref Target - Figure 2-6
 | DET_VBLANK       | 10     | Detected Vertical Blank Interrupt Status. Set high during the first<br>cycle the input vertical blank is asserted active after lock.                                                                     |
 | LOCK_LOSS        | 9      | Loss-of-Lock Status. Set High when any detection signals have<br>lost locked. Signals that have detection disabled will not affect<br>this bit.<br>Check ERROR (0x0008) Register for signal lock status. |
 
-#### *Table 2‐9:* **Status Register (Address Offset 0x0004)** *(Cont'd)*
+#### _Table 2‐9:_ **Status Register (Address Offset 0x0004)** _(Cont'd)_
 
 | 0x0004   | STATUS | Read/Write                                                                                                                                                                                                                                                                                            |
-|----------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name     | B its  | Description                                                                                                                                                                                                                                                                                           |
 | LOCK     | 8      | Lock Status. Set High when all detection signals have locked.<br>Signals that have detection disabled will not affect this bit.<br>Check ERROR (0x0008) Register for signal lock status. The<br>detector typically takes from 3 to 5 video frame periods to lock<br>onto the incoming video standard. |
 | RESERVED | 7:0    | Reserved                                                                                                                                                                                                                                                                                              |
 
-*Note:* Writing a '1' to a bit in the STATUS register will clear the corresponding interrupt when set. Writing a '1' to a bit that is cleared, will have no effect.
+_Note:_ Writing a '1' to a bit in the STATUS register will clear the corresponding interrupt when set. Writing a '1' to a bit that is cleared, will have no effect.
 
-*Table 2‐10:* **Error Register (Address Offset 0x0008)**
+_Table 2‐10:_ **Error Register (Address Offset 0x0008)**
 
 | 0x0008             | ERROR | Read/Write                                                                                    |
-|--------------------|-------|-----------------------------------------------------------------------------------------------|
+| ------------------ | ----- | --------------------------------------------------------------------------------------------- |
 | Name               | B its | Description                                                                                   |
 | RESERVED           | 31:22 | Reserved                                                                                      |
 | ACTIVE_CHROMA_LOCK | 21    | Active Chroma Lock Status. Set high when the active chroma timing<br>remains unchanged.       |
@@ -789,10 +789,10 @@ X-Ref Target - Figure 2-6
 
 Writing a '1' to a bit in the ERROR register will clear the corresponding bit when set. Writing a '1' to a bit that is cleared, will have no effect.
 
-*Table 2‐11:* **IRQ Enable Register (Address Offset 0x000C)**
+_Table 2‐11:_ **IRQ Enable Register (Address Offset 0x000C)**
 
 | 0x000C           | IRQ_ENABLE | Read/Write                                |
-|------------------|------------|-------------------------------------------|
+| ---------------- | ---------- | ----------------------------------------- |
 | Name             | B its      | Description                               |
 | FSYNC            | 31:16      | Frame Synchronization Interrupt Enable    |
 | RESERVED         | 15:14      | Reserved                                  |
@@ -802,20 +802,20 @@ Writing a '1' to a bit in the ERROR register will clear the corresponding bit wh
 | DET_VBLANK       | 10         | Detected Vertical Blank Interrupt Enable  |
 
 | 0x000C    | IRQ_ENABLE | Read/Write                    |
-|-----------|------------|-------------------------------|
+| --------- | ---------- | ----------------------------- |
 | Name      | B its      | Description                   |
 | LOCK_LOSS | 9          | Loss-of-Lock Interrupt Enable |
 | LOCK      | 8          | Lock Interrupt Enable         |
 | RESERVED  | 7:0        | Reserved                      |
 
-#### *Table 2‐11:* **IRQ Enable Register (Address Offset 0x000C)**
+#### _Table 2‐11:_ **IRQ Enable Register (Address Offset 0x000C)**
 
 Setting a bit high in the IRQ_ENABLE register enables the corresponding interrupt. Bits that are low mask the corresponding interrupt from triggering.
 
-#### *Table 2‐12:* **Version Register (Address Offset 0x0010)**
+#### _Table 2‐12:_ **Version Register (Address Offset 0x0010)**
 
 | 0x0010            | VERSION | Read                                                                                      |
-|-------------------|---------|-------------------------------------------------------------------------------------------|
+| ----------------- | ------- | ----------------------------------------------------------------------------------------- |
 | Name              | B its   | Description                                                                               |
 | MAJOR             | 31:24   | Major version as a hexadecimal value (0x00 - 0xFF)                                        |
 | MINOR             | 23:16   | Minor version as a hexadecimal value (0x00 - 0xFF)                                        |
@@ -823,38 +823,38 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | PATCH_REVISION    | 11:8    | Core Revision as a single 4-bit hexadecimal value (0x0 - 0xF) Used<br>for patch tracking. |
 | INTERNAL_REVISION | 7:0     | Internal revision number. Hexadecimal value (0x00 - 0xFF)                                 |
 
-#### *Table 2‐13:* **Detector Active Size Register (Address Offset 0x0020)**
+#### _Table 2‐13:_ **Detector Active Size Register (Address Offset 0x0020)**
 
 | 0x0020       | DETECTOR<br>ACTIVE_SIZE | Read                                                                                                          |
-|--------------|-------------------------|---------------------------------------------------------------------------------------------------------------|
+| ------------ | ----------------------- | ------------------------------------------------------------------------------------------------------------- |
 | Name         | B its                   | Description                                                                                                   |
 | RESERVED     | 31:29                   | Reserved                                                                                                      |
 | ACTIVE_VSIZE | 28:16                   | Detected Vertical Active Frame Size.<br>The height of the frame without blanking in number of lines.          |
 | RESERVED     | 15:13                   | Reserved                                                                                                      |
 | ACTIVE_HSIZE | 12:0                    | Detected Horizontal Active Frame Size.<br>The width of the frame without blanking in number of pixels/clocks. |
 
-#### *Table 2‐14:* **Detector Timing Status Register (Address Offset 0x0024)**
+#### _Table 2‐14:_ **Detector Timing Status Register (Address Offset 0x0024)**
 
 | 0x0024           | DETECTOR<br>TIMING_STATUS | Read                                                                                                                             |
-|------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+| ---------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | Name             | B its                     | Description                                                                                                                      |
 | RESERVED         | 31:3                      | Reserved                                                                                                                         |
 | DET_ACTIVE_VIDEO | 2                         | Detected Active Video Interrupt Status. Set high during the<br>first cycle the input active video is asserted active after lock. |
 
 | 0x0024     | DETECTOR<br>TIMING_STATUS | Read                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-|------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------- | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name       | B its                     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | DET_VBLANK | 1                         | Detected Vertical Blank Interrupt Status. Set high during the<br>first cycle the input vertical blank is asserted active after lock.                                                                                                                                                                                                                                                                                                                                               |
 | LOCKED     | 0                         | Lock Status. Set High when all detection signals have locked.<br>Signals that have detection disabled will not affect this bit.<br>Check ERROR (0x0008) Register for which signal lock status.<br>The detector typically requires 3 to 5 video frame periods to<br>lock onto the incoming video standard. This bit will not latch<br>the lock status, thus, it shows the real-time status of lock as<br>opposed to the LOCKED bit in the Status Register which must<br>be cleared. |
 
-#### *Table 2‐14:* **Detector Timing Status Register (Address Offset 0x0024)**
+#### _Table 2‐14:_ **Detector Timing Status Register (Address Offset 0x0024)**
 
-| Table 2‐15: | Detector Encoding Register (Address Offset 0x0028) |  |
-|-------------|----------------------------------------------------|--|
-|-------------|----------------------------------------------------|--|
+| Table 2‐15:   | Detector Encoding Register (Address Offset 0x0028)   |     |
+| ------------- | ---------------------------------------------------- | --- |
+| ------------- | ---------------------------------------------------- | --  |
 
 | 0x0028          | DETECTOR<br>ENCODING | Read                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|-----------------|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name            | B its                | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | RESERVED        | 31:10                | Reserved                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | CHROMA_PARITY   | 9:8                  | Detected Chroma Parity<br>0: Chroma Active during even active-video lines of frame. Active every<br>pixel of active line<br>1: Chroma Active during odd active-video lines of frame. Active every<br>pixel of active line<br>2: Chroma Active during even active video lines of frame. Active every<br>even pixel of active line, inactive every odd pixel<br>3: Chroma Active during odd active video lines of frame. Active every<br>even pixel of active line, inactive every odd pixel                                   |
@@ -864,7 +864,7 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | VIDEO_FORMAT    | 3:0                  | Detected Video Format Denotes when the active_chroma signal is<br>active.<br>0: YUV 4:2:2 - Active_chroma is active during the same time active_video<br>is active.<br>1: YUV 4:4:4 - Active_chroma is active during the same time active_video<br>is active.<br>2: RGB - Active_chroma is active during the same time active_video is<br>active.<br>3: YUV 4:2:0- Active_chroma is active every other line during the same<br>time active_video is active. See The CHROMA_PARITY bits to control<br>which lines and pixels. |
 
 | 0x002C            | DETECTOR<br>POLARITY | Read                                                                                                                         |
-|-------------------|----------------------|------------------------------------------------------------------------------------------------------------------------------|
+| ----------------- | -------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | Name              | B its                | Description                                                                                                                  |
 | RESERVED          | 31:7                 | Reserved                                                                                                                     |
 | FIELD_ID_POL      | 6                    | Detected Field ID Polarity<br>0: Low during Field 0 and High during Field 1<br>1: High during Field 0 and Low during Field 1 |
@@ -875,57 +875,57 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | HBLANK_POL        | 1                    | Detected Horizontal Blank Polarity<br>0: Active Low Polarity<br>1: Active High Polarity                                      |
 | VBLANK_POL        | 0                    | Detected Vertical Blank Polarity<br>0: Active Low Polarity<br>1: Active High Polarity                                        |
 
-| Table 2‐16: |  | Detector Polarity Register (Address Offset 0x002C) |
-|-------------|--|----------------------------------------------------|
-|-------------|--|----------------------------------------------------|
+| Table 2‐16:   |     | Detector Polarity Register (Address Offset 0x002C)   |
+| ------------- | --- | ---------------------------------------------------- |
+| ------------- | --  | ---------------------------------------------------- |
 
-| Table 2‐17: | Detector Horizontal Frame Size Register (Address Offset 0x0030) |
-|-------------|-----------------------------------------------------------------|
-|-------------|-----------------------------------------------------------------|
+| Table 2‐17:   | Detector Horizontal Frame Size Register (Address Offset 0x0030)   |
+| ------------- | ----------------------------------------------------------------- |
+| ------------- | ----------------------------------------------------------------- |
 
 | 0x0030      | DETECTOR<br>HSIZE | Read                                                                                                |
-|-------------|-------------------|-----------------------------------------------------------------------------------------------------|
+| ----------- | ----------------- | --------------------------------------------------------------------------------------------------- |
 | Name        | B its             | Description                                                                                         |
 | RESERVED    | 31:13             | Reserved                                                                                            |
 | FRAME_HSIZE | 12:0              | Detected Horizontal Frame Size. The width of the frame with<br>blanking in number of pixels/clocks. |
 
-| Table 2‐18: |  |  | Detector Vertical Frame Size Register (Address Offset 0x0034) |
-|-------------|--|--|---------------------------------------------------------------|
-|-------------|--|--|---------------------------------------------------------------|
+| Table 2‐18:   |     |     | Detector Vertical Frame Size Register (Address Offset 0x0034)   |
+| ------------- | --- | --- | --------------------------------------------------------------- |
+| ------------- | --  | --  | --------------------------------------------------------------- |
 
 | 0x0034       | DETECTOR<br>VSIZE | Read                                                                                                  |
-|--------------|-------------------|-------------------------------------------------------------------------------------------------------|
+| ------------ | ----------------- | ----------------------------------------------------------------------------------------------------- |
 | Name         | B its             | Description                                                                                           |
 | RESERVED     | 31:29             | Reserved                                                                                              |
 | FIELD1_VSIZE | 28:16             | Detected Vertical Field 1 Size. The height with blanking in number<br>of lines of field 1.            |
 | FRAME_VSIZE  | 12:0              | Detected Vertical Frame or Field 0 Size. The height of the frame with<br>blanking in number of lines. |
 
-|  | 0x0038      | DETECTOR<br>HSYNC | Read                                                                                                                    |
-|--|-------------|-------------------|-------------------------------------------------------------------------------------------------------------------------|
-|  | Name        | B its             | Description                                                                                                             |
-|  | RESERVED    | 31:29             | Reserved                                                                                                                |
-|  | HSYNC_END   | 28:16             | Detected Horizontal Sync End<br>End cycle index of horizontal sync. Denotes the first cycle hsync_in<br>is de-asserted. |
-|  | RESERVED    | 15:13             | Reserved                                                                                                                |
-|  | HSYNC_START | 12:0              | Detected Horizontal Sync End<br>Start cycle index of horizontal sync. Denotes the first cycle hsync_in<br>is asserted.  |
+|     | 0x0038      | DETECTOR<br>HSYNC | Read                                                                                                                    |
+| --- | ----------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+|     | Name        | B its             | Description                                                                                                             |
+|     | RESERVED    | 31:29             | Reserved                                                                                                                |
+|     | HSYNC_END   | 28:16             | Detected Horizontal Sync End<br>End cycle index of horizontal sync. Denotes the first cycle hsync_in<br>is de-asserted. |
+|     | RESERVED    | 15:13             | Reserved                                                                                                                |
+|     | HSYNC_START | 12:0              | Detected Horizontal Sync End<br>Start cycle index of horizontal sync. Denotes the first cycle hsync_in<br>is asserted.  |
 
-#### *Table 2‐19:* **Detector Horizontal Sync Register (Address Offset 0x0038)**
+#### _Table 2‐19:_ **Detector Horizontal Sync Register (Address Offset 0x0038)**
 
-#### *Table 2‐20:* **Detector Frame/Field 0 Vertical Blank Cycle Register (Address Offset 0x003C)**
+#### _Table 2‐20:_ **Detector Frame/Field 0 Vertical Blank Cycle Register (Address Offset 0x003C)**
 
 | DETECTOR<br>0x003C<br>F0_VBLANK_H |       | Read                                                                                                                               |
-|-----------------------------------|-------|------------------------------------------------------------------------------------------------------------------------------------|
+| --------------------------------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | Name                              | B its | Description                                                                                                                        |
 | RESERVED                          | 31:29 | Reserved                                                                                                                           |
 | F0_VBLANK_HEND                    | 28:16 | Detected Vertical Blank Horizontal End<br>End Cycle index of vertical blank. Denotes the first cycle<br>vblank_in is de-asserted.  |
 | RESERVED                          | 15:13 | Reserved                                                                                                                           |
 | F0_VBLANK_HSTART                  | 12:0  | Detected Vertical Blank Horizontal Start<br>Start Cycle index of vertical blank. Denotes the first cycle<br>vblank_in is asserted. |
 
-| Table 2‐21: | Detector Frame/Field 0 Vertical Sync Line Register (Address Offset 0x0040) |  |  |
-|-------------|----------------------------------------------------------------------------|--|--|
-|             |                                                                            |  |  |
+| Table 2‐21: | Detector Frame/Field 0 Vertical Sync Line Register (Address Offset 0x0040) |     |     |
+| ----------- | -------------------------------------------------------------------------- | --- | --- |
+|             |                                                                            |     |     |
 
 | 0x0040          | DETECTOR<br>F0_VSYNC_V | Read                                                                                                                        |
-|-----------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| --------------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | Name            | B its                  | Description                                                                                                                 |
 | RESERVED        | 31:29                  | Reserved                                                                                                                    |
 | F0_VSYNC_VEND   | 28:16                  | Detected Vertical Sync Vertical End<br>End Line index of vertical sync. Denotes the first line vsync_in<br>is de-asserted.  |
@@ -933,29 +933,29 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | F0_VSYNC_VSTART | 12:0                   | Detected Vertical Sync Vertical Start<br>Start line index of vertical sync. Denotes the first line vsync_in<br>is asserted. |
 
 | 0x0044          | DETECTOR<br>F0_VSYNC_H | Read                                                                                                                            |
-|-----------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | Name            | B its                  | Description                                                                                                                     |
 | RESERVED        | 31:29                  | Reserved                                                                                                                        |
 | F0_VSYNC_HEND   | 28:16                  | Detected Vertical Sync Horizontal End<br>End cycle index of vertical sync. Denotes the first cycle<br>vsync_in is de-asserted.  |
 | RESERVED        | 15:13                  | Reserved                                                                                                                        |
 | F0_VSYNC_HSTART | 12:0                   | Detected Vertical Sync Horizontal Start<br>Start cycle index of vertical sync. Denotes the first cycle<br>vsync_in is asserted. |
 
-#### *Table 2‐22:* **Detector Frame/Field 0 Vertical Sync Cycle Register (Address Offset 0x0044)**
+#### _Table 2‐22:_ **Detector Frame/Field 0 Vertical Sync Cycle Register (Address Offset 0x0044)**
 
-#### *Table 2‐23:* **Detector Field 1 Vertical Blank Cycle Register (Address Offset 0x0048)**
+#### _Table 2‐23:_ **Detector Field 1 Vertical Blank Cycle Register (Address Offset 0x0048)**
 
 | 0x0048           | DETECTOR<br>F1_VBLANK_H | Read                                                                                                                                                      |
-|------------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name             | B its                   | Description                                                                                                                                               |
 | RESERVED         | 31:29                   | Reserved                                                                                                                                                  |
 | F1_VBLANK_HEND   | 28:16                   | Detected Field 1 Vertical Blank Horizontal End<br>End Cycle index of vertical blank for field 1.<br>Denotes the first cycle<br>vblank_in is de-asserted.  |
 | RESERVED         | 15:13                   | Reserved                                                                                                                                                  |
 | F1_VBLANK_HSTART | 12:0                    | Detected Field 1 Vertical Blank Horizontal Start<br>Start Cycle index of vertical blank for field 1.<br>Denotes the first cycle<br>vblank_in is asserted. |
 
-#### *Table 2‐24:* **Detector Field 1 Vertical Sync Line Register (Address Offset 0x004C)**
+#### _Table 2‐24:_ **Detector Field 1 Vertical Sync Line Register (Address Offset 0x004C)**
 
 | 0x004C          | DETECTOR<br>F1_VSYNC_V | Read                                                                                                                                               |
-|-----------------|------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name            | B its                  | Description                                                                                                                                        |
 | RESERVED        | 31:29                  | Reserved                                                                                                                                           |
 | F1_VSYNC_VEND   | 28:16                  | Detected Field 1 Vertical Sync Vertical End<br>End Line index of vertical sync for field 1.<br>Denotes the first line vsync_in<br>is de-asserted.  |
@@ -963,31 +963,31 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | F1_VSYNC_VSTART | 12:0                   | Detected Field 1 Vertical Sync Vertical Start<br>Start line index of vertical sync for field 1.<br>Denotes the first line vsync_in<br>is asserted. |
 
 | 0x0050          | DETECTOR<br>F1_VSYNC_H | Read                                                                                                                                                   |
-|-----------------|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Name            | B its                  | Description                                                                                                                                            |
 | RESERVED        | 31:29                  | Reserved                                                                                                                                               |
 | F1_VSYNC_HEND   | 28:16                  | Detected Field 1 Vertical Sync Horizontal End<br>End cycle index of vertical sync for field 1.<br>Denotes the first cycle<br>vsync_in is de-asserted.  |
 | RESERVED        | 15:13                  | Reserved                                                                                                                                               |
 | F1_VSYNC_HSTART | 12:0                   | Detected Field 1 Vertical Sync Horizontal Start<br>Start cycle index of vertical sync for field 1.<br>Denotes the first cycle<br>vsync_in is asserted. |
 
-#### *Table 2‐25:* **Detector Field 1 Vertical Sync Cycle Register (Address Offset 0x0050)**
+#### _Table 2‐25:_ **Detector Field 1 Vertical Sync Cycle Register (Address Offset 0x0050)**
 
-|  | Table 2‐26: | Generator Active Size Register (Address Offset 0x0060) |
-|--|-------------|--------------------------------------------------------|
-|--|-------------|--------------------------------------------------------|
+|     | Table 2‐26:   | Generator Active Size Register (Address Offset 0x0060)   |
+| --- | ------------- | -------------------------------------------------------- |
+| --  | ------------- | -------------------------------------------------------- |
 
 | 0x0060       | GENERATOR<br>ACTIVE_SIZE | Read/Write                                                                                                     |
-|--------------|--------------------------|----------------------------------------------------------------------------------------------------------------|
+| ------------ | ------------------------ | -------------------------------------------------------------------------------------------------------------- |
 | Name         | B its                    | Description                                                                                                    |
 | RESERVED     | 31:29                    | Reserved                                                                                                       |
 | ACTIVE_VSIZE | 28:16                    | Generated Vertical Active Frame Size. The height of the frame<br>without blanking in number of lines.          |
 | RESERVED     | 15:13                    | Reserved                                                                                                       |
 | ACTIVE_HSIZE | 12:0                     | Generated Horizontal Active Frame Size. The width of the frame<br>without blanking in number of pixels/clocks. |
 
-#### *Table 2‐27:* **Generator Timing Status Register (Address Offset 0x0064)**
+#### _Table 2‐27:_ **Generator Timing Status Register (Address Offset 0x0064)**
 
 | 0x0064           | GENERATOR<br>TIMING_STATUS | Read                                                                                                                 |
-|------------------|----------------------------|----------------------------------------------------------------------------------------------------------------------|
+| ---------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------- |
 | Name             | B its                      | Description                                                                                                          |
 | RESERVED         | 31:3                       | Reserved                                                                                                             |
 | GEN_ACTIVE_VIDEO | 2                          | Generated Active Video Interrupt Status. Set high during the<br>first cycle the output active video is asserted.     |
@@ -995,7 +995,7 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | RESERVED         | 0                          | Reserved                                                                                                             |
 
 | 0x0068          | GENERATOR<br>ENCODING | Read/Write                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|-----------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name            | B its                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | RESERVED        | 31:10                 | Reserved                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | CHROMA_PARITY   | 9:8                   | Generated Chroma Parity<br>0: Chroma Active during even active-video lines of frame. Active<br>every pixel of active line<br>1: Chroma Active during odd active-video lines of frame. Active<br>every pixel of active line<br>2: Chroma Active during even active video lines of frame. Active<br>every even pixel of active line, inactive every odd pixel<br>3: Chroma Active during odd active video lines of frame. Active<br>every even pixel of active line, inactive every odd pixel                                   |
@@ -1004,21 +1004,21 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | RESERVED        | 5:4                   | Reserved                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | VIDEO_FORMAT    | 3:0                   | Generated Video Format Denotes when the active_chroma signal<br>is active.<br>0: YUV 4:2:2 - Active_chroma is active during the same time<br>active_video is active.<br>1: YUV 4:4:4 - Active_chroma is active during the same time<br>active_video is active.<br>2: RGB - Active_chroma is active during the same time<br>active_video is active.<br>3: YUV 4:2:0- Active_chroma is active every other line during the<br>same time active_video is active. See The CHROMA_PARITY bits to<br>control which lines and pixels. |
 
-| Table 2‐28: | Generator Encoding Register (Address Offset 0x0068) |
-|-------------|-----------------------------------------------------|
-|-------------|-----------------------------------------------------|
+| Table 2‐28:   | Generator Encoding Register (Address Offset 0x0068)   |
+| ------------- | ----------------------------------------------------- |
+| ------------- | ----------------------------------------------------- |
 
-#### *Table 2‐29:* **Generator Polarity Register (Address Offset 0x006C)**
+#### _Table 2‐29:_ **Generator Polarity Register (Address Offset 0x006C)**
 
 | 0x006C            | GENERATOR<br>POLARITY | Read/Write                                                                                                                    |
-|-------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| ----------------- | --------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | Name              | B its                 | Description                                                                                                                   |
 | RESERVED          | 31:7                  | Reserved                                                                                                                      |
 | FIELD_ID_POL      | 6                     | Generated Field ID Polarity<br>0: Low during Field 0 and High during Field 1<br>1: High during Field 0 and Low during Field 1 |
 | ACTIVE_CHROMA_POL | 5                     | Generated Active Chroma Polarity<br>0: Active Low Polarity<br>1: Active High Polarity                                         |
 
 | 0x006C           | GENERATOR<br>POLARITY | Read/Write                                                                               |
-|------------------|-----------------------|------------------------------------------------------------------------------------------|
+| ---------------- | --------------------- | ---------------------------------------------------------------------------------------- |
 | Name             | B its                 | Description                                                                              |
 | ACTIVE_VIDEO_POL | 4                     | Generated Active Video Polarity<br>0: Active Low Polarity<br>1: Active High Polarity     |
 | HSYNC_POL        | 3                     | Generated Horizontal Sync Polarity<br>0: Active Low Polarity<br>1: Active High Polarity  |
@@ -1026,81 +1026,81 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | HBLANK_POL       | 1                     | Generated Horizontal Blank Polarity<br>0: Active Low Polarity<br>1: Active High Polarity |
 | VBLANK_POL       | 0                     | Generated Vertical Blank Polarity<br>0: Active Low Polarity<br>1: Active High Polarity   |
 
-*Table 2‐29:* **Generator Polarity Register (Address Offset 0x006C)**
+_Table 2‐29:_ **Generator Polarity Register (Address Offset 0x006C)**
 
-#### *Table 2‐30:* **Generator Horizontal Frame Size Register (Address Offset 0x0070)**
+#### _Table 2‐30:_ **Generator Horizontal Frame Size Register (Address Offset 0x0070)**
 
 | 0x0070      | GENERATOR<br>HSIZE | Read/Write                                                                                           |
-|-------------|--------------------|------------------------------------------------------------------------------------------------------|
+| ----------- | ------------------ | ---------------------------------------------------------------------------------------------------- |
 | Name        | B its              | Description                                                                                          |
 | RESERVED    | 31:13              | Reserved                                                                                             |
 | FRAME_HSIZE | 12:0               | Generated Horizontal Frame Size. The width of the frame with<br>blanking in number of pixels/clocks. |
 
-#### *Table 2‐31:* **Generator Vertical Frame Size Register (Address Offset 0x0074)**
+#### _Table 2‐31:_ **Generator Vertical Frame Size Register (Address Offset 0x0074)**
 
 | 0x0074       | GENERATOR<br>VSIZE | Read/Write                                                                                  |
-|--------------|--------------------|---------------------------------------------------------------------------------------------|
+| ------------ | ------------------ | ------------------------------------------------------------------------------------------- |
 | Name         | B its              | Description                                                                                 |
 | RESERVED     | 31:29              | Reserved                                                                                    |
 | FIELD1_VSIZE | 28:16              | Generated Vertical Field 1 Size. The height with blanking in number<br>of lines of field 1. |
 | FRAME_VSIZE  | 12:0               | Generated Vertical Frame Size. The height of the frame with<br>blanking in number of lines. |
 
 | 0x0078      | GENERATOR<br>HSYNC | Read/Write                                                                                                               |
-|-------------|--------------------|--------------------------------------------------------------------------------------------------------------------------|
+| ----------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
 | Name        | B its              | Description                                                                                                              |
 | RESERVED    | 31:29              | Reserved                                                                                                                 |
 | HSYNC_END   | 28:16              | Generated Horizontal Sync End<br>End cycle index of horizontal sync. Denotes the first cycle hsync_in<br>is de-asserted. |
 | RESERVED    | 15:13              | Reserved                                                                                                                 |
 | HSYNC_START | 12:0               | Generated Horizontal Sync End<br>Start cycle index of horizontal sync. Denotes the first cycle<br>hsync_in is asserted.  |
 
-#### *Table 2‐32:* **Generator Horizontal Sync Register (Address Offset 0x0078)**
+#### _Table 2‐32:_ **Generator Horizontal Sync Register (Address Offset 0x0078)**
 
-#### *Table 2‐33:* **Generator Frame/Field 0 Vertical Blank Cycle Register (Address Offset 0x007C)**
+#### _Table 2‐33:_ **Generator Frame/Field 0 Vertical Blank Cycle Register (Address Offset 0x007C)**
 
 | 0x007C           | GENERATOR<br>F0_VBLANK_H | Read/Write                                                                                                                          |
-|------------------|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| ---------------- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Name             | B its                    | Description                                                                                                                         |
 | RESERVED         | 31:29                    | Reserved                                                                                                                            |
 | F0_VBLANK_HEND   | 28:16                    | Generated Vertical Blank Horizontal End<br>End Cycle index of vertical blank. Denotes the first cycle<br>vblank_in is de-asserted.  |
 | RESERVED         | 15:13                    | Reserved                                                                                                                            |
 | F0_VBLANK_HSTART | 12:0                     | Generated Vertical Blank Horizontal Start<br>Start Cycle index of vertical blank. Denotes the first cycle<br>vblank_in is asserted. |
 
-| Table 2‐34: | Generator Frame/Field 0 Vertical Sync Line Register (Address Offset 0x0080) |  |
-|-------------|-----------------------------------------------------------------------------|--|
-|             |                                                                             |  |
+| Table 2‐34: | Generator Frame/Field 0 Vertical Sync Line Register (Address Offset 0x0080) |     |
+| ----------- | --------------------------------------------------------------------------- | --- |
+|             |                                                                             |     |
 
 | 0x0080          | GENERATOR<br>F0_VSYNC_V | Read/Write                                                                                                                   |
-|-----------------|-------------------------|------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | Name            | B its                   | Description                                                                                                                  |
 | RESERVED        | 31:29                   | Reserved                                                                                                                     |
 | F0_VSYNC_VEND   | 28:16                   | Generated Vertical Sync Vertical End<br>End Line index of vertical sync. Denotes the first line<br>vsync_in is de-asserted.  |
 | RESERVED        | 15:13                   | Reserved                                                                                                                     |
 | F0_VSYNC_VSTART | 12:0                    | Generated Vertical Sync Vertical Start<br>Start line index of vertical sync. Denotes the first line<br>vsync_in is asserted. |
 
-|  | GENERATOR<br>0x0084<br>F0_VSYNC_H |       | Read/Write                                                                                                                       |
-|--|-----------------------------------|-------|----------------------------------------------------------------------------------------------------------------------------------|
-|  | Name                              | B its | Description                                                                                                                      |
-|  | RESERVED                          | 31:29 | Reserved                                                                                                                         |
-|  | F0_VSYNC_HEND                     | 28:16 | Generated Vertical Sync Horizontal End<br>End cycle index of vertical sync. Denotes the first cycle vsync_in<br>is de-asserted.  |
-|  | RESERVED                          | 15:13 | Reserved                                                                                                                         |
-|  | F0_VSYNC_HSTART                   | 12:0  | Generated Vertical Sync Horizontal Start<br>Start cycle index of vertical sync. Denotes the first cycle vsync_in<br>is asserted. |
+|     | GENERATOR<br>0x0084<br>F0_VSYNC_H |       | Read/Write                                                                                                                       |
+| --- | --------------------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------- |
+|     | Name                              | B its | Description                                                                                                                      |
+|     | RESERVED                          | 31:29 | Reserved                                                                                                                         |
+|     | F0_VSYNC_HEND                     | 28:16 | Generated Vertical Sync Horizontal End<br>End cycle index of vertical sync. Denotes the first cycle vsync_in<br>is de-asserted.  |
+|     | RESERVED                          | 15:13 | Reserved                                                                                                                         |
+|     | F0_VSYNC_HSTART                   | 12:0  | Generated Vertical Sync Horizontal Start<br>Start cycle index of vertical sync. Denotes the first cycle vsync_in<br>is asserted. |
 
-#### *Table 2‐35:* **Generator Frame/Field 0 Vertical Sync Cycle Register (Address Offset 0x0084)**
+#### _Table 2‐35:_ **Generator Frame/Field 0 Vertical Sync Cycle Register (Address Offset 0x0084)**
 
-#### *Table 2‐36:* **Generator Field 1 Vertical Blank Cycle Register (Address Offset 0x0088)**
+#### _Table 2‐36:_ **Generator Field 1 Vertical Blank Cycle Register (Address Offset 0x0088)**
 
 | 0x0088           | GENERATOR<br>F1_VBLANK_H | Read                                                                                                                                                       |
-|------------------|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------------- | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name             | Bits                     | Description                                                                                                                                                |
 | RESERVED         | 31:29                    | Reserved                                                                                                                                                   |
 | F1_VBLANK_HEND   | 28:16                    | Generated Field 1 Vertical Blank Horizontal End<br>End Cycle index of vertical blank for field 1.<br>Denotes the first cycle<br>vblank_in is de-asserted.  |
 | RESERVED         | 15:13                    | Reserved                                                                                                                                                   |
 | F1_VBLANK_HSTART | 12:0                     | Generated Field 1 Vertical Blank Horizontal Start<br>Start Cycle index of vertical blank for field 1.<br>Denotes the first cycle<br>vblank_in is asserted. |
 
-#### *Table 2‐37:* **Generator Field 1 Vertical Sync Line Register (Address Offset 0x008C)**
+#### _Table 2‐37:_ **Generator Field 1 Vertical Sync Line Register (Address Offset 0x008C)**
 
 | 0x008C          | GENERATOR<br>F1_VSYNC_V | Read                                                                                                                                                |
-|-----------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name            | Bits                    | Description                                                                                                                                         |
 | RESERVED        | 31:29                   | Reserved                                                                                                                                            |
 | F1_VSYNC_VEND   | 28:16                   | Generated Field 1 Vertical Sync Vertical End<br>End Line index of vertical sync for field 1.<br>Denotes the first line vsync_in<br>is de-asserted.  |
@@ -1108,21 +1108,21 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 | F1_VSYNC_VSTART | 12:0                    | Generated Field 1 Vertical Sync Vertical Start<br>Start line index of vertical sync for field 1.<br>Denotes the first line vsync_in<br>is asserted. |
 
 | 0x0090          | GENERATOR<br>F1_VSYNC_H | Read                                                                                                                                                    |
-|-----------------|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name            | Bits                    | Description                                                                                                                                             |
 | RESERVED        | 31:29                   | Reserved                                                                                                                                                |
 | F1_VSYNC_HEND   | 28:16                   | Generated Field 1 Vertical Sync Horizontal End<br>End cycle index of vertical sync for field 1.<br>Denotes the first cycle<br>vsync_in is de-asserted.  |
 | RESERVED        | 15:13                   | Reserved                                                                                                                                                |
 | F1_VSYNC_HSTART | 12:0                    | Generated Field 1 Vertical Sync Horizontal Start<br>Start cycle index of vertical sync for field 1.<br>Denotes the first cycle<br>vsync_in is asserted. |
 
-#### *Table 2‐38:* **Generator Field 1 Vertical Sync Cycle Register (Address Offset 0x0090)**
+#### _Table 2‐38:_ **Generator Field 1 Vertical Sync Cycle Register (Address Offset 0x0090)**
 
-| Table 2‐39: | Frame Sync 0-15 Configuration Registers (Address Offsets 0x0100 - 0x013C) |  |  |  |  |  |
-|-------------|---------------------------------------------------------------------------|--|--|--|--|--|
-|             |                                                                           |  |  |  |  |  |
+| Table 2‐39: | Frame Sync 0-15 Configuration Registers (Address Offsets 0x0100 - 0x013C) |     |     |     |     |     |
+| ----------- | ------------------------------------------------------------------------- | --- | --- | --- | --- | --- |
+|             |                                                                           |     |     |     |     |     |
 
 | 0x0100   | FRAME SYNC 0<br>CONFIG | Read/Write                                                                                                                                                                                                                                                                        |
-|----------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name     | B its                  | Description                                                                                                                                                                                                                                                                       |
 | RESERVED | 31:29                  | Reserved                                                                                                                                                                                                                                                                          |
 | V_START  | 28:16                  | FRAME SYNCHRONIZATION VERTICAL START<br>Vertical line during which the fsync_out[0] output port is asserted<br>active-high.<br>Note: Frame Syncs are not active during the complete line, only in<br>the cycle during which both the V_START and H_START are valid<br>each frame. |
@@ -1131,22 +1131,22 @@ Setting a bit high in the IRQ_ENABLE register enables the corresponding interrup
 
 Frame Sync 1-15 Config Registers (address offset 0x0100 - 0x013c) have the same format as the Frame Sync 0 Config Register.
 
-| Table 2‐40: | Generator Global Delay Register (Address Offset 0x140) |  |
-|-------------|--------------------------------------------------------|--|
-|-------------|--------------------------------------------------------|--|
+| Table 2‐40:   | Generator Global Delay Register (Address Offset 0x140)   |     |
+| ------------- | -------------------------------------------------------- | --- |
+| ------------- | -------------------------------------------------------- | --  |
 
 | 0x140    | Generator<br>Global Delay | Read/Write                                                                                                                                                                                                                                                                                         |
-|----------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Name     | Bits                      | Description                                                                                                                                                                                                                                                                                        |
 | Reserved | 31:29                     | Reserved                                                                                                                                                                                                                                                                                           |
 | V_DELAY  | 28:16                     | GENERATOR VERTICAL DELAY<br>Vertical line offset. This is the number of lines that the generated output<br>will be shifted relative to the detector (input timing). The vertical delay<br>is only available when both the detector and generator are enabled. Can<br>be combined with the H_DELAY. |
 
 | 0x140    | Generator<br>Global Delay | Read/Write                                                                                                                                                                                                                                                                                                       |
-|----------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -------- | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Reserved | 15:13                     | Reserved                                                                                                                                                                                                                                                                                                         |
 | H_DELAY  | 12:0                      | GENERATOR HORIZONTAL DELAY<br>Horizontal cycle offset. This is the number of clock cycles that the<br>generated output will be shifted relative to the detector (input timing).<br>The horizontal delay is only available when both the detector and<br>generator are enabled. Can be combined with the V_DELAY. |
 
-*Table 2‐40:* **Generator Global Delay Register (Address Offset 0x140)** *(Cont'd)*
+_Table 2‐40:_ **Generator Global Delay Register (Address Offset 0x140)** _(Cont'd)_
 
 ![_page_43_Picture_0](pg016_v_tc/_page_43_Picture_0.jpeg)
 
@@ -1162,7 +1162,7 @@ Either the detector or the generator module can be disabled at instantiation wit
 
 ![_page_43_Figure_6](pg016_v_tc/_page_43_Figure_6.jpeg)
 
-*Figure 3‐1:* **Video Timing Controller Block Diagram**
+_Figure 3‐1:_ **Video Timing Controller Block Diagram**
 
 X-Ref Target - Figure 3-2
 
@@ -1176,15 +1176,15 @@ The blanking and active period definitions were discussed in [Chapter](#page-4-1
 
 ![_page_44_Figure_6](pg016_v_tc/_page_44_Figure_6.jpeg)
 
-#### <span id="page-44-1"/>*Figure 3‐2:* **Example Video Frame and Timing Signals with Front and Back Porch**
+#### <span id="page-44-1"/>_Figure 3‐2:_ **Example Video Frame and Timing Signals with Front and Back Porch**
 
 These definitions of video frame periods are used for both [Video Timing Detection](#page-45-0) and [Video Timing Generation.](#page-45-1)
 
-**IMPORTANT:** *Note that pixels-per-clock for video data and timing is non-existent in the Video Timing Controller. There is only a single set of timing signals for the video data bus. This means that horizontal timing settings can be detected and generated only for a multiple of the pixels-per-clock configured in the system. For example, given a video format where the active line is 1920, the system configured with a video data bus operating at 4 pixels-per-clock, the detected and generated timing for the active line would be (1920 pixels / 4 pixels-per-clock) = 480 clocks. Similarly, all other horizontal components (i.e. hsync, hblank) would be effected, while the vertical components do not change.*
+**IMPORTANT:** _Note that pixels-per-clock for video data and timing is non-existent in the Video Timing Controller. There is only a single set of timing signals for the video data bus. This means that horizontal timing settings can be detected and generated only for a multiple of the pixels-per-clock configured in the system. For example, given a video format where the active line is 1920, the system configured with a video data bus operating at 4 pixels-per-clock, the detected and generated timing for the active line would be (1920 pixels / 4 pixels-per-clock) = 480 clocks. Similarly, all other horizontal components (i.e. hsync, hblank) would be effected, while the vertical components do not change._
 
 ### <span id="page-45-0"/>**Video Timing Detection**
 
-The Video Timing Controller has six optional inputs for detecting the timing of the input video signal: vertical blank, vertical synchronization, horizontal blank, horizontal synchronization, active video and active chroma. The minimum set of inputs required to detect is either vertical blank, horizontal blank and active video or vertical sync, horizontal sync and active video. To enable detection, the *Enable Detection* GUI parameter must be set, and the control register bit 1 must also be set. The GUI parameter allows saving FPGA resources. The *Control Register* allows run-time flexibility. Other GUI parameters can be set to selectively disable detection of one or more input video timing signals.
+The Video Timing Controller has six optional inputs for detecting the timing of the input video signal: vertical blank, vertical synchronization, horizontal blank, horizontal synchronization, active video and active chroma. The minimum set of inputs required to detect is either vertical blank, horizontal blank and active video or vertical sync, horizontal sync and active video. To enable detection, the _Enable Detection_ GUI parameter must be set, and the control register bit 1 must also be set. The GUI parameter allows saving FPGA resources. The _Control Register_ allows run-time flexibility. Other GUI parameters can be set to selectively disable detection of one or more input video timing signals.
 
 The detected polarity of each input signal is shown by bits 0-5 of the Detection Polarity Register (address offset 0x2C). High denotes active high polarity, and low denotes active low polarity. Bits 8 and 9 of the Detection Encoding Register shows the number of lines skipped between each active chroma line. Bit 8 High denotes that every other line is skipped (4:2:0), and low denotes that no lines are skipped (4:4:4 or 4:2:2). Bit 9 High denotes that every other pixel is skipped, and low denotes that no pixels are skipped.
 
@@ -1192,11 +1192,11 @@ If any input (vblank_in, vsync_in, hblank_in, hsync_in, active_video_in, active_
 
 ### <span id="page-45-1"/>**Video Timing Generation**
 
-The Video Timing Controller can generate up to six output video signals: vertical blank, vertical synchronization, horizontal blank, horizontal synchronization, active video and active chroma. To enable generation of these signals, the *Enable Generation* GUI parameter must be set, and the control register bit 0 or bit 2 must also be set. Other GUI parameters can be set to selectively disable generation of one or more video timing signals.
+The Video Timing Controller can generate up to six output video signals: vertical blank, vertical synchronization, horizontal blank, horizontal synchronization, active video and active chroma. To enable generation of these signals, the _Enable Generation_ GUI parameter must be set, and the control register bit 0 or bit 2 must also be set. Other GUI parameters can be set to selectively disable generation of one or more video timing signals.
 
 The polarity of each output signal can be set by bits 0-5 of the Generator Polarity Register (Address Offset 0x006C). High denotes active high polarity, and low denotes active low polarity. Bits 8 and 9 of the Control Register also sets the number of lines skipped between each active chroma line. Bit 8 High denotes that every other line is skipped (4:2:0), and low denotes that no lines are skipped (4:4:4 or 4:2:2). Bit 9 High denotes that every other pixel is skipped, and low denotes that no pixels are skipped.
 
-The Video Timing Controller has bits in the *Control Register* called *Source Selects* to select the internal detection registers or the external input generation registers. These bits allow the detected timing (if enabled) to control the generated outputs or allow the host processor to override each value independently via the generation registers at address offset 0x0060 - 0x0084, as described in [Table](#page-23-0) [2-7.](#page-23-0)
+The Video Timing Controller has bits in the _Control Register_ called _Source Selects_ to select the internal detection registers or the external input generation registers. These bits allow the detected timing (if enabled) to control the generated outputs or allow the host processor to override each value independently via the generation registers at address offset 0x0060 - 0x0084, as described in [Table](#page-23-0) [2-7.](#page-23-0)
 
 [Table](#page-46-0) [3-1](#page-46-0) through [Table](#page-54-0) [3-6](#page-54-0) show example settings of the input control busses and the resultant video timing output signals.
 
@@ -1207,7 +1207,7 @@ Programming the horizontal generation registers to the values shown in [Table](#
 Notice that in [Table](#page-46-0) [3-1](#page-46-0) the Control Register bit 2 is set to enable generation, that all source selects are set to 1 to select the Generation Registers and that the polarity bits are all set to 1 to configure the outputs for active high polarity.
 
 | Register Address | Register Name         | Value       |
-|------------------|-----------------------|-------------|
+| ---------------- | --------------------- | ----------- |
 | 0x0060           | Generator Active Size | 0x0003_0003 |
 | 0x0070           | Generator HSize       | 0x0000_0007 |
 | 0x0078           | Generator HSync       | 0x0005_0004 |
@@ -1215,11 +1215,11 @@ Notice that in [Table](#page-46-0) [3-1](#page-46-0) the Control Register bit 2 
 | 0x006C           | Generator Polarity    | 0x0000_003f |
 | 0x0000           | Control               | 0x01ff_ff07 |
 
-<span id="page-46-0"/>*Table 3‐1:* **Example Horizontal Generation Register Inputs**
+<span id="page-46-0"/>_Table 3‐1:_ **Example Horizontal Generation Register Inputs**
 
 ![_page_46_Figure_9](pg016_v_tc/_page_46_Figure_9.jpeg)
 
-**IMPORTANT:** *All signals are shown active high. The polarities of the output signals can be changed at any time via the GENERATOR POLARITY REGISTER (0x006C).* 
+**IMPORTANT:** _All signals are shown active high. The polarities of the output signals can be changed at any time via the GENERATOR POLARITY REGISTER (0x006C)._
 
 The following C code shows how to configure the register values in [Table](#page-46-0) [3-1](#page-46-0) using the Video Timing Controller driver.
 
@@ -1229,6 +1229,7 @@ XVtc_Signal SignalCfg; /* VTC Signal configuration */
 XVtc_Polarity Polarity; /* Polarity configuration */
 XVtc_SourceSelect SourceSelect;/* Source Selection configuration */
 ```
+
 <span id="page-46-1"/>X-Ref Target - Figure 3-3
 
 ```
@@ -1281,7 +1282,7 @@ SignalCfg.V0ActiveStart = 0;
 SignalCfg.V0FrontPorchStart = 3;// Active Video Height
 SignalCfg.V0SyncStart = 4;// Active Video Height + FP_Width
 SignalCfg.V0BackPorchStart = 5;// Active Video Height + FP Width + Sync Width
-/* Write VTC config to HW */ 
+/* Write VTC config to HW */
 XVtc_RegUpdate(&VTC);
 XVtc_SetPolarity(&Vtc, &Polarity);
 XVtc_SetGenerator(&Vtc, &SignalCfg);
@@ -1289,9 +1290,10 @@ XVtc_SetSource(&Vtc, &SourceSelect);
 ```
 
 ```
- /* Enable VTC Generator */ 
+ /* Enable VTC Generator */
 XVtc_Enable Generator(&Vtc);
 ```
+
 ### **Vertical Generation Configuration Example**
 
 Programming the generation registers to the values shown in [Table](#page-48-0) [3-2](#page-48-0) will result in the video timing signal outputs shown in [Figure](#page-48-1) [3-4.](#page-48-1)
@@ -1299,7 +1301,7 @@ Programming the generation registers to the values shown in [Table](#page-48-0) 
 Notice that in [Table](#page-48-0) [3-2](#page-48-0) the Generator Encoding Register bits [3:0] are set to 0 to configure the number of lines skipped between each active chroma line to be 0. This configures the Active Chroma output signal for 4:4:4 or 4:2:2 mode in which every line contains valid chroma samples.
 
 | Register Address | Register Name           | Value       |
-|------------------|-------------------------|-------------|
+| ---------------- | ----------------------- | ----------- |
 | 0x0060           | Generator Active Size   | 0x0004_0003 |
 | 0x0070           | Generator HSize         | 0x0000_0007 |
 | 0x0074           | Generator VSize         | 0x0000_0008 |
@@ -1309,11 +1311,11 @@ Notice that in [Table](#page-48-0) [3-2](#page-48-0) the Generator Encoding Regi
 | 0x006C           | Generator Polarity      | 0x0000_003f |
 | 0x0000           | Control                 | 0x01ff_ff07 |
 
-<span id="page-48-0"/>*Table 3‐2:* **Example Vertical Generation Register Inputs**
+<span id="page-48-0"/>_Table 3‐2:_ **Example Vertical Generation Register Inputs**
 
 ![_page_48_Figure_8](pg016_v_tc/_page_48_Figure_8.jpeg)
 
-*Figure 3‐4:* **Generated Vertical Timing (4:4:4 Chroma)**
+_Figure 3‐4:_ **Generated Vertical Timing (4:4:4 Chroma)**
 
 The following C code shows how to configure the register values in [Table](#page-48-0) [3-2](#page-48-0) using the Video Timing Controller driver.
 
@@ -1325,6 +1327,7 @@ XVtc_SourceSelect SourceSelect;/* Source Selection configuration */
 XVtc_Config *VtcCfgPtr;
 VtcCfgPtr = XVtc_LookupConfig(VTC_DEVICE_ID);
 ```
+
 <span id="page-48-1"/>X-Ref Target - Figure 3-4
 
 ```
@@ -1372,14 +1375,15 @@ SignalCfg.V0ActiveStart = 0;
 SignalCfg.V0FrontPorchStart = 4;// Active Video Height
 SignalCfg.V0SyncStart = 5;// Active Video Height + FP_Width
 SignalCfg.V0BackPorchStart = 6;// Active Video Height + FP Width + Sync Width
-/* Write VTC config to HW */ 
+/* Write VTC config to HW */
 XVtc_RegUpdate(&VTC);
 XVtc_SetPolarity(&Vtc, &Polarity);
 XVtc_SetGenerator(&Vtc, &SignalCfg);
 XVtc_SetSource(&Vtc, &SourceSelect);
-/* Enable VTC Generator */ 
+/* Enable VTC Generator */
 XVtc_Enable Generator(&Vtc);
 ```
+
 #### **Vertical Generation Configuration Example with Active Chroma for YUV 4:2:0 Active for Even Lines**
 
 Programming the vertical generation registers to the values shown in [Table](#page-50-0) [3-3](#page-50-0) will result in the video timing signal outputs shown in [Figure](#page-50-1) [3-5.](#page-50-1)
@@ -1387,7 +1391,7 @@ Programming the vertical generation registers to the values shown in [Table](#pa
 Notice that in [Table](#page-50-0) [3-3](#page-50-0) the Generator Encoding Register bits [3:0] are set to 0b0011 to configure the number of lines skipped between each active chroma line to be one line. This configures the Active Chroma output signal for 4:2:0 mode in which only every other line contains valid chroma samples.
 
 | Register Address | Register Name           | Value       |
-|------------------|-------------------------|-------------|
+| ---------------- | ----------------------- | ----------- |
 | 0x0060           | Generator Active Size   | 0x0004_0003 |
 | 0x0070           | Generator HSize         | 0x0000_0007 |
 | 0x0074           | Generator VSize         | 0x0000_0008 |
@@ -1397,7 +1401,7 @@ Notice that in [Table](#page-50-0) [3-3](#page-50-0) the Generator Encoding Regi
 | 0x006C           | Generator Polarity      | 0x0000_003f |
 | 0x0000           | Control                 | 0x01ff_ff07 |
 
-<span id="page-50-0"/>*Table 3‐3:* **Example Vertical Generation Register Inputs (4:2:0 Chroma)**
+<span id="page-50-0"/>_Table 3‐3:_ **Example Vertical Generation Register Inputs (4:2:0 Chroma)**
 
 <span id="page-50-1"/>![_page_50_Figure_7](pg016_v_tc/_page_50_Figure_7.jpeg)
 
@@ -1457,15 +1461,16 @@ SignalCfg.V0ActiveStart = 0;
 SignalCfg.V0FrontPorchStart = 4;// Active Video Height
 SignalCfg.V0SyncStart = 5;// Active Video Height + FP_Width
 SignalCfg.V0BackPorchStart = 6;// Active Video Height + FP Width + Sync Width
-/* Write VTC config to HW */ 
+/* Write VTC config to HW */
 XVtc_RegUpdate(&VTC);
 XVtc_SetPolarity(&Vtc, &Polarity);
 XVtc_SetGenerator(&Vtc, &SignalCfg);
 XVtc_SetSource(&Vtc, &SourceSelect);
 XVtc_SetSkipLine(&Vtc, 1);
-/* Enable VTC Generator */ 
+/* Enable VTC Generator */
 XVtc_Enable Generator(&Vtc)
 ```
+
 #### **Vertical Generation Configuration Example with Active Chroma for YUV 4:2:0 Active for Odd Lines**
 
 Programming the vertical generation registers to the values shown in [Table](#page-52-0) [3-4](#page-52-0) will result in the video timing signal outputs shown in [Figure](#page-52-1) [3-6.](#page-52-1)
@@ -1473,7 +1478,7 @@ Programming the vertical generation registers to the values shown in [Table](#pa
 Notice that the Generator Encoding Register bits [3:0] are set to 0b0011, as in the previous example. Bits [9:8] of the Generator Encoding Register is set to 1 instead of 0. This configures the Active Chroma output signal for 4:2:0 mode, but with the opposite line set.
 
 | Register Address | Register Name           | Value       |
-|------------------|-------------------------|-------------|
+| ---------------- | ----------------------- | ----------- |
 | 0x0060           | Generator Active Size   | 0x0004_0003 |
 | 0x0070           | Generator HSize         | 0x0000_0007 |
 | 0x0074           | Generator VSize         | 0x0000_0008 |
@@ -1483,11 +1488,11 @@ Notice that the Generator Encoding Register bits [3:0] are set to 0b0011, as in 
 | 0x006C           | Generator Polarity      | 0x0000_003f |
 | 0x0000           | Control                 | 0x01ff_ff07 |
 
-<span id="page-52-0"/>*Table 3‐4:* **Example Vertical Generation Register Inputs (Alternate 4:2:0 Chroma)**
+<span id="page-52-0"/>_Table 3‐4:_ **Example Vertical Generation Register Inputs (Alternate 4:2:0 Chroma)**
 
 <span id="page-52-1"/>![_page_52_Figure_7](pg016_v_tc/_page_52_Figure_7.jpeg)
 
-*Figure 3‐6:* **Generated Vertical Timing (Alternate 4:2:0 Chroma)**
+_Figure 3‐6:_ **Generated Vertical Timing (Alternate 4:2:0 Chroma)**
 
 The following C code shows how to configure the register values in [Table](#page-52-0) [3-4](#page-52-0) using the Video Timing Controller driver.
 
@@ -1545,27 +1550,28 @@ SignalCfg.V0ActiveStart = 1;
 SignalCfg.V0FrontPorchStart = 4;// Active Video Height
 SignalCfg.V0SyncStart = 5;// Active Video Height + FP_Width
 SignalCfg.V0BackPorchStart = 6;// Active Video Height + FP Width + Sync Width
-/* Write VTC config to HW */ 
+/* Write VTC config to HW */
 XVtc_RegUpdate(&VTC);
 XVtc_SetPolarity(&Vtc, &Polarity);
 XVtc_SetGenerator(&Vtc, &SignalCfg);
 XVtc_SetSource(&Vtc, &SourceSelect);
 XVtc_SetSkipLine(&Vtc, 1);
-/* Enable VTC Generator */ 
+/* Enable VTC Generator */
 XVtc_Enable Generator(&Vtc);
 ```
+
 ### **Timing Regeneration Example with Selective Signals Overridden**
 
 [Table](#page-54-1) [3-5](#page-54-1) shows the detection register values for the source video timing in [Figure](#page-55-0) [3-7.](#page-55-0) Programming the horizontal generation registers to the values shown in [Table](#page-54-0) [3-6](#page-54-0) will result in the video timing signal outputs shown in [Figure](#page-55-0) [3-7.](#page-55-0)
 
 <span id="page-54-1"/>
 
-| Table 3‐5: | Example Horizontal Detection Register Outputs |  |  |  |
-|------------|-----------------------------------------------|--|--|--|
-|            |                                               |  |  |  |
+| Table 3‐5: | Example Horizontal Detection Register Outputs |     |     |     |
+| ---------- | --------------------------------------------- | --- | --- | --- |
+|            |                                               |     |     |     |
 
 | Register Address | Register Name        | Value       |
-|------------------|----------------------|-------------|
+| ---------------- | -------------------- | ----------- |
 | 0x0020           | Detector Active Size | 0x0004_0003 |
 | 0x0030           | Detector HSize       | 0x0000_0007 |
 | 0x0038           | Detector HSync       | 0x0005_0004 |
@@ -1576,12 +1582,12 @@ Notice that all polarities bits are high in the Detection Polarity Register, sig
 
 <span id="page-54-0"/>
 
-| Example Horizontal Generation Register Inputs | Table 3‐6: |  |  |  |  |
-|-----------------------------------------------|------------|--|--|--|--|
-|-----------------------------------------------|------------|--|--|--|--|
+| Example Horizontal Generation Register Inputs   | Table 3‐6:   |     |     |     |     |
+| ----------------------------------------------- | ------------ | --- | --- | --- | --- |
+| ----------------------------------------------- | ------------ | --  | --  | --  | --  |
 
 | Register AddExample<br>Horizontal Generation Register<br>Inputsress | Register Name         | Value       |
-|---------------------------------------------------------------------|-----------------------|-------------|
+| ------------------------------------------------------------------- | --------------------- | ----------- |
 | 0x0060                                                              | Generator Active Size | 0x0004_0001 |
 | 0x0070                                                              | Generator HSize       | 0x0000_0007 |
 | 0x0078                                                              | Generator HSync       | 0x0004_0003 |
@@ -1655,15 +1661,16 @@ SignalCfg.V0ActiveStart = 0;
 SignalCfg.V0FrontPorchStart = 4;// Active Video Height
 SignalCfg.V0SyncStart = 5;// Active Video Height + FP_Width
 SignalCfg.V0BackPorchStart = 6;// Active Video Height + FP Width + Sync Width
-/* Write VTC config to HW */ 
+/* Write VTC config to HW */
 XVtc_RegUpdate(&VTC);
 XVtc_SetPolarity(&Vtc, &Polarity);
 XVtc_SetGenerator(&Vtc, &SignalCfg);
 XVtc_SetSource(&Vtc, &SourceSelect);
 XVtc_EnableSync&Vtc);// Synchronize the Generator to the Detector
-/* Enable VTC Generator and Detector*/ 
+/* Enable VTC Generator and Detector*/
 XVtc_Enable(&Vtc);
 ```
+
 ## **Synchronization**
 
 Generation of the video timing output signals can be synchronized to the detected video timing input signals or generated independently by setting the SYNC_ENABLE field in the control register or selecting the GUI option to synchronize the generator to detector or fsync_in. Synchronization allows the generator to follow the phase of the detector timing. Synchronization of the output to the input allows the developer to override each individual timing signal with different settings such as signal polarity or start time. For example, the active video signal could be regenerated shifted one cycle earlier or later. This provides a flexible method for regenerating video timing output signals with different settings while remaining synchronized to the input timing.
@@ -1686,7 +1693,7 @@ This section illustrates likely usage scenarios for the Xilinx Video Timing Cont
 
 <span id="page-58-0"/>![_page_58_Figure_2](pg016_v_tc/_page_58_Figure_2.jpeg)
 
-*Figure 3‐8:* **Example Video Timing Controller Use Model**
+_Figure 3‐8:_ **Example Video Timing Controller Use Model**
 
 [Figure](#page-58-0) [3-8](#page-58-0) shows four features of the Video Timing Controller being utilized in a video system:
 
@@ -1709,7 +1716,7 @@ If the video system requires that only complete video frames are sent from the V
 
 ![_page_59_Figure_5](pg016_v_tc/_page_59_Figure_5.jpeg)
 
-*Figure 3‐9:* **Video Timing Controller Generator Synchronization Use Model**
+_Figure 3‐9:_ **Video Timing Controller Generator Synchronization Use Model**
 
 [Figure](#page-59-0) [3-9](#page-59-0) shows the ability of the Video Timing Controller to synchronize the timing generator to an incoming frame sync, vertical sync or vertical blank signal. This is useful to generate timing signals that are not present. For example, if blank signals can be generated from sync signals. Also, this allows the timing generator to synchronize to a separate timing generator
 
@@ -1717,7 +1724,7 @@ In this example, the bottom timing generator can be synchronized to the top timi
 
 ![_page_59_Picture_9](pg016_v_tc/_page_59_Picture_9.jpeg)
 
-**IMPORTANT:** *The timing generator can be offset from the input by configuring the Generator Global Delay Register (Address Offset 0x140)]*
+**IMPORTANT:** _The timing generator can be offset from the input by configuring the Generator Global Delay Register (Address Offset 0x140)]_
 
 Once the fsync_in input is selected, the pixel or line offset delay of the synchronized generator can be configured with the Generator Global Delay Register.
 
@@ -1765,13 +1772,13 @@ The Video Timing Controller core has two reset pins, RESETn and S_AXI_ARESETn, o
 
 The Video Timing Controller core has two reset sources: the RESETn pin (hardware reset), and the software reset provided via the AXI4-Lite control interface (when present). The software reset is available via the control register at address offset 0x0000, bit 31.
 
-**IMPORTANT:** *RESETn is not synchronized internally to the video timing processing. De-asserting RESETn while frame timing is being process can lead to incomplete frames (from the generator).*
+**IMPORTANT:** _RESETn is not synchronized internally to the video timing processing. De-asserting RESETn while frame timing is being process can lead to incomplete frames (from the generator)._
 
 The external reset pulse needs to be held for at least 32 CLK cycles to reset the core. The RESETn signal only resets the video timing interfaces and processing of the core. The AXI4-Lite interface is unaffected by the RESETn signal to allow the video timing processing core to be reset without halting the AXI4-Lite interface. However, if the RESETn is asserted low during an AXI4-Lite register read or write, the AXI4-Lite interface asserts the slave error response (0x2) for all addresses.
 
 ![_page_61_Picture_14](pg016_v_tc/_page_61_Picture_14.jpeg)
 
-**IMPORTANT:** *When a system with multiple-clocks and corresponding reset signals are being reset, the reset generator has to ensure all signals are asserted/de-asserted long enough so that all interfaces and clock-domains are correctly reinitialized.*
+**IMPORTANT:** _When a system with multiple-clocks and corresponding reset signals are being reset, the reset generator has to ensure all signals are asserted/de-asserted long enough so that all interfaces and clock-domains are correctly reinitialized._
 
 ### **S_AXI_ARESETn**
 
@@ -1794,52 +1801,53 @@ You can customize the IP for use in your design by specifying values for the var
 - 1. Select the IP from the IP catalog.
 - 2. Double-click on the selected IP or select the Customize IP command from the toolbar or popup menu.
 
-For details, see the sections, "Working with IP" and "Customizing IP for the Design" in the *Vivado Design Suite User Guide: Designing with IP* ([UG896](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug896-vivado-ip.pdf)) []([UG910)](https://www.xilinx.com/support/documentation/sw_manuals_j/v=latest/ug910-vivado-getting-started.pdf|[#page-88-3|%5C[Ref) [\[Ref](#page-88-4) [5\](#page-88-4).
+For details, see the sections, "Working with IP" and "Customizing IP for the Design" in the _Vivado Design Suite User Guide: Designing with IP_ ([UG896](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug896-vivado-ip.pdf)) []([UG910)](https://www.xilinx.com/support/documentation/sw_manuals_j/v=latest/ug910-vivado-getting-started.pdf|[#page-88-3|%5C[Ref) [\[Ref](#page-88-4) [5\](#page-88-4).
 
-If you are customizing and generating the core in the Vivado IP Integrator, see the *Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator* (UG994) [\[Ref](#page-88-5) [7\](#page-88-5) for detailed information. IP Integrator might auto-compute certain configuration values when validating or generating the design. To check whether the values do change, see the description of the parameter in this chapter. To view the parameter value you can run the validate_bd_design command in the Tcl console.
+If you are customizing and generating the core in the Vivado IP Integrator, see the _Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator_ (UG994) [\[Ref](#page-88-5) [7\](#page-88-5) for detailed information. IP Integrator might auto-compute certain configuration values when validating or generating the design. To check whether the values do change, see the description of the parameter in this chapter. To view the parameter value you can run the validate_bd_design command in the Tcl console.
 
-*Note:* Figures in this chapter are illustrations of the Vivado IDE. This layout might vary from the current version.
+_Note:_ Figures in this chapter are illustrations of the Vivado IDE. This layout might vary from the current version.
 
 ## <span id="page-63-2"/>**Graphical User Interface**
 
 The Xilinx Video Timing Controller core is easily configured to meet the developer's specific needs through the Vivado tools graphical user interface ([Figure](#page-64-0) [4-1,](#page-64-0) [Figure](#page-65-0) [4-2)](#page-65-0). This section provides a quick reference to parameters that can be configured at generation time. <span id="page-64-0"/>X-Ref Target - Figure 4-1
 
-*Figure 4‐1:* **Vivado IP Catalog GUI - Main Window**
+_Figure 4‐1:_ **Vivado IP Catalog GUI - Main Window**
 
 <span id="page-65-0"/>X-Ref Target - Figure 4-2
 
-*Figure 4‐2:* **Vivado IP Catalog GUI - Default/Constant Mode Options Tab**
+_Figure 4‐2:_ **Vivado IP Catalog GUI - Default/Constant Mode Options Tab**
 
-*Figure 4‐3:* **Vivado IP GUI - Frame Sync Position Tab**
+_Figure 4‐3:_ **Vivado IP GUI - Frame Sync Position Tab**
 
 The GUI displays a representation of the IP symbol on the left side and the parameter assignments on the right side, described as follows:
 
-- **Component Name:** The component name is used as the base name of output files generated for the module. Names must begin with a letter and must be composed from characters: a to z, 0 to 9 and "_".
-*Note:* The name **v_tc_v6_1** is not allowed.
+- **Component Name:** The component name is used as the base name of output files generated for the module. Names must begin with a letter and must be composed from characters: a to z, 0 to 9 and "\_".
+  _Note:_ The name **v_tc_v6_1** is not allowed.
 
 - **Optional Features**:
-	- ° **Include AXI4-Lite Interface**: When selected, the core is generated with an AXI4-Lite interface, which gives access to dynamically program and change processing parameters. For more information, refer to Chapter 2, Core Interfaces.
-	- ° **Include INTC Interface**: When selected, the core generates the optional INTC_IF port, which gives parallel access to signals indicating frame processing status and error conditions. For more information, refer to Interrupts in Chapter 2.
-		- **Interlaced Video Support**: When selected, the core is generated with interlaced video detection and/or generation enabled.
-		- **Synchronize Generator to Detector or to fsync_in**: When selected, the timing generator automatically synchronizes to the detector or to the fsync_in input port. Otherwise, the generator runs in free-run mode.
+
+  - ° **Include AXI4-Lite Interface**: When selected, the core is generated with an AXI4-Lite interface, which gives access to dynamically program and change processing parameters. For more information, refer to Chapter 2, Core Interfaces.
+  - ° **Include INTC Interface**: When selected, the core generates the optional INTC_IF port, which gives parallel access to signals indicating frame processing status and error conditions. For more information, refer to Interrupts in Chapter 2.
+    - **Interlaced Video Support**: When selected, the core is generated with interlaced video detection and/or generation enabled.
+    - **Synchronize Generator to Detector or to fsync_in**: When selected, the timing generator automatically synchronizes to the detector or to the fsync_in input port. Otherwise, the generator runs in free-run mode.
 
 - **Options**:
-	- ° **Maximum Clocks per Line**: This parameter sets the maximum number of clock cycles per video line that the Video Timing Controller can generate or detect. Values of 128, 256, 512, 1024, 2048, 4096 and 8192 are valid.
-	- ° **Maximum Lines per Frame**: This parameter sets the maximum number of lines per video frame that the Video Timing Controller can generate or detect. Values of 128, 256, 512, 1024, 2048, 4096 and 8192 are valid.
-	- ° **Frame Syncs**: This parameter sets the number of frame synchronization outputs to generate and supports up to 16 independent outputs.
-	- ° **Enable Generation**: This parameter enables or disables the video timing outputs.
-	- ° **Enable Detection**: This parameter enables or disables the detecting the timing of the video inputs.
-	- ° **Generation Options**:
-		- **Field ID Generation**: This parameter enables or disables generating the field ID output.
-		- **Vertical Blank Generation**: This parameter enables or disables generating the vertical blank output.
-		- **Horizontal Blank Generation**: This parameter enables or disables generating the horizontal blank output.
-		- **Vertical Sync Generation**: This parameter enables or disables generating the vertical synchronization output.
-		- **Horizontal Sync Generation**: This parameter enables or disables generating the horizontal synchronization output.
-		- **Active Video Generation**: This parameter enables or disables generating the active video output.
-		- **Active Chroma Generation**: This parameter enables or disables generating the active chroma output.
-		- **Auto Generation Mode**: When enabled, this parameter will cause the generated video timing outputs to change based on the detected inputs. If this parameter is disabled, the video timing outputs will be generated based on only the first detected input format. The output for the generated synchronization signals will continue even if the detection block loses lock. This parameter is available only if both the **Enable Generation** and **Enable Detection** parameters are enabled. Note: This parameter has an effect only if one or more of the source select control register bits are set to low.
-	- ° **Detection Options**:
-		- **Field ID Detection**: This parameter enables or disables detecting the field id input.
+  - ° **Maximum Clocks per Line**: This parameter sets the maximum number of clock cycles per video line that the Video Timing Controller can generate or detect. Values of 128, 256, 512, 1024, 2048, 4096 and 8192 are valid.
+  - ° **Maximum Lines per Frame**: This parameter sets the maximum number of lines per video frame that the Video Timing Controller can generate or detect. Values of 128, 256, 512, 1024, 2048, 4096 and 8192 are valid.
+  - ° **Frame Syncs**: This parameter sets the number of frame synchronization outputs to generate and supports up to 16 independent outputs.
+  - ° **Enable Generation**: This parameter enables or disables the video timing outputs.
+  - ° **Enable Detection**: This parameter enables or disables the detecting the timing of the video inputs.
+  - ° **Generation Options**:
+    - **Field ID Generation**: This parameter enables or disables generating the field ID output.
+    - **Vertical Blank Generation**: This parameter enables or disables generating the vertical blank output.
+    - **Horizontal Blank Generation**: This parameter enables or disables generating the horizontal blank output.
+    - **Vertical Sync Generation**: This parameter enables or disables generating the vertical synchronization output.
+    - **Horizontal Sync Generation**: This parameter enables or disables generating the horizontal synchronization output.
+    - **Active Video Generation**: This parameter enables or disables generating the active video output.
+    - **Active Chroma Generation**: This parameter enables or disables generating the active chroma output.
+    - **Auto Generation Mode**: When enabled, this parameter will cause the generated video timing outputs to change based on the detected inputs. If this parameter is disabled, the video timing outputs will be generated based on only the first detected input format. The output for the generated synchronization signals will continue even if the detection block loses lock. This parameter is available only if both the **Enable Generation** and **Enable Detection** parameters are enabled. Note: This parameter has an effect only if one or more of the source select control register bits are set to low.
+  - ° **Detection Options**:
+    - **Field ID Detection**: This parameter enables or disables detecting the field id input.
 - **Vertical Blank Detection**: This parameter enables or disables detecting the vertical blank input. If the vblank_in input will not be connected, then the **Vertical Blank Detection** option must be deselected.
 - **Horizontal Blank Detection**: This parameter enables or disables detecting the horizontal blank input. If the hblank_in input will not be connected, then the **Horizontal Blank Detection** option must be deselected.
 - **Vertical Sync Detection**: This parameter enables or disables detecting the vertical synchronization input. If the vsync_in input will not be connected, then the **Vertical Sync Detection** option must be deselected.
@@ -1847,28 +1855,28 @@ The GUI displays a representation of the IP symbol on the left side and the para
 - **Active Video Detection**: This parameter enables or disables detecting the active video input. If the active_video_in input will not be connected, then the **Active Video Detection** option must be deselected.
 - **Active Chroma Detection**: This parameter enables or disables detecting the active chroma input. If the active_chroma_in input will not be connected, then the **Active Chroma Detection** option must be deselected.
 - **Constant/Default Timing Generation Options**:
-	- ° **Video Format**:
-		- **Video Mode**: This parameter sets the default video format and controls the Horizontal, Vertical and Horizontal Fine Adjustment settings below. Values of 720p, 480p, 576p, 1080p, 352x288p, 352x576p, 480x576p, 544x575p, 704x576p, 704x480p, 640x480p, 800x600p, 1024x768p, 1280x1024p, 1600x1200p or Custom are valid. The interlaced video modes of 1080i, 480i and 576i are also available when the **Interlaced Support** parameter is checked. Video Modes are removed or added to this list based upon the sizes selected in the **Max Clocks per Line** and **Max Lines per Frame** parameters.
-		- **Chroma Format**: This parameter sets the default value of the video format in the GENERATOR ENCODING register at address offset 0x68. This controls the behavior of the active_chroma_out output port.
-		- **Chroma Parity**: This parameter sets the default value of the chroma parity in the GENERATOR ENCODING register at address offset 0x68. This controls the behavior of the active_chroma_out output port.
-	- ° **Horizontal Settings**:
-		- **Active Size**: This parameter sets the default number of clock cycles per frame (without blanking) in the GENERATOR ACTIVE_SIZE register at address offset 0x060.
-		- **Frame Size**: This parameter sets the default number of clock cycles per frame (with blanking) in the GENERATOR HSIZE register at address offset 0x70.
+  - ° **Video Format**:
+    - **Video Mode**: This parameter sets the default video format and controls the Horizontal, Vertical and Horizontal Fine Adjustment settings below. Values of 720p, 480p, 576p, 1080p, 352x288p, 352x576p, 480x576p, 544x575p, 704x576p, 704x480p, 640x480p, 800x600p, 1024x768p, 1280x1024p, 1600x1200p or Custom are valid. The interlaced video modes of 1080i, 480i and 576i are also available when the **Interlaced Support** parameter is checked. Video Modes are removed or added to this list based upon the sizes selected in the **Max Clocks per Line** and **Max Lines per Frame** parameters.
+    - **Chroma Format**: This parameter sets the default value of the video format in the GENERATOR ENCODING register at address offset 0x68. This controls the behavior of the active_chroma_out output port.
+    - **Chroma Parity**: This parameter sets the default value of the chroma parity in the GENERATOR ENCODING register at address offset 0x68. This controls the behavior of the active_chroma_out output port.
+  - ° **Horizontal Settings**:
+    - **Active Size**: This parameter sets the default number of clock cycles per frame (without blanking) in the GENERATOR ACTIVE_SIZE register at address offset 0x060.
+    - **Frame Size**: This parameter sets the default number of clock cycles per frame (with blanking) in the GENERATOR HSIZE register at address offset 0x70.
 - **Sync Start**: This parameter sets the default value of the clock cycle count during which the horizontal sync starts in the GENERATOR HSYNC register at address offset 0x78.
 - **Sync End**: This parameter sets the default value of the clock cycle count during which the horizontal sync ends in the GENERATOR HSYNC register at address offset 0x78.
 - ° **Frame/Field 0 Vertical Settings**:
-	- **Active Size**: This parameter sets the default number of lines per frame (without blanking) in the GENERATOR ACTIVE_SIZE register at address offset 0x060.
-	- **Frame Size**: This parameter sets the frame/field 0 default number of lines per frame size (with blanking) in the GENERATOR VSIZE register at address offset 0x74, bits 12:0.
-	- **Sync Start**: This parameter sets the default value of the line count during which the vertical sync starts in the GENERATOR F0_VSYNC_V register at address offset 0x80.
-	- **Sync End**: This parameter sets the default value of the line count during which the vertical sync ends in the GENERATOR F0_VSYNC_V register at address offset 0x80.
+  - **Active Size**: This parameter sets the default number of lines per frame (without blanking) in the GENERATOR ACTIVE_SIZE register at address offset 0x060.
+  - **Frame Size**: This parameter sets the frame/field 0 default number of lines per frame size (with blanking) in the GENERATOR VSIZE register at address offset 0x74, bits 12:0.
+  - **Sync Start**: This parameter sets the default value of the line count during which the vertical sync starts in the GENERATOR F0_VSYNC_V register at address offset 0x80.
+  - **Sync End**: This parameter sets the default value of the line count during which the vertical sync ends in the GENERATOR F0_VSYNC_V register at address offset 0x80.
 - **° Frame/Field 0 Horizontal Fine Adjustment:**
-	- **Vblank Start**: This parameter sets the default value of the clock cycle count during which the vertical blank starts in the GENERATOR F0_VBLANK_H register at address offset 0x7C.
-	- **Vblank End**: This parameter sets the default value of the clock cycle count during which the vertical blank ends in the GENERATOR F0_VBLANK_H register at address offset 0x7C.
-	- **VSync Start**: This parameter sets the default value of the clock cycle count during which the vertical sync starts in the GENERATOR F0_VSYNC_H register at address offset 0x84.
-	- **Vsync End**: This parameter sets the default value of the clock cycle count during which the vertical sync ends in the GENERATOR F0_VSYNC_H register at address offset 0x84.
+  - **Vblank Start**: This parameter sets the default value of the clock cycle count during which the vertical blank starts in the GENERATOR F0_VBLANK_H register at address offset 0x7C.
+  - **Vblank End**: This parameter sets the default value of the clock cycle count during which the vertical blank ends in the GENERATOR F0_VBLANK_H register at address offset 0x7C.
+  - **VSync Start**: This parameter sets the default value of the clock cycle count during which the vertical sync starts in the GENERATOR F0_VSYNC_H register at address offset 0x84.
+  - **Vsync End**: This parameter sets the default value of the clock cycle count during which the vertical sync ends in the GENERATOR F0_VSYNC_H register at address offset 0x84.
 - ° **Field 1 Vertical Settings:**
-	- **Interlaced**: This parameter enables generating interlaced video and sets the Interlaced bit (6) in the GENERATOR ENCODING register to 1. This parameter is only available when the **Interlaced Video Support** parameter is enabled.
-	- **Frame Size**: This parameter sets the Field 1 default number of lines per frame size (with blanking) in the GENERATOR VSIZE register at address offset 0x74, bits 28:16.
+  - **Interlaced**: This parameter enables generating interlaced video and sets the Interlaced bit (6) in the GENERATOR ENCODING register to 1. This parameter is only available when the **Interlaced Video Support** parameter is enabled.
+  - **Frame Size**: This parameter sets the Field 1 default number of lines per frame size (with blanking) in the GENERATOR VSIZE register at address offset 0x74, bits 28:16.
 - **Sync Start**: This parameter sets the Field 1 default value of the line count during which the vertical sync starts in the GENERATOR F1_VSYNC_V register at address offset 0x8C.
 - **Sync End:** This parameter sets the Field 1 default value of the line count during which the vertical sync ends in the GENERATOR F1_VSYNC_V register at address offset 0x8C.
 
@@ -1879,18 +1887,18 @@ The GUI displays a representation of the IP symbol on the left side and the para
 - **VSync Start**: This parameter sets the Field 1 default value of the clock cycle count during which the vertical sync starts in the GENERATOR F1_VSYNC_H register at address offset 0x90.
 - **Vsync End**: This parameter sets the Field 1 default value of the clock cycle count during which the vertical sync ends in the GENERATOR F1_VSYNC_H register at address offset 0x90.
 - ° **Active Polarity**:
-	- **Field ID**: This parameter sets the polarity of the field_id_out signal. Values of **Active High** or **Active Low** are valid. This parameter is enabled when the **Interlaced Video Support** and **Interlaced** parameters are enabled.
-	- **Vblank**: This parameter sets the polarity of the vblank_out signal. Values of **Active High** or **Active Low** are valid.
-	- **Hblank**: This parameter sets the polarity of the hblank_out signal. Values of **Active High** or **Active Low** are valid.
-	- **Vsync**: This parameter sets the polarity of the vsync_out signal. Values of **Active High** or **Active Low** are valid.
-	- **Hsync**: This parameter sets the polarity of the hsync_out signal. Values of **Active High** or **Active Low** are valid.
-	- **Active Video**: This parameter sets the polarity of the active_video_out signal. Values of **Active High** or **Active Low** are valid.
-	- **Active Chroma**: This parameter sets the polarity of the active_chroma_out signal. Values of **Active High** or **Active Low** are valid.
+  - **Field ID**: This parameter sets the polarity of the field_id_out signal. Values of **Active High** or **Active Low** are valid. This parameter is enabled when the **Interlaced Video Support** and **Interlaced** parameters are enabled.
+  - **Vblank**: This parameter sets the polarity of the vblank_out signal. Values of **Active High** or **Active Low** are valid.
+  - **Hblank**: This parameter sets the polarity of the hblank_out signal. Values of **Active High** or **Active Low** are valid.
+  - **Vsync**: This parameter sets the polarity of the vsync_out signal. Values of **Active High** or **Active Low** are valid.
+  - **Hsync**: This parameter sets the polarity of the hsync_out signal. Values of **Active High** or **Active Low** are valid.
+  - **Active Video**: This parameter sets the polarity of the active_video_out signal. Values of **Active High** or **Active Low** are valid.
+  - **Active Chroma**: This parameter sets the polarity of the active_chroma_out signal. Values of **Active High** or **Active Low** are valid.
 - ° **Frame Sync Position**:
 - **Frame Sync # Horizontal Position**: These parameters set the default value of the clock cycle count during which Frame Sync # is active in the FRAME SYNC 0-15 CONFIG registers at address offset 0x100-0x13c.
 - **Frame Sync # Vertical Position**: These parameters set the default value of the line count during which Frame Sync # is active in the FRAME SYNC 0-15 CONFIG registers at address offset 0x100-0x13c.
 
-*Note:* The parameter values within the **Constant/Default Timing Generation Options** will also be the values used during timing generation when the Include AXI4-Lite Register Interface parameter is disabled. These parameter values will be used when the core is in constant mode when it does not have an AXI4-Lite interface.
+_Note:_ The parameter values within the **Constant/Default Timing Generation Options** will also be the values used during timing generation when the Include AXI4-Lite Register Interface parameter is disabled. These parameter values will be used when the core is in constant mode when it does not have an AXI4-Lite interface.
 
 # <span id="page-71-0"/>**Output Generation**
 
@@ -1900,10 +1908,10 @@ Vivado generates the files necessary to build the core and place those files in 
 
 The Vivado tools output consists of some or all the following files.
 
-*Table 4‐1:* **Vivado Software Output** 
+_Table 4‐1:_ **Vivado Software Output**
 
 | Name          | Description                                                                                                                                                            |
-|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | v_tc_v6_1     | Library directory for the v_tc_v6_1 core IP-XACT XML file describes which<br>options were used to generate the core. An XCI file can also be used as a<br>source file. |
 | v_tc_v6_1.veo | Verilog instantiation template                                                                                                                                         |
 | v_tc_v6_1.vho | VHDL instantiation template                                                                                                                                            |
@@ -1922,13 +1930,13 @@ The only constraints required are clock frequency constraints for the video cloc
 
 # <span id="page-73-0"/>Simulation
 
-This chapter contains information about simulating IP in the Vivado® Design Suite environment. For comprehensive information about Vivado simulation components, as well as information about using supported third party tools, see the *Vivado Design Suite User Guide: Logic Simulation* (UG900) [\[Ref](#page-88-6) [6\](#page-88-6)
+This chapter contains information about simulating IP in the Vivado® Design Suite environment. For comprehensive information about Vivado simulation components, as well as information about using supported third party tools, see the _Vivado Design Suite User Guide: Logic Simulation_ (UG900) [\[Ref](#page-88-6) [6\](#page-88-6)
 
 ![_page_74_Picture_0](pg016_v_tc/_page_74_Picture_0.jpeg)
 
 # <span id="page-74-0"/>Synthesis and Implementation
 
-For details about synthesis and implementation, see "Synthesizing IP" and "Implementing IP" in the *Vivado Design Suite User Guide: Designing with IP* ([UG896](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug896-vivado-ip.pdf)) [\[Ref](#page-88-3) [3\](#page-88-3)
+For details about synthesis and implementation, see "Synthesizing IP" and "Implementing IP" in the _Vivado Design Suite User Guide: Designing with IP_ ([UG896](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug896-vivado-ip.pdf)) [\[Ref](#page-88-3) [3\](#page-88-3)
 
 ![_page_75_Picture_0](pg016_v_tc/_page_75_Picture_0.jpeg)
 
@@ -1954,24 +1962,24 @@ The following files are expected to be generated in the in the demonstration tes
 - axi4s_video_mst.v
 - axi4s_video_slv.v
 - ce_generator.v
-- tb_<IP_instance_name>.v
+- tb\_<IP_instance_name>.v
 
 ### **Test Bench Structure**
 
-The top-level entity is **tb_<IP_instance_name>**.
+The top-level entity is **tb\_<IP_instance_name>**.
 
 It instantiates the following modules:
 
 - DUT
-The <IP> core instance under test.
+  The <IP> core instance under test.
 
 - axi4lite_mst
-The AXI4-Lite master module, which initiates AXI4-Lite transactions to program core registers.
+  The AXI4-Lite master module, which initiates AXI4-Lite transactions to program core registers.
 
 - axi4s_video_mst
-The AXI4-Stream master module, which generates ramp data and initiates AXI4-Stream transactions to provide video stimuli for the core and can also be used to open stimuli files and convert them into corresponding AXI4-Stream transactions.
+  The AXI4-Stream master module, which generates ramp data and initiates AXI4-Stream transactions to provide video stimuli for the core and can also be used to open stimuli files and convert them into corresponding AXI4-Stream transactions.
 
-To do this, edit tb_<IP_instance_name>.v:
+To do this, edit tb\_<IP_instance_name>.v:
 
 - a. Add define macro for the stimuli file name and directory path define STIMULI_FILE_NAME<path><filename>.
 - b. Comment-out/remove the following line: MST.is_ramp_gen(`C_ACTIVE_ROWS, `C_ACTIVE_COLS, 2); and replace with the following line: MST.use_file(`STIMULI_FILE_NAME);
@@ -1979,7 +1987,7 @@ To do this, edit tb_<IP_instance_name>.v:
 
 The AXI4-Stream slave module, which acts as a passive slave to provide handshake signals for the AXI4-Stream transactions from the core output, can be used to open the data files and verify the output from the core.
 
-To do this, edit tb_<IP_instance_name>.v:
+To do this, edit tb\_<IP_instance_name>.v:
 
 - a. Add define macro for the golden file name and directory path define GOLDEN_FILE_NAME "<path><filename>".
 - b. Comment out the following line: SLV.is_passive; and replace with the following line: SLV.use_file(`GOLDEN_FILE_NAME);
@@ -2011,7 +2019,7 @@ A highly parameterizable test bench was used to test the Video Timing Controller
 The Video Timing Controller core has been tested in a variety of hardware platforms at Xilinx to represent a variety of parameterizations, including the following:
 
 - A test design was developed for the core that incorporated a MicroBlaze™ processor, AXI4 Interconnect and various other peripherals. The software for the test system included live video input for the Video Timing Controller core. The Video Timing Controller, in addition to live video, was also connected in loopback allow the generator to feed the detector for a robust loopback test. Various tests could be supported by varying the configuration of the Timing Controller core or by loading a different software executable. The MicroBlaze processor was responsible for:
-	- ° Initializing the appropriate input and output buffers in external memory.
+  - ° Initializing the appropriate input and output buffers in external memory.
 - ° Initializing the Video Timing Controller core.
 - ° Initializing the HDMI/DVI input and output cores for live video.
 - ° Launching the test.
@@ -2026,7 +2034,7 @@ This appendix contains information about migrating from an ISE design to the Viv
 
 # <span id="page-80-1"/>**Migrating to the Vivado Design Suite**
 
-For information about migration to Vivado Design Suite, see *ISE to Vivado Design Suite Migration Guide* (UG911) [\[Ref](#page-88-7) [2\](#page-88-7).
+For information about migration to Vivado Design Suite, see _ISE to Vivado Design Suite Migration Guide_ (UG911) [\[Ref](#page-88-7) [2\](#page-88-7).
 
 # <span id="page-80-2"/>**Upgrading in Vivado Design Suite**
 
@@ -2055,7 +2063,7 @@ The Video Timing Controller v4.00.a also added the ability to detect and generat
 
 ### **Migrating to the AXI4-Lite Interface**
 
-The Video Timing Controller v4.00.a changed from the PLB processor interface to the AXI4-Lite interface. As a result, all of the PLB-related connections have been replaced with an AXI4-Lite interface. For more information, see the *AXI Reference Guide* [\[Ref](#page-88-2) [1\](#page-88-2).
+The Video Timing Controller v4.00.a changed from the PLB processor interface to the AXI4-Lite interface. As a result, all of the PLB-related connections have been replaced with an AXI4-Lite interface. For more information, see the _AXI Reference Guide_ [\[Ref](#page-88-2) [1\](#page-88-2).
 
 ### **Functionality Changes**
 
@@ -2069,7 +2077,7 @@ The Video Timing Controller v3.0 added the support for the AXI4-Lite interface w
 
 ![_page_82_Picture_0](pg016_v_tc/_page_82_Picture_0.jpeg)
 
-*Appendix C*
+_Appendix C_
 
 # <span id="page-82-0"/>Debugging
 
@@ -2077,7 +2085,7 @@ This appendix includes details about resources available on the Xilinx Support w
 
 ## <span id="page-82-1"/>**Finding Help on Xilinx.com**
 
-To help in the design and debug process when using the Video Timing Controller, the [Xilinx](https://www.xilinx.com/support)  [Support web page](https://www.xilinx.com/support) contains key resources such as product documentation, release notes, answer records, information about known issues, and links for opening a Technical Support Web Case.
+To help in the design and debug process when using the Video Timing Controller, the [Xilinx](https://www.xilinx.com/support) [Support web page](https://www.xilinx.com/support) contains key resources such as product documentation, release notes, answer records, information about known issues, and links for opening a Technical Support Web Case.
 
 ### **Documentation**
 
@@ -2116,7 +2124,7 @@ To contact Xilinx Technical Support, navigate to the [Xilinx Support web page.](
 - 1. [Open a WebCase by selecting the](https://www.xilinx.com/support/clearexpress/websupport.htm) WebCase link located under Support Quick Links.
 - A block diagram of the video system that explains the video source, destination and IP (custom and Xilinx) used.
 
-*Note:* Access to WebCase is not available in all cases. Please login to the WebCase tool to see your specific support options.
+_Note:_ Access to WebCase is not available in all cases. Please login to the WebCase tool to see your specific support options.
 
 # <span id="page-83-0"/>**Debug Tools**
 
@@ -2124,7 +2132,7 @@ There are many tools available to address Video Timing Controller design issues.
 
 ### **Example Design**
 
-The Video Timing Controller is delivered with an example test bench. Information about the example test bench can be found in *Chapter 6, Example Design for the Vivado Design Suite*.
+The Video Timing Controller is delivered with an example test bench. Information about the example test bench can be found in _Chapter 6, Example Design for the Vivado Design Suite_.
 
 ### **Vivado Design Suite Debug Feature**
 
@@ -2142,8 +2150,8 @@ The Vivado logic analyzer is used to interact with the logic debug LogiCORE IP c
 Various Xilinx development boards support Video Timing Controller. These boards can be used to prototype designs and establish that the core can communicate with the system.
 
 - 7 series evaluation boards
-	- ° KC705
-	- ° ZC702
+  - ° KC705
+  - ° ZC702
 
 ### **License Checkers**
 
@@ -2155,7 +2163,7 @@ If the IP requires a license key, the key must be verified. The Vivado tool flow
 
 ![_page_84_Picture_16](pg016_v_tc/_page_84_Picture_16.jpeg)
 
-**IMPORTANT:** *IP license level is ignored at checkpoints. The test confirms a valid license exists. It does not check IP license level.*
+**IMPORTANT:** _IP license level is ignored at checkpoints. The test confirms a valid license exists. It does not check IP license level._
 
 # <span id="page-84-0"/>**Hardware Debug**
 
@@ -2182,14 +2190,14 @@ The Video Timing Controller hardware evaluation core times out after approximate
 [Table](#page-85-1) [C-1](#page-85-1) describes how to troubleshoot the AXI4-Lite interface.
 
 | Symptom                                                                                                                                                           | Solution                                                                                                                                                      |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Readback from the Version<br>Register through the AXI4-Lite<br>interface times out, or a core<br>instance without an AXI4-Lite<br>interface seems non-responsive. | Are the S_AXI_ACLK and ACLK pins connected?<br>The VERSION_REGISTER readout issue may be indicative of the<br>core not receiving the AXI4-Lite interface.     |
 | Readback from the Version<br>Register through the AXI4-Lite<br>interface times out, or a core<br>instance without an AXI4-Lite<br>interface seems non-responsive. | Is the core enabled? Is s_axi_aclken connected to vcc?<br>Verify that signal ACLKEN is connected to either net_vcc or to a<br>designated clock enable signal. |
 
 <span id="page-85-1"/>
 
 | Symptom                         | Solution                                                          |
-|---------------------------------|-------------------------------------------------------------------|
+| ------------------------------- | ----------------------------------------------------------------- |
 | Readback from the Version       | Is the core in reset?                                             |
 | Register through the AXI4-Lite  | S_AXI_ARESETn and ARESETn should be connected to vcc for          |
 | interface times out, or a core  | the core not to be in reset. Verify that the S_AXI_ARESETn and    |
@@ -2199,7 +2207,7 @@ The Video Timing Controller hardware evaluation core times out after approximate
 | VERSION_REGISTER is different   | updated. Ensure that old core versions, implementation files, and |
 | from expected default values    | implementation caches have been cleared.                          |
 
-#### *Table C‐1:* **Troubleshooting the AXI4-Lite Interface** *(Cont'd)*
+#### _Table C‐1:_ **Troubleshooting the AXI4-Lite Interface** _(Cont'd)_
 
 Assuming the AXI4-Lite interface works, the second step is to bring up the AXI4-Stream interfaces.
 
@@ -2208,16 +2216,16 @@ Assuming the AXI4-Lite interface works, the second step is to bring up the AXI4-
 [Table](#page-86-0) [C-2](#page-86-0) describes how to troubleshoot third-party interfaces.
 
 | Symptom                                                                                                                           | Solution                                                                                                                                                                                                                                                                                                           |
-|-----------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Severe color<br>distortion or<br>color-swap when<br>interfacing to<br>third-party video IP.                                       | Verify that the color component logical addressing on the AXI4-Stream TDATA<br>signal is in according to Data Interface in Chapter 2. If misaligned:<br>In HDL, break up the TDATA vector to constituent components and manually<br>connect the slave and master interface sides.                                  |
 | Severe color<br>distortion or<br>color-swap when<br>processing video<br>written to external<br>memory using the<br>AXI-VDMA core. | Unless the particular software driver was developed with the AXI4-Stream TDATA<br>signal color component assignments described in Data Interface in Chapter 2 in<br>mind, there are no guarantees that the software correctly identifies bits<br>corresponding to color components.                                |
 |                                                                                                                                   | Verify that the color component logical addressing TDATA is in alignment with<br>the data format expected by the software drivers reading/writing external<br>memory. If misaligned:<br>In HDL, break up the TDATA vector to constituent components, and manually<br>connect the slave and master interface sides. |
 
-<span id="page-86-0"/>*Table C‐2:* **Troubleshooting Third-Party Interfaces**
+<span id="page-86-0"/>_Table C‐2:_ **Troubleshooting Third-Party Interfaces**
 
 ![_page_87_Picture_0](pg016_v_tc/_page_87_Picture_0.jpeg)
 
-# *Appendix D*
+# _Appendix D_
 
 # <span id="page-87-0"/>Additional Resources
 
@@ -2248,26 +2256,26 @@ Xilinx Design Hubs provide links to documentation organized by design tasks and 
 - In the Xilinx Documentation Navigator, click the **Design Hubs View** tab.
 - On the Xilinx website, see the [Design Hubs](https://www.xilinx.com/cgi-bin/docs/ndoc?t=design+hubs) page.
 
-*Note:* For more information on Documentation Navigator, see the [Documentation Navigator](https://www.xilinx.com/cgi-bin/docs/rdoc?t=docnav) page on the Xilinx website.
+_Note:_ For more information on Documentation Navigator, see the [Documentation Navigator](https://www.xilinx.com/cgi-bin/docs/rdoc?t=docnav) page on the Xilinx website.
 
 # <span id="page-88-0"/>**References**
 
 These documents provide supplemental material useful with this user guide:
 
-- <span id="page-88-2"/>1. *Vivado AXI Reference Guide* ([UG1037)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=axi_ref_guide;v=latest;d=ug1037-vivado-axi-reference-guide.pdf)
-- <span id="page-88-7"/>2. *ISE to Vivado Design Suite Migration Guide* ([UG911)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug911-vivado-migration.pdf)
-- <span id="page-88-3"/>3. *Vivado Design Suite User Guide: Designing with IP* ([UG896)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug896-vivado-ip.pdf)
-- 4. *Vivado Design Suite User Guide: Programming and Debugging* ([UG908)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug908-vivado-programming-debugging.pdf)
-- <span id="page-88-4"/>5. *Vivado Design Suite User Guide: Getting Started* ([UG910)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug910-vivado-getting-started.pdf)
-- <span id="page-88-6"/>6. *Vivado Design Suite User Guide: Logic Simulation* ([UG900)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug900-vivado-logic-simulation.pdf)
-- <span id="page-88-5"/>7. *Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator* ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf)
+- <span id="page-88-2"/>1. _Vivado AXI Reference Guide_ ([UG1037)](https://www.xilinx.com/cgi-bin/docs/ipdoc?c=axi_ref_guide;v=latest;d=ug1037-vivado-axi-reference-guide.pdf)
+- <span id="page-88-7"/>2. _ISE to Vivado Design Suite Migration Guide_ ([UG911)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug911-vivado-migration.pdf)
+- <span id="page-88-3"/>3. _Vivado Design Suite User Guide: Designing with IP_ ([UG896)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug896-vivado-ip.pdf)
+- 4. _Vivado Design Suite User Guide: Programming and Debugging_ ([UG908)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug908-vivado-programming-debugging.pdf)
+- <span id="page-88-4"/>5. _Vivado Design Suite User Guide: Getting Started_ ([UG910)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug910-vivado-getting-started.pdf)
+- <span id="page-88-6"/>6. _Vivado Design Suite User Guide: Logic Simulation_ ([UG900)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug900-vivado-logic-simulation.pdf)
+- <span id="page-88-5"/>7. _Vivado Design Suite User Guide: Designing IP Subsystems Using IP Integrator_ ([UG994)](https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug994-vivado-ip-subsystems.pdf)
 
 # <span id="page-88-1"/>**Revision History**
 
 The following table shows the revision history for this document.
 
 | Date       | Version | Revision                                                                                                                                                                                      |
-|------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 10/04/2017 | 6.1     | Updated The fsync_in Pin section. Updated Control Signals and Timing<br>section to describe dual/quad pixel mode.                                                                             |
 | 11/18/2015 | 6.1     | Added UltraScale+ support.                                                                                                                                                                    |
 | 10/01/2014 | 6.1     | Removed Application Software Development appendix.                                                                                                                                            |

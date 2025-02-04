@@ -10,7 +10,7 @@ VGA signal timings are specified, published, copyrighted and sold by the VESA or
 
 ![_page_0_Figure_6](_page_0_Figure_6.jpeg)
 
-**Figure 13. VGA pin definitions and Basys2 circuit** 
+**Figure 13. VGA pin definitions and Basys2 circuit**
 
 information on other VGA frequencies, refer to documentation available at the VESA website.
 
@@ -20,7 +20,7 @@ displays have evolved to use the same signal timings as CRT displays (so the "si
 
 ![_page_0_Figure_11](_page_0_Figure_11.jpeg)
 
-**Figure 14. CRT deflection system** 
+**Figure 14. CRT deflection system**
 
 entire phosphor-coated display surface of the CRT being charged to 20kV (or more). The rays are focused to a fine beam as they pass through the center of the grids, and then they accelerate to impact on the phosphor-coated display surface. The phosphor surface glows brightly at the impact point, and it continues to glow for several hundred microseconds after the beam is removed. The larger the current fed into the cathode, the brighter the phosphor will glow.
 
@@ -34,7 +34,7 @@ Video data typically comes from a video refresh memory, with one or more bytes a
 
 ![_page_1_Figure_7](_page_1_Figure_7.jpeg)
 
-**Figure 15. VGA system signals** 
+**Figure 15. VGA system signals**
 
 across the display, and retrieve and apply video data to the display at precisely the time the electron beam is moving across a given pixel.
 
@@ -43,7 +43,7 @@ A VGA controller circuit must generate the HS and VS timings signals and coordin
 ![_page_2_Figure_3](_page_2_Figure_3.jpeg)
 
 | Symbol    | Parameter    | Vertical Sync |              |     | Horiz. Sync |      |
-|-----------|--------------|---------------|--------------|-----|-------------|------|
+| --------- | ------------ | ------------- | ------------ | --- | ----------- | ---- |
 |           |              | Time          | Clocks Lines |     | Time        | Clks |
 | TS        | Sync pulse   | 16.7ms        | 416,800      | 521 | 32 us       | 800  |
 | T<br>disp | Display time | 15.36ms       | 384,000      | 480 | 25.6 us     | 640  |
@@ -51,9 +51,9 @@ A VGA controller circuit must generate the HS and VS timings signals and coordin
 | T<br>fp   | Front porch  | 320 us        | 8,000        | 10  | 640 ns      | 16   |
 | T<br>bp   | Back porch   | 928 us        | 23,200       | 29  | 1.92 us     | 48   |
 
-| Figure 16. VGA system timings for 640x480 display |  |
-|---------------------------------------------------|--|
-|---------------------------------------------------|--|
+| Figure 16. VGA system timings for 640x480 display   |     |
+| --------------------------------------------------- | --- |
+| --------------------------------------------------- | --  |
 
 can be derived. Timings for sync pulse width and front and back porch intervals (porch intervals are the pre- and post-sync pulse times during which information cannot be displayed) are based on observations taken from actual VGA displays.
 
