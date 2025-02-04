@@ -179,6 +179,15 @@
 
             cachix.enable = true;
 
+            git-hooks = {
+              hooks = {
+                prettier = {
+                  enable = true;
+                  args = ["--ignore-path .gitignore"];
+                };
+              };
+            };
+
             languages = {
               nix = {
                 enable = true;
