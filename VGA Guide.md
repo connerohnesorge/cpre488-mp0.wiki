@@ -97,7 +97,7 @@ Clock enable signal for video output. This signal ensures proper clocking and ti
 
 These signals control the raster scan behavior of a VGA monitor.
 
-<details open>
+<details >
 <summary>What is a raster scan?</summary>
    A raster scan is the systematic pattern in which an electron beam moves across a CRT (cathode-ray tube) display to create an image, moving horizontally from left to right to draw each line, then quickly returning to the left edge (horizontal retrace) before moving down slightly to start the next line. When it reaches the bottom of the screen, the beam returns to the top (vertical retrace) to begin the next frame. In VGA monitors, this scanning pattern is controlled by synchronization signals (hsync and vsync) that coordinate the timing of these beam movements to ensure proper image formation.
 <br>
