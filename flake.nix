@@ -79,7 +79,6 @@
                 buf
                 alejandra
                 isort
-                sqldiff
                 uv
                 podman
                 esbuild
@@ -96,7 +95,6 @@
                 sqlc
                 flyctl
                 air
-                espeak-ng
                 wireguard-tools
                 ffmpeg
                 protols
@@ -104,9 +102,6 @@
                 iferr
                 reftools
                 go-tools
-                protoc-gen-go
-                protoc-gen-go-grpc
-                protoc-gen-doc
                 clang
                 libclang
                 watchexec
@@ -145,12 +140,9 @@
                     pkgs.zlib
                   ])
                   ++ (lib.optionals isLinux [
-                    pkgs.xorg.libX11
-                    pkgs.ghdl
-                  ])
+                    ])
                   ++ (lib.optionals isDarwin [
-                    rosettaPkgs.ghdl
-                  ])
+                    ])
                 )
               }:$LD_LIBRARY_PATH
             '';
