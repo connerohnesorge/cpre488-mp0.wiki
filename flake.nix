@@ -115,7 +115,6 @@
                 gnumake
                 cmake
                 gcc
-                gdb
                 gnum4
                 stdenv.cc
 
