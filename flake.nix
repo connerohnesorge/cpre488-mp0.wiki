@@ -126,19 +126,9 @@
                 libclang
               ]
               ++ (lib.optionals isLinux (with pkgs; [
-                xorg.libX11
-                ghdl
-                nvc
-              ]))
+                  ]))
               ++ (lib.optionals isDarwin (with pkgs; [
-                darwin.apple_sdk.frameworks.CoreFoundation
-                darwin.apple_sdk.frameworks.Security
-                darwin.apple_sdk.frameworks.SystemConfiguration
-                darwin.apple_sdk.frameworks.Foundation
-                darwin.apple_sdk.frameworks.IOKit
-                rosettaPkgs.ghdl
-                rosettaPkgs.nvc
-              ]));
+                  ]));
 
             enterShell = ''
 
@@ -160,11 +150,6 @@
                     pkgs.ghdl
                   ])
                   ++ (lib.optionals isDarwin [
-                    pkgs.darwin.apple_sdk.frameworks.CoreFoundation
-                    pkgs.darwin.apple_sdk.frameworks.Security
-                    pkgs.darwin.apple_sdk.frameworks.SystemConfiguration
-                    pkgs.darwin.apple_sdk.frameworks.Foundation
-                    pkgs.darwin.apple_sdk.frameworks.IOKit
                     rosettaPkgs.ghdl
                   ])
                 )
