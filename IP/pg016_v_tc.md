@@ -1,3 +1,9 @@
+---
+id: pg016_v_tc
+aliases: []
+tags: []
+---
+
 # **Video Timing Controller v6.1**
 
 # _LogiCORE IP Product Guide_
@@ -120,8 +126,6 @@ Provided by Xilinx at the, Inc.
 - <span id="page-3-1"/>1. For a complete listing of supported devices, see the Vivado IP Catalog.
 - <span id="page-3-2"/>2. Refer to the _Video IP: AXI Feature Adoption_ section of AXI Reference Guide [\[Ref](#page-88-2) [1\](#page-88-2).
 - <span id="page-3-3"/>3. Standalone driver details can be found in the SDK directory (<install_directory>/SDK/<release>/data/embeddedsw/doc/ xilinx_drivers.htm). Linux OS and driver support information is available from
-
-the [Xilinx Wiki page](http://wiki.xilinx.com).
 
 - <span id="page-3-4"/>4. For the supported versions of the tools, see the [Xilinx Design](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2017.3;t=vivado+release+notes) [Tools: Release Notes Guide](https://www.xilinx.com/cgi-bin/docs/rdoc?v=2017.3;t=vivado+release+notes).
   ![_page_4_Picture_0](pg016_v_tc/_page_4_Picture_0.jpeg)
@@ -531,9 +535,7 @@ The clk, clken and resetn, det_clken, and gen_clken signals are shared between t
 
 ### **The clk Pin**
 
-The Video Timing interfaces must be synchronous to the core clock signal clk. All Video Timing interface input signals are sampled on the rising edge of clk. All Video Timing output signal changes occur after the rising edge of clk. If the clk signal is not running, the AXI4-Lite interface asserts the slave error response (0x2) for all addresses. The clken Pin
-
-The clken pin is an active-high, synchronous clock-enable input pertaining to Video Timing interfaces. Setting clken low (de-asserted) halts the operation of the core despite rising edges on the clk pin. Internal states are maintained, and output signal levels are held until clken is asserted again. When clken is de-asserted, core inputs are not sampled, except resetn, which supersedes clken. This clock must be running for AXI4-Lite
+The Video Timing interfaces must be synchronous to the core clock signal clk. All Video Timing interface input signals are sampled on the rising edge of clk. All Video Timing output signal changes occur after the rising edge of clk. If the clk signal is not running, the AXI4-Lite interface asserts the slave error response (0x2) for all addresses. The clken pin is an active-high, synchronous clock-enable input pertaining to Video Timing interfaces. Setting clken low (de-asserted) halts the operation of the core despite rising edges on the clk pin. Internal states are maintained, and output signal levels are held until clken is asserted again. When clken is de-asserted, core inputs are not sampled, except resetn, which supersedes clken. This clock must be running for AXI4-Lite
 
 X-Ref Target - Figure 2-2
 

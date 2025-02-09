@@ -52,8 +52,6 @@
 | ----------------------------- | --- |
 | ----------------------------- | --  |
 
-![_page_2_Picture_0](IP/pg044_v_axis_vid_out/_page_2_Picture_0.jpeg)
-
 | Appendix<br>A:<br>Verification, Compliance, and Interoperability |     |     |     |
 | ---------------------------------------------------------------- | --- | --- | --- |
 | Simulation 44                                                    |     |     |     |

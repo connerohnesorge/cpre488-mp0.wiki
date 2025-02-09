@@ -4,72 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "4ef38ae307a5d124",
+        "id": "db7849a653badb66",
         "type": "tabs",
         "children": [
           {
-            "id": "6392c93f76d498f3",
+            "id": "5a69a0b9fa906e96",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "assets/imgs/vga-incomplete-working-context.png"
-              },
-              "icon": "lucide-image",
-              "title": "vga-incomplete-working-context"
-            }
-          },
-          {
-            "id": "8703cf09726ecac3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "VGA Guide.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "VGA Guide"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "8f356dce9b2238c1",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "034de596eb9e1d98",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "IP/pg044_v_axis_vid_out.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "pg044_v_axis_vid_out"
-            }
-          },
-          {
-            "id": "5dcac20e10ecbb8e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "IP/pg044_v_axis_vid_out.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "pg044_v_axis_vid_out"
-            }
-          }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -126,8 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "4a66ff5a83f69fbc",
@@ -214,12 +161,13 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "8703cf09726ecac3",
+  "active": "5a69a0b9fa906e96",
   "lastOpenFiles": [
     "IP/pg044_v_axis_vid_out.md",
-    "VGA Guide.md",
-    "Pasted image 20250204070844.png",
     "assets/imgs/vga-incomplete-working-context.png",
+    "VGA Guide.md",
+    "IP/pg016_v_tc.md~",
+    "Pasted image 20250204070844.png",
     "VGA Guide.md~",
     "main.go~",
     "Pasted image 20250204064004.png",
@@ -250,7 +198,6 @@
     "HDL/IEEE_Computer_07.md",
     "Home.md",
     "README.md",
-    "ZedBoard/zedboard_CTT_v14.4_130322/zedboard_CTT_v14.4_130322_meta.json",
     "Tools And Documentation/ug940-vivado-tutorial-embedded-design-2020-1.md",
     "Tools And Documentation/ug1165-zynq-embedded-design-tutorial-2020-1.md",
     "Tools And Documentation/ug821-zynq-7000-swdev.md",
